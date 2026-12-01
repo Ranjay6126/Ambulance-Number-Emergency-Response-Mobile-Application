@@ -1,5 +1,6 @@
 import compression from "compression";
 import express, { type Express, type Request, type Response } from "express";
+import { config } from "./config.js";
 import { API_PREFIX, SERVICE_NAME, SERVICE_VERSION } from "./meta.js";
 import { cacheControl } from "./middleware/cache.js";
 import { errorHandler, notFoundHandler } from "./middleware/errors.js";
@@ -26,7 +27,9 @@ export function createApp(): Express {
 
   // Express advertises itself by default; there is no reason to.
   app.disable("x-powered-by");
-  app.set("trust proxy", true);
+  // Behind one reverse proxy in production, so the client IP used for rate
+  // limiting is the real one; trusting every hop would let a caller spoof it.
+  app.set("trust proxy", config.isProduction ? 1 : false);
   // Weak ETags are safe with gzip and let every JSON body be revalidated.
   app.set("etag", "weak");
 
