@@ -42,6 +42,16 @@ export type AmbLevel =
   | "hospital"
   | "community";
 
+export const AMB_LEVELS: AmbLevel[] = [
+  "national",
+  "province",
+  "district",
+  "municipality",
+  "city",
+  "hospital",
+  "community",
+];
+
 export const LEVEL_LABEL: Record<AmbLevel, string> = {
   national: "National service",
   province: "Province chapter",

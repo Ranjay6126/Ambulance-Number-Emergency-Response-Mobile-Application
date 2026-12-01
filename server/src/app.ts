@@ -1,6 +1,7 @@
 import express, { type Express, type Request, type Response } from "express";
 import { API_PREFIX, SERVICE_NAME, SERVICE_VERSION } from "./meta.js";
 import { httpLogger } from "./middleware/httpLogger.js";
+import { createApiRouter } from "./routes/index.js";
 
 /**
  * The SwiftCare emergency directory API.
@@ -36,6 +37,8 @@ export function createApp(): Express {
       health: "/healthz",
     });
   });
+
+  app.use(API_PREFIX, createApiRouter());
 
   return app;
 }
