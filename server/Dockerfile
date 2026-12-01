@@ -30,6 +30,9 @@ COPY --from=build --chown=node:node /app/package.json ./package.json
 # data, not compiled output, so it is copied in explicitly.
 COPY --chown=node:node data ./data
 
+# The OpenAPI document is read at start-up from the package root.
+COPY --chown=node:node openapi.json ./openapi.json
+
 ENV PORT=4000
 EXPOSE 4000
 

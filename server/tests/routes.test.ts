@@ -59,6 +59,16 @@ describe("service root", () => {
   });
 });
 
+describe("openapi document", () => {
+  it("serves a valid OpenAPI description", async () => {
+    const res = await get("/openapi.json");
+    assert.equal(res.status, 200);
+    const body = (await res.json()) as { openapi: string; paths: Record<string, unknown> };
+    assert.match(body.openapi, /^3\.1/);
+    assert.ok(Object.keys(body.paths).length >= 8);
+  });
+});
+
 describe("health probes", () => {
   it("reports liveness and forbids caching", async () => {
     const res = await get("/healthz");

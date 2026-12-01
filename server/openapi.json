@@ -1,0 +1,394 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "SwiftCare emergency directory API",
+    "version": "1.0.0",
+    "description": "Nepal ambulance, hospital, district and emergency numbers as a fast, cacheable REST service. The mobile app ships the same directory for offline use; this API adds cross-device search, ranking and statistics, and is the single place to correct a number without shipping a new app build.",
+    "license": { "name": "MIT" }
+  },
+  "servers": [{ "url": "http://localhost:4000", "description": "Local development" }],
+  "tags": [
+    { "name": "Directory", "description": "Ambulance and hospital listings" },
+    { "name": "Search", "description": "Ranked free-text search" },
+    { "name": "Reference", "description": "Provinces, emergency numbers and police offices" },
+    { "name": "Operations", "description": "Health probes and the API description" }
+  ],
+  "paths": {
+    "/": {
+      "get": {
+        "tags": ["Operations"],
+        "summary": "Service identity",
+        "operationId": "getService",
+        "responses": {
+          "200": {
+            "description": "Service name, version and API prefix",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": ["service", "version", "status", "api", "health", "openapi"],
+                  "properties": {
+                    "service": { "type": "string", "examples": ["swiftcare-api"] },
+                    "version": { "type": "string", "examples": ["1.0.0"] },
+                    "status": { "type": "string", "examples": ["ok"] },
+                    "api": { "type": "string", "examples": ["/api/v1"] },
+                    "health": { "type": "string", "examples": ["/healthz"] },
+                    "openapi": { "type": "string", "examples": ["/openapi.json"] }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/healthz": {
+      "get": {
+        "tags": ["Operations"],
+        "summary": "Liveness probe",
+        "operationId": "getHealth",
+        "responses": {
+          "200": {
+            "description": "The process is alive",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "status": { "type": "string", "examples": ["ok"] },
+                    "service": { "type": "string" },
+                    "version": { "type": "string" },
+                    "uptimeSeconds": { "type": "integer" }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/readyz": {
+      "get": {
+        "tags": ["Operations"],
+        "summary": "Readiness probe",
+        "operationId": "getReady",
+        "responses": {
+          "200": {
+            "description": "The directory is loaded and the instance can serve traffic",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "status": { "type": "string", "examples": ["ready"] },
+                    "checks": {
+                      "type": "object",
+                      "properties": {
+                        "directory": { "type": "string" },
+                        "providers": { "type": "integer" },
+                        "districts": { "type": "integer" },
+                        "provinces": { "type": "integer" },
+                        "dataset": { "type": "string", "format": "date-time" }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "503": { "description": "The directory failed to load", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ReadyCheck" } } } }
+        }
+      }
+    },
+    "/openapi.json": {
+      "get": {
+        "tags": ["Operations"],
+        "summary": "This document",
+        "operationId": "getOpenApi",
+        "responses": { "200": { "description": "The OpenAPI description of this service", "content": { "application/json": { "schema": { "type": "object" } } } } }
+      }
+    },
+    "/api/v1/providers": {
+      "get": {
+        "tags": ["Directory"],
+        "summary": "List ambulance and hospital listings",
+        "operationId": "listProviders",
+        "parameters": [
+          { "name": "province", "in": "query", "schema": { "$ref": "#/components/schemas/Province" }, "description": "Restrict to one of Nepal's seven provinces." },
+          { "name": "district", "in": "query", "schema": { "type": "string" }, "description": "Restrict to a district, matched case-insensitively." },
+          { "name": "level", "in": "query", "schema": { "$ref": "#/components/schemas/AmbLevel" }, "description": "Restrict to an administrative level." },
+          { "name": "limit", "in": "query", "schema": { "type": "integer", "minimum": 1, "maximum": 100, "default": 20 } },
+          { "name": "offset", "in": "query", "schema": { "type": "integer", "minimum": 0, "default": 0 } }
+        ],
+        "responses": {
+          "200": { "description": "A page of listings", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ProviderPage" } } } },
+          "400": { "$ref": "#/components/responses/BadRequest" },
+          "429": { "$ref": "#/components/responses/TooManyRequests" }
+        }
+      }
+    },
+    "/api/v1/providers/{id}": {
+      "get": {
+        "tags": ["Directory"],
+        "summary": "Fetch one listing",
+        "operationId": "getProvider",
+        "parameters": [{ "name": "id", "in": "path", "required": true, "schema": { "type": "string" } }],
+        "responses": {
+          "200": {
+            "description": "The listing",
+            "content": {
+              "application/json": {
+                "schema": { "type": "object", "required": ["item"], "properties": { "item": { "$ref": "#/components/schemas/AmbulanceListing" } } }
+              }
+            }
+          },
+          "404": { "$ref": "#/components/responses/NotFound" }
+        }
+      }
+    },
+    "/api/v1/search": {
+      "get": {
+        "tags": ["Search"],
+        "summary": "Ranked free-text search",
+        "description": "Searches names, areas, districts, provinces and the phone numbers themselves. An exact name match ranks before a prefix, a prefix before a substring, and a substring before a match anywhere else.",
+        "operationId": "searchProviders",
+        "parameters": [
+          { "name": "q", "in": "query", "required": true, "schema": { "type": "string", "minLength": 2, "maxLength": 80 }, "description": "The search term." },
+          { "name": "province", "in": "query", "schema": { "$ref": "#/components/schemas/Province" } },
+          { "name": "level", "in": "query", "schema": { "$ref": "#/components/schemas/AmbLevel" } },
+          { "name": "limit", "in": "query", "schema": { "type": "integer", "minimum": 1, "maximum": 50, "default": 20 } },
+          { "name": "offset", "in": "query", "schema": { "type": "integer", "minimum": 0, "default": 0 } }
+        ],
+        "responses": {
+          "200": { "description": "Ranked results", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/SearchPage" } } } },
+          "400": { "$ref": "#/components/responses/BadRequest" },
+          "429": { "$ref": "#/components/responses/TooManyRequests" }
+        }
+      }
+    },
+    "/api/v1/provinces": {
+      "get": {
+        "tags": ["Reference"],
+        "summary": "Provinces with listing counts",
+        "operationId": "listProvinces",
+        "responses": {
+          "200": {
+            "description": "The seven provinces",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": ["count", "items"],
+                  "properties": {
+                    "count": { "type": "integer" },
+                    "items": {
+                      "type": "array",
+                      "items": { "type": "object", "required": ["province", "count"], "properties": { "province": { "$ref": "#/components/schemas/Province" }, "count": { "type": "integer" } } }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/emergency-numbers": {
+      "get": {
+        "tags": ["Reference"],
+        "summary": "Emergency short codes",
+        "operationId": "listEmergencyNumbers",
+        "responses": {
+          "200": {
+            "description": "The emergency short codes plus the national dispatch number",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": ["nationalAmbulanceNumber", "count", "items"],
+                  "properties": {
+                    "nationalAmbulanceNumber": { "type": "string", "examples": ["102"] },
+                    "count": { "type": "integer" },
+                    "items": { "type": "array", "items": { "$ref": "#/components/schemas/EmergencyNumber" } }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/police-offices": {
+      "get": {
+        "tags": ["Reference"],
+        "summary": "Provincial police offices",
+        "operationId": "listPoliceOffices",
+        "responses": {
+          "200": {
+            "description": "The provincial police offices",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": ["count", "items"],
+                  "properties": { "count": { "type": "integer" }, "items": { "type": "array", "items": { "$ref": "#/components/schemas/ProvincePoliceOffice" } } }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/stats": {
+      "get": {
+        "tags": ["Reference"],
+        "summary": "Headline counts",
+        "operationId": "getStats",
+        "responses": {
+          "200": { "description": "Dataset statistics", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/Stats" } } } }
+        }
+      }
+    }
+  },
+  "components": {
+    "responses": {
+      "BadRequest": {
+        "description": "The request was rejected",
+        "content": { "application/problem+json": { "schema": { "$ref": "#/components/schemas/Problem" } } }
+      },
+      "NotFound": {
+        "description": "No such resource",
+        "content": { "application/problem+json": { "schema": { "$ref": "#/components/schemas/Problem" } } }
+      },
+      "TooManyRequests": {
+        "description": "Rate limit exceeded",
+        "content": { "application/problem+json": { "schema": { "$ref": "#/components/schemas/Problem" } } }
+      }
+    },
+    "schemas": {
+      "Province": {
+        "type": "string",
+        "enum": ["Koshi", "Madhesh", "Bagmati", "Gandaki", "Lumbini", "Karnali", "Sudurpashchim"]
+      },
+      "AmbLevel": {
+        "type": "string",
+        "enum": ["national", "province", "district", "municipality", "city", "hospital", "community"]
+      },
+      "Source": {
+        "type": "object",
+        "required": ["name", "url"],
+        "properties": {
+          "name": { "type": "string", "description": "Human-readable name of the source page." },
+          "url": { "type": "string", "format": "uri" }
+        }
+      },
+      "AmbulanceListing": {
+        "type": "object",
+        "required": ["id", "name", "phones", "district", "province", "source"],
+        "properties": {
+          "id": { "type": "string", "description": "Stable slug, safe to store and link to." },
+          "name": { "type": "string" },
+          "phones": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+          "district": { "type": "string" },
+          "province": { "$ref": "#/components/schemas/Province" },
+          "area": { "type": "string", "description": "Street or locality, used for the directions link." },
+          "level": { "$ref": "#/components/schemas/AmbLevel" },
+          "note": { "type": "string" },
+          "source": { "$ref": "#/components/schemas/Source" }
+        }
+      },
+      "EmergencyNumber": {
+        "type": "object",
+        "required": ["id", "label", "number", "description", "source"],
+        "properties": {
+          "id": { "type": "string" },
+          "label": { "type": "string" },
+          "number": { "type": "string" },
+          "description": { "type": "string" },
+          "source": { "$ref": "#/components/schemas/Source" }
+        }
+      },
+      "ProvincePoliceOffice": {
+        "type": "object",
+        "required": ["province", "city", "phones", "districts", "source"],
+        "properties": {
+          "province": { "$ref": "#/components/schemas/Province" },
+          "city": { "type": "string" },
+          "phones": { "type": "array", "items": { "type": "string" } },
+          "districts": { "type": "string", "description": "The districts this office covers." },
+          "source": { "$ref": "#/components/schemas/Source" }
+        }
+      },
+      "PaginationLinks": {
+        "type": "object",
+        "properties": { "next": { "type": "string", "format": "uri" }, "prev": { "type": "string", "format": "uri" } }
+      },
+      "ProviderPage": {
+        "type": "object",
+        "required": ["total", "count", "limit", "offset", "items", "links"],
+        "properties": {
+          "total": { "type": "integer", "description": "Rows matching the filters, before paging." },
+          "count": { "type": "integer", "description": "Rows in this page." },
+          "limit": { "type": "integer" },
+          "offset": { "type": "integer" },
+          "items": { "type": "array", "items": { "$ref": "#/components/schemas/AmbulanceListing" } },
+          "links": { "$ref": "#/components/schemas/PaginationLinks" }
+        }
+      },
+      "SearchPage": {
+        "type": "object",
+        "required": ["query", "total", "count", "limit", "offset", "items", "links"],
+        "properties": {
+          "query": { "type": "string" },
+          "total": { "type": "integer" },
+          "count": { "type": "integer" },
+          "limit": { "type": "integer" },
+          "offset": { "type": "integer" },
+          "items": { "type": "array", "items": { "$ref": "#/components/schemas/AmbulanceListing" } },
+          "links": { "$ref": "#/components/schemas/PaginationLinks" }
+        }
+      },
+      "Stats": {
+        "type": "object",
+        "required": ["providers", "provinces", "districts", "emergencyNumbers", "policeOffices", "byProvince", "byLevel"],
+        "properties": {
+          "providers": { "type": "integer" },
+          "provinces": { "type": "integer" },
+          "districts": { "type": "integer" },
+          "emergencyNumbers": { "type": "integer" },
+          "policeOffices": { "type": "integer" },
+          "nationalAmbulanceNumber": { "type": "string" },
+          "byProvince": {
+            "type": "array",
+            "items": { "type": "object", "required": ["province", "count"], "properties": { "province": { "$ref": "#/components/schemas/Province" }, "count": { "type": "integer" } } }
+          },
+          "byLevel": {
+            "type": "array",
+            "items": { "type": "object", "required": ["level", "count"], "properties": { "level": { "$ref": "#/components/schemas/AmbLevel" }, "count": { "type": "integer" } } }
+          },
+          "dataset": {
+            "type": "object",
+            "properties": { "generatedFrom": { "type": "string" }, "generatedAt": { "type": "string", "format": "date-time" } }
+          }
+        }
+      },
+      "ReadyCheck": {
+        "type": "object",
+        "properties": { "status": { "type": "string" }, "checks": { "type": "object", "additionalProperties": true } }
+      },
+      "Problem": {
+        "type": "object",
+        "description": "RFC 9457 problem document.",
+        "required": ["type", "title", "status"],
+        "properties": {
+          "type": { "type": "string", "examples": ["about:blank"] },
+          "title": { "type": "string" },
+          "status": { "type": "integer" },
+          "detail": { "type": "string" },
+          "instance": { "type": "string" },
+          "requestId": { "type": "string", "description": "Correlates the response with a server log line." }
+        }
+      }
+    }
+  }
+}

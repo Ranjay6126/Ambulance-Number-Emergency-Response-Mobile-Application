@@ -7,6 +7,7 @@ import { errorHandler, notFoundHandler } from "./middleware/errors.js";
 import { httpLogger } from "./middleware/httpLogger.js";
 import { apiRateLimit } from "./middleware/rateLimit.js";
 import { corsMiddleware, securityHeaders } from "./middleware/security.js";
+import { openApiDocument } from "./openapi.js";
 import { healthRouter } from "./routes/health.js";
 import { createApiRouter } from "./routes/index.js";
 
@@ -54,7 +55,12 @@ export function createApp(): Express {
       status: "ok",
       api: API_PREFIX,
       health: "/healthz",
+      openapi: "/openapi.json",
     });
+  });
+
+  app.get("/openapi.json", cacheControl(300), (_req: Request, res: Response) => {
+    res.type("application/json").send(openApiDocument);
   });
 
   app.use(healthRouter);
