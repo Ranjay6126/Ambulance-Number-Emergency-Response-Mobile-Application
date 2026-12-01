@@ -1,5 +1,6 @@
 import { Router } from "express";
 import { providersRouter } from "./providers.js";
+import { referenceRouter } from "./reference.js";
 import { searchRouter } from "./search.js";
 
 /**
@@ -10,5 +11,6 @@ export function createApiRouter(): Router {
   const router = Router();
   router.use("/providers", providersRouter);
   router.use("/search", searchRouter);
+  router.use(referenceRouter);
   return router;
 }

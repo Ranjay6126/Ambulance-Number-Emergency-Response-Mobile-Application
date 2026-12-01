@@ -1,6 +1,7 @@
 import express, { type Express, type Request, type Response } from "express";
 import { API_PREFIX, SERVICE_NAME, SERVICE_VERSION } from "./meta.js";
 import { httpLogger } from "./middleware/httpLogger.js";
+import { healthRouter } from "./routes/health.js";
 import { createApiRouter } from "./routes/index.js";
 
 /**
@@ -37,6 +38,8 @@ export function createApp(): Express {
       health: "/healthz",
     });
   });
+
+  app.use(healthRouter);
 
   app.use(API_PREFIX, createApiRouter());
 
