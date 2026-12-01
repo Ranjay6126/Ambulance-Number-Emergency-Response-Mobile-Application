@@ -1,4 +1,6 @@
 import express, { type Express, type Request, type Response } from "express";
+import { API_PREFIX, SERVICE_NAME, SERVICE_VERSION } from "./meta.js";
+import { httpLogger } from "./middleware/httpLogger.js";
 
 /**
  * The SwiftCare emergency directory API.
@@ -12,16 +14,15 @@ import express, { type Express, type Request, type Response } from "express";
  * data of its own — the repository and route layers are mounted here.
  */
 
-export const SERVICE_NAME = "swiftcare-api";
-export const SERVICE_VERSION = "1.0.0";
-export const API_PREFIX = "/api/v1";
-
 export function createApp(): Express {
   const app = express();
 
   // Express advertises itself by default; there is no reason to.
   app.disable("x-powered-by");
   app.set("trust proxy", true);
+
+  // One structured log line per request, with a correlation id.
+  app.use(httpLogger);
 
   // Requests are tiny JSON-free GETs, so a small cap is generous.
   app.use(express.json({ limit: "16kb" }));

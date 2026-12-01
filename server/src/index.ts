@@ -1,30 +1,27 @@
-import { createApp, SERVICE_NAME, SERVICE_VERSION } from "./app.js";
+import { createApp } from "./app.js";
+import { config } from "./config.js";
+import { logger } from "./logger.js";
+import { SERVICE_NAME } from "./meta.js";
 
 /**
- * Process entry point: bind the port, and shut down cleanly when the platform
- * asks us to. A container should stop on SIGTERM without dropping in-flight
- * requests, so the listener is closed first and a short timer is the backstop.
+ * Process entry point: bind the configured port, and shut down cleanly when the
+ * platform asks us to. A container should stop on SIGTERM without dropping
+ * in-flight requests, so the listener is closed first and a short timer is the
+ * backstop.
  */
 
-// Node 20.12+ can read a .env file without a dependency; absence is fine.
-try {
-  process.loadEnvFile?.();
-} catch {
-  // No .env file — the defaults below apply.
-}
-
-const PORT = Number.parseInt(process.env.PORT ?? "4000", 10);
-const HOST = process.env.HOST ?? "0.0.0.0";
-
-const server = createApp().listen(PORT, HOST, () => {
-  console.log(`[${SERVICE_NAME}] v${SERVICE_VERSION} listening on http://${HOST}:${PORT}`);
+const server = createApp().listen(config.port, config.host, () => {
+  logger.info(
+    { host: config.host, port: config.port, env: config.env },
+    `${SERVICE_NAME} listening on http://${config.host}:${config.port}`,
+  );
 });
 
 server.on("error", (error: NodeJS.ErrnoException) => {
   if (error.code === "EADDRINUSE") {
-    console.error(`[${SERVICE_NAME}] port ${PORT} is already in use`);
+    logger.fatal({ port: config.port }, "port is already in use");
   } else {
-    console.error(`[${SERVICE_NAME}] failed to start:`, error.message);
+    logger.fatal({ err: error }, "server failed to start");
   }
   process.exit(1);
 });
@@ -35,7 +32,7 @@ function shutdown(signal: string): void {
     return;
   }
   closing = true;
-  console.log(`[${SERVICE_NAME}] ${signal} received — draining connections`);
+  logger.info({ signal }, "draining connections");
   server.close(() => process.exit(0));
   // If a socket refuses to drain, stop anyway rather than hang forever.
   setTimeout(() => process.exit(0), 5000).unref();
@@ -43,3 +40,7 @@ function shutdown(signal: string): void {
 
 process.on("SIGINT", () => shutdown("SIGINT"));
 process.on("SIGTERM", () => shutdown("SIGTERM"));
+
+process.on("unhandledRejection", (reason) => {
+  logger.error({ err: reason }, "unhandled promise rejection");
+});
