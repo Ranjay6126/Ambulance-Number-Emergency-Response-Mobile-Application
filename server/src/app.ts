@@ -2,6 +2,7 @@ import compression from "compression";
 import express, { type Express, type Request, type Response } from "express";
 import { API_PREFIX, SERVICE_NAME, SERVICE_VERSION } from "./meta.js";
 import { cacheControl } from "./middleware/cache.js";
+import { errorHandler, notFoundHandler } from "./middleware/errors.js";
 import { httpLogger } from "./middleware/httpLogger.js";
 import { apiRateLimit } from "./middleware/rateLimit.js";
 import { corsMiddleware, securityHeaders } from "./middleware/security.js";
@@ -56,6 +57,10 @@ export function createApp(): Express {
   app.use(healthRouter);
 
   app.use(API_PREFIX, createApiRouter());
+
+  // Nothing matched: answer in JSON, then funnel every error through one place.
+  app.use(notFoundHandler);
+  app.use(errorHandler);
 
   return app;
 }
