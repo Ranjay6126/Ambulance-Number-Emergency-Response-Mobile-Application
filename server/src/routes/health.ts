@@ -1,6 +1,7 @@
 import { Router, type Request, type Response } from "express";
 import { SERVICE_NAME, SERVICE_VERSION } from "../meta.js";
 import { datasetMeta, getStats } from "../repository.js";
+import { cacheControl } from "../middleware/cache.js";
 
 /**
  * Operational probes, mounted at the service root rather than under the API
@@ -12,6 +13,9 @@ import { datasetMeta, getStats } from "../repository.js";
  * a bad deploy is pulled out of rotation instead of serving blanks.
  */
 export const healthRouter = Router();
+
+// Probes carry live counters; never let a cache answer for one.
+healthRouter.use(cacheControl(0));
 
 const startedAt = Date.now();
 

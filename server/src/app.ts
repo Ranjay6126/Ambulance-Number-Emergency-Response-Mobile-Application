@@ -1,6 +1,7 @@
 import compression from "compression";
 import express, { type Express, type Request, type Response } from "express";
 import { API_PREFIX, SERVICE_NAME, SERVICE_VERSION } from "./meta.js";
+import { cacheControl } from "./middleware/cache.js";
 import { httpLogger } from "./middleware/httpLogger.js";
 import { apiRateLimit } from "./middleware/rateLimit.js";
 import { corsMiddleware, securityHeaders } from "./middleware/security.js";
@@ -25,6 +26,8 @@ export function createApp(): Express {
   // Express advertises itself by default; there is no reason to.
   app.disable("x-powered-by");
   app.set("trust proxy", true);
+  // Weak ETags are safe with gzip and let every JSON body be revalidated.
+  app.set("etag", "weak");
 
   // Hardening headers, CORS and gzip, applied to every response.
   app.use(securityHeaders);
@@ -40,7 +43,7 @@ export function createApp(): Express {
   // Requests are tiny JSON-free GETs, so a small cap is generous.
   app.use(express.json({ limit: "16kb" }));
 
-  app.get("/", (_req: Request, res: Response) => {
+  app.get("/", cacheControl(300), (_req: Request, res: Response) => {
     res.json({
       service: SERVICE_NAME,
       version: SERVICE_VERSION,

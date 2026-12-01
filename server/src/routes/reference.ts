@@ -6,6 +6,7 @@ import {
   nationalAmbulanceNumber,
   provincePoliceOffices,
 } from "../repository.js";
+import { cacheControl } from "../middleware/cache.js";
 
 /**
  * Reference data: the short list of numbers and facts that frame the directory.
@@ -17,6 +18,9 @@ import {
  * committed snapshot as the listings, so nothing here can drift.
  */
 export const referenceRouter = Router();
+
+// Reference facts change even less often than listings; cache them for longer.
+referenceRouter.use(cacheControl(300));
 
 referenceRouter.get("/provinces", (_req: Request, res: Response) => {
   const stats = getStats();

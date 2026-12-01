@@ -1,6 +1,7 @@
 import { Router, type Request, type Response } from "express";
 import { getProvider, listProviders, type Page } from "../repository.js";
 import { AMB_LEVELS, PROVINCES, type AmbLevel, type AmbulanceListing, type Province } from "../domain/types.js";
+import { cacheControl } from "../middleware/cache.js";
 import { sendProblem } from "../http/problem.js";
 import { firstValue, readEnum, readInt, withQuery } from "../http/query.js";
 
@@ -35,6 +36,9 @@ function isMalformed(value: unknown): boolean {
  * province"; a malformed *type* is reported as a 400 problem document.
  */
 export const providersRouter = Router();
+
+// Listings shift only with a new snapshot; a minute of caching is a safe win.
+providersRouter.use(cacheControl(60));
 
 providersRouter.get("/", (req: Request, res: Response) => {
   if (isMalformed(req.query.limit) || isMalformed(req.query.offset)) {

@@ -1,6 +1,7 @@
 import { Router, type Request, type Response } from "express";
 import { searchProviders, type Page } from "../repository.js";
 import { AMB_LEVELS, PROVINCES, type AmbLevel, type AmbulanceListing, type Province } from "../domain/types.js";
+import { cacheControl } from "../middleware/cache.js";
 import { sendProblem } from "../http/problem.js";
 import { firstValue, readEnum, readInt, withQuery } from "../http/query.js";
 
@@ -30,6 +31,9 @@ function paginationLinks(req: Request, page: Page<AmbulanceListing>): { next?: s
  * sits in Patan.
  */
 export const searchRouter = Router();
+
+// Results for a given term are stable until the snapshot changes.
+searchRouter.use(cacheControl(60));
 
 searchRouter.get("/", (req: Request, res: Response) => {
   const query = (firstValue(req.query.q) ?? firstValue(req.query.query) ?? "").trim();
