@@ -1,0 +1,3303 @@
+{
+  "generatedFrom": "ambulanceDirectory.ts",
+  "generatedAt": "2026-12-01T16:54:05.772Z",
+  "count": 212,
+  "items": [
+    {
+      "id": "nas-kathmandu",
+      "name": "Nepal Ambulance Service",
+      "phones": [
+        "01-4427833",
+        "102"
+      ],
+      "district": "Kathmandu",
+      "province": "Bagmati",
+      "area": "Ghattekulo Marg, Kathmandu",
+      "level": "national",
+      "note": "National 24/7 emergency ambulance service; the toll-free dispatch line is 102.",
+      "source": {
+        "name": "Nepal Ambulance Service — contact page",
+        "url": "https://nepalambulanceservice.org/contact"
+      }
+    },
+    {
+      "id": "bishal-bazar",
+      "name": "Bishal Bazar Ambulance Sewa",
+      "phones": [
+        "01-4244121"
+      ],
+      "district": "Kathmandu",
+      "province": "Bagmati",
+      "area": "Bishal Bazar, Kathmandu",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "paropakar",
+      "name": "Paropakar Ambulance Service",
+      "phones": [
+        "01-4260859"
+      ],
+      "district": "Kathmandu",
+      "province": "Bagmati",
+      "area": "Paropakar Marg, Kalimati, Kathmandu",
+      "source": {
+        "name": "News of Nepal — Important Numbers",
+        "url": "https://newsofnepal.com/important-numbers/"
+      }
+    },
+    {
+      "id": "nrcs-central",
+      "name": "Nepal Red Cross Society (Central) Ambulance",
+      "phones": [
+        "01-4228094",
+        "1130"
+      ],
+      "district": "Kathmandu",
+      "province": "Bagmati",
+      "area": "Kalimati, Kathmandu",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "ciwec",
+      "name": "CIWEC Hospital",
+      "phones": [
+        "01-4435232",
+        "9841614037"
+      ],
+      "district": "Kathmandu",
+      "province": "Bagmati",
+      "area": "Lazimpat, Kathmandu",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "grande-international",
+      "name": "Grande International Hospital",
+      "phones": [
+        "01-5159266",
+        "9801202545"
+      ],
+      "district": "Kathmandu",
+      "province": "Bagmati",
+      "area": "Dhapasi, Kathmandu",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "hams-hospital",
+      "name": "HAMS Hospital",
+      "phones": [
+        "01-4786111"
+      ],
+      "district": "Kathmandu",
+      "province": "Bagmati",
+      "area": "Dhumbarahi, Kathmandu",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "norvic",
+      "name": "Norvic International Hospital",
+      "phones": [
+        "01-4258554",
+        "9803222222"
+      ],
+      "district": "Kathmandu",
+      "province": "Bagmati",
+      "area": "Thapathali, Kathmandu",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "vayodha",
+      "name": "Vayodha Hospital",
+      "phones": [
+        "01-4281666",
+        "9802019561"
+      ],
+      "district": "Kathmandu",
+      "province": "Bagmati",
+      "area": "Balkhu Chowk, Kathmandu",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "vinayak-hospital",
+      "name": "Vinayak Hospital",
+      "phones": [
+        "01-4383152",
+        "9803452545"
+      ],
+      "district": "Kathmandu",
+      "province": "Bagmati",
+      "area": "Gongabu Chowk, Kathmandu",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "green-city",
+      "name": "Green City Hospital",
+      "phones": [
+        "01-4981133"
+      ],
+      "district": "Kathmandu",
+      "province": "Bagmati",
+      "area": "Basundhara, Kathmandu",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "motherland-hospital",
+      "name": "Motherland Hospital",
+      "phones": [
+        "01-4992292"
+      ],
+      "district": "Kathmandu",
+      "province": "Bagmati",
+      "area": "Old Sinamangal, Kathmandu",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "kirtipur",
+      "name": "Kirtipur Ambulance",
+      "phones": [
+        "01-4330200"
+      ],
+      "district": "Kathmandu",
+      "province": "Bagmati",
+      "area": "Kirtipur, Kathmandu",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "kmcth",
+      "name": "Kathmandu Medical & Teaching Hospital",
+      "phones": [
+        "9843203119"
+      ],
+      "district": "Kathmandu",
+      "province": "Bagmati",
+      "area": "Sinamangal, Kathmandu",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "manmohan",
+      "name": "Manmohan Community Hospital",
+      "phones": [
+        "9841383460",
+        "9741009201"
+      ],
+      "district": "Kathmandu",
+      "province": "Bagmati",
+      "area": "Pharping, Dakshinkali, Kathmandu",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "bp-smriti",
+      "name": "B. P. Smriti Hospital",
+      "phones": [
+        "9841447710"
+      ],
+      "district": "Kathmandu",
+      "province": "Bagmati",
+      "area": "Basundhara, Kathmandu",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "venus",
+      "name": "VENUS Ambulance",
+      "phones": [
+        "01-4475120"
+      ],
+      "district": "Kathmandu",
+      "province": "Bagmati",
+      "area": "Old Baneshwor, Kathmandu",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "shiva-shakti",
+      "name": "Shiva Shakti Yuva Sewa",
+      "phones": [
+        "01-4478111"
+      ],
+      "district": "Kathmandu",
+      "province": "Bagmati",
+      "area": "Kathmandu",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "maharajgunj",
+      "name": "Ambulance Service, Maharajgunj",
+      "phones": [
+        "9818088068",
+        "9851025078"
+      ],
+      "district": "Kathmandu",
+      "province": "Bagmati",
+      "area": "Maharajgunj, Kathmandu",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "yadav-sewa",
+      "name": "Yadav Sewa Samaj Ambulance",
+      "phones": [
+        "9851087851",
+        "9818800100"
+      ],
+      "district": "Kathmandu",
+      "province": "Bagmati",
+      "area": "Gaushala Chuki, Kathmandu",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "bhageswori",
+      "name": "Bhageswori Hospital",
+      "phones": [
+        "01-4314194"
+      ],
+      "district": "Kathmandu",
+      "province": "Bagmati",
+      "area": "Satungal, Kathmandu",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "basundhara-247",
+      "name": "24x7 Ambulance Service",
+      "phones": [
+        "9840186344"
+      ],
+      "district": "Kathmandu",
+      "province": "Bagmati",
+      "area": "Basundhara, Kathmandu",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "lmc-ambulance",
+      "name": "Ambulance — Lalitpur Metropolitan City",
+      "phones": [
+        "9841202641",
+        "01-5527003"
+      ],
+      "district": "Lalitpur",
+      "province": "Bagmati",
+      "area": "Pulchowk, Lalitpur",
+      "level": "municipality",
+      "note": "Municipal ambulance listed by Lalitpur Metropolitan City Ward 28.",
+      "source": {
+        "name": "Lalitpur Metropolitan City, Ward 28 — emergency services",
+        "url": "https://ward28.lmc.gov.np/page/emergency-service"
+      }
+    },
+    {
+      "id": "patan-hospital",
+      "name": "Patan Hospital Ambulance",
+      "phones": [
+        "01-5522278",
+        "9840255888"
+      ],
+      "district": "Lalitpur",
+      "province": "Bagmati",
+      "area": "Patan Hospital, Lagankhel, Lalitpur",
+      "note": "Hospital ambulance line; confirm availability and service area when calling.",
+      "source": {
+        "name": "Patan Academy of Health Sciences — Patan Hospital",
+        "url": "https://web.pahs.edu.np/"
+      }
+    },
+    {
+      "id": "bnb-hospital",
+      "name": "B & B Hospital",
+      "phones": [
+        "01-5531933"
+      ],
+      "district": "Lalitpur",
+      "province": "Bagmati",
+      "area": "Gwarko, Lalitpur",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "nepal-cancer-hospital",
+      "name": "Nepal Cancer Hospital & Research Center",
+      "phones": [
+        "01-5251312",
+        "01-5251498"
+      ],
+      "district": "Lalitpur",
+      "province": "Bagmati",
+      "area": "Harisiddhi, Lalitpur",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "khokana",
+      "name": "Khokana Ambulance",
+      "phones": [
+        "9803593123"
+      ],
+      "district": "Lalitpur",
+      "province": "Bagmati",
+      "area": "Khokana, Lalitpur",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "dr-iwamura",
+      "name": "Dr. Iwamura Memorial Hospital",
+      "phones": [
+        "9860025333"
+      ],
+      "district": "Bhaktapur",
+      "province": "Bagmati",
+      "area": "Sallaghari, Bhaktapur",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "nkfmh-thimi",
+      "name": "NKFMH Ambulance, Thimi",
+      "phones": [
+        "9841257048"
+      ],
+      "district": "Bhaktapur",
+      "province": "Bagmati",
+      "area": "Thimi, Bhaktapur",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "thimi-ambulance",
+      "name": "Thimi Ambulance",
+      "phones": [
+        "01-6631000"
+      ],
+      "district": "Bhaktapur",
+      "province": "Bagmati",
+      "area": "Thimi, Bhaktapur",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "siddhi-memorial",
+      "name": "Siddhi Memorial Hospital",
+      "phones": [
+        "9741204991"
+      ],
+      "district": "Bhaktapur",
+      "province": "Bagmati",
+      "area": "Bhimsenthan, Bhaktapur",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "madhyapur-hospital",
+      "name": "Sanu Kaji Shrestha Madhyapur Hospital",
+      "phones": [
+        "9851133613"
+      ],
+      "district": "Bhaktapur",
+      "province": "Bagmati",
+      "area": "Madhyapur Thimi, Bhaktapur",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "nagarik-samudayek",
+      "name": "Nagarik Samudayek Hospital",
+      "phones": [
+        "9851133797"
+      ],
+      "district": "Bhaktapur",
+      "province": "Bagmati",
+      "area": "Bhaktapur",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "nrcs-bhaktapur",
+      "name": "Nepal Red Cross Society, Bhaktapur",
+      "phones": [
+        "9849857332"
+      ],
+      "district": "Bhaktapur",
+      "province": "Bagmati",
+      "area": "Nalichowk, Bhaktapur",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "changunarayan-aspatal",
+      "name": "Changunarayan Aspatal",
+      "phones": [
+        "9849424813"
+      ],
+      "district": "Bhaktapur",
+      "province": "Bagmati",
+      "area": "Changunarayan, Bhaktapur",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "bhaktapur-municipality",
+      "name": "Bhaktapur Municipality Ambulance",
+      "phones": [
+        "9851082799"
+      ],
+      "district": "Bhaktapur",
+      "province": "Bagmati",
+      "area": "Bhaktapur",
+      "level": "municipality",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "surya-binayak-nagarpalika",
+      "name": "Surya Binayak Municipality Ambulance",
+      "phones": [
+        "9841395199"
+      ],
+      "district": "Bhaktapur",
+      "province": "Bagmati",
+      "area": "Gundu, Surya Binayak, Bhaktapur",
+      "level": "municipality",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "changunarayan-nagarpalika",
+      "name": "Changunarayan Municipality Ambulance (Ward 5)",
+      "phones": [
+        "9851214809"
+      ],
+      "district": "Bhaktapur",
+      "province": "Bagmati",
+      "area": "Changunarayan, Bhaktapur",
+      "level": "municipality",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "lazimpat-club",
+      "name": "Lazimpat Club Ambulance",
+      "phones": [
+        "01-6631000",
+        "6630046"
+      ],
+      "district": "Bhaktapur",
+      "province": "Bagmati",
+      "area": "Bhaktapur",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "redcross-bidur",
+      "name": "District Red Cross, Bidur",
+      "phones": [
+        "010-560070",
+        "98434333030"
+      ],
+      "district": "Nuwakot",
+      "province": "Bagmati",
+      "area": "Bidur, Nuwakot",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "padmakumari",
+      "name": "Padmakumari Smriti Pratisthan",
+      "phones": [
+        "9855059500"
+      ],
+      "district": "Nuwakot",
+      "province": "Bagmati",
+      "area": "Nuwakot",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "krishna-bahadur-smriti",
+      "name": "Krishna Bahadur Smriti Sewa",
+      "phones": [
+        "9841898941",
+        "9841639732"
+      ],
+      "district": "Dhading",
+      "province": "Bagmati",
+      "area": "Dhading",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "nrcs-dhading",
+      "name": "Nepal Red Cross Society, Dhading",
+      "phones": [
+        "9849862264"
+      ],
+      "district": "Dhading",
+      "province": "Bagmati",
+      "area": "Dhading Besi",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "jila-aspatal-dhading",
+      "name": "Jila Aspatal Nilkantha, Dhading Besi",
+      "phones": [
+        "9841523523",
+        "9851122670"
+      ],
+      "district": "Dhading",
+      "province": "Bagmati",
+      "area": "Dhading Besi",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "adham-ghat",
+      "name": "Adham Ghat Aspatal",
+      "phones": [
+        "9851120270",
+        "9841408477"
+      ],
+      "district": "Dhading",
+      "province": "Bagmati",
+      "area": "Dhading",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "sidhha-sewa",
+      "name": "Sidhha Sewa Samaj",
+      "phones": [
+        "9803015463"
+      ],
+      "district": "Dhading",
+      "province": "Bagmati",
+      "area": "Dhading",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "tripureshwor-dhading",
+      "name": "Tripureshwor Ambulance Bewastapan Samiti",
+      "phones": [
+        "9849945270"
+      ],
+      "district": "Dhading",
+      "province": "Bagmati",
+      "area": "Dhading",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "highway-speed-club",
+      "name": "Highway Speed Club, Majhitar",
+      "phones": [
+        "9813303913"
+      ],
+      "district": "Dhading",
+      "province": "Bagmati",
+      "area": "Majhitar, Dhading",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "sanjivini-chitwan",
+      "name": "Sanjivini Ayurvedic Chikitsalaya",
+      "phones": [
+        "9848554800"
+      ],
+      "district": "Chitwan",
+      "province": "Bagmati",
+      "area": "Chitwan",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "timalsina-chitwan",
+      "name": "Late Ram Prasad Timalsina Ambulance Sewa",
+      "phones": [
+        "9855083945"
+      ],
+      "district": "Chitwan",
+      "province": "Bagmati",
+      "area": "Jutpani, Chitwan",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "silwal-chitwan",
+      "name": "Sorgiya Yagya Prasad Silwal Ambulance",
+      "phones": [
+        "9845531600"
+      ],
+      "district": "Chitwan",
+      "province": "Bagmati",
+      "area": "Jutpani, Chitwan",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "digo-gramin",
+      "name": "Digo Gramin Swasthya Sewa Samaj Nepal",
+      "phones": [
+        "9845108796"
+      ],
+      "district": "Chitwan",
+      "province": "Bagmati",
+      "area": "Nahar Chowk, Bharatpur, Chitwan",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "cp-yadav",
+      "name": "CP Yadav Ambulance Service",
+      "phones": [
+        "9855047643"
+      ],
+      "district": "Chitwan",
+      "province": "Bagmati",
+      "area": "Jutpani, Chitwan",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "life-guard-biratnagar",
+      "name": "Life Guard Hospital",
+      "phones": [
+        "021-463177",
+        "9819088987"
+      ],
+      "district": "Morang",
+      "province": "Koshi",
+      "area": "Bargachhi, Biratnagar, Morang",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "morang-hospital",
+      "name": "Morang Hospital (Santosh Rai)",
+      "phones": [
+        "021-555343",
+        "9805306779"
+      ],
+      "district": "Morang",
+      "province": "Koshi",
+      "area": "Pathari Shanischare, Morang",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "golden-hospital",
+      "name": "Golden Hospital Pvt. Ltd.",
+      "phones": [
+        "9816391881"
+      ],
+      "district": "Morang",
+      "province": "Koshi",
+      "area": "Biratnagar, Morang",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "chetansheel",
+      "name": "Chetansheel Ambulance",
+      "phones": [
+        "9842266231"
+      ],
+      "district": "Morang",
+      "province": "Koshi",
+      "area": "Morang",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "dharan-parking",
+      "name": "Dharan Ambulance Parking",
+      "phones": [
+        "9827383283"
+      ],
+      "district": "Sunsari",
+      "province": "Koshi",
+      "area": "Dharan, Sunsari",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "dhankuta-hospital",
+      "name": "Dhankuta Hospital Ambulance",
+      "phones": [
+        "9842060752",
+        "9852050678"
+      ],
+      "district": "Dhankuta",
+      "province": "Koshi",
+      "area": "Dhankuta",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "akhil-chiya-jhapa",
+      "name": "Akhil Nepal Chiya Majdur Sangh",
+      "phones": [
+        "9814952000"
+      ],
+      "district": "Jhapa",
+      "province": "Koshi",
+      "area": "Jhapa",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "nrcs-jhapa",
+      "name": "Nepal Red Cross Society, Ghaula Dhuwa",
+      "phones": [
+        "9815980500"
+      ],
+      "district": "Jhapa",
+      "province": "Koshi",
+      "area": "Jhapa",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "jhapa-association",
+      "name": "Jhapa Ambulance Association",
+      "phones": [
+        "9842789870",
+        "9807976555"
+      ],
+      "district": "Jhapa",
+      "province": "Koshi",
+      "area": "Jhapa",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "hari-himal-damak",
+      "name": "Hari Himal Smriti Pratisthan",
+      "phones": [
+        "9852675055"
+      ],
+      "district": "Jhapa",
+      "province": "Koshi",
+      "area": "Damak, Jhapa",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "panchakanya-jhapa",
+      "name": "Panchakanya Ambulance",
+      "phones": [
+        "9804984335"
+      ],
+      "district": "Jhapa",
+      "province": "Koshi",
+      "area": "Jhapa",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "laxmi-run-data",
+      "name": "Laxmi Run Data Smriti Sewa Samaj",
+      "phones": [
+        "9804910985"
+      ],
+      "district": "Jhapa",
+      "province": "Koshi",
+      "area": "Birtamod, Jhapa",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "redcross-surunga",
+      "name": "Red Cross Ambulance Service, Surunga",
+      "phones": [
+        "023-550100"
+      ],
+      "district": "Jhapa",
+      "province": "Koshi",
+      "area": "Surunga, Jhapa",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "redcross-ilam",
+      "name": "Red Cross Ambulance, Ilam",
+      "phones": [
+        "9842627333"
+      ],
+      "district": "Ilam",
+      "province": "Koshi",
+      "area": "Ilam",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "birgunj",
+      "name": "Birgunj Ambulance",
+      "phones": [
+        "9807215390"
+      ],
+      "district": "Parsa",
+      "province": "Madhesh",
+      "area": "Birgunj, Parsa",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "rautahat-ambulance",
+      "name": "Rautahat Ambulance Service",
+      "phones": [
+        "9807180104"
+      ],
+      "district": "Rautahat",
+      "province": "Madhesh",
+      "area": "Sonarniya Bazar, Maulapur, Rautahat",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "jit-thakur-siraha",
+      "name": "Jit Thakur Poly Clinic",
+      "phones": [
+        "9852832689",
+        "9818746233"
+      ],
+      "district": "Siraha",
+      "province": "Madhesh",
+      "area": "Hanuman Nagar, Bhaluwahi, Siraha",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "sahara-lahan",
+      "name": "The Sahara Ambulance, Lahan",
+      "phones": [
+        "9804700002"
+      ],
+      "district": "Siraha",
+      "province": "Madhesh",
+      "area": "Lahan, Siraha",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "siddhartha-club",
+      "name": "Siddhartha Club Ambulance, Pokhara",
+      "phones": [
+        "061-530200",
+        "061-521433"
+      ],
+      "district": "Kaski",
+      "province": "Gandaki",
+      "area": "Siddhartha Chowk, Pokhara, Kaski",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "model-hospital-kaski",
+      "name": "Model Hospital, Pokhara",
+      "phones": [
+        "9846311804"
+      ],
+      "district": "Kaski",
+      "province": "Gandaki",
+      "area": "Pokhara, Kaski",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "bindabasini-nacods",
+      "name": "Ambulance Service Bindabasini (NACODS)",
+      "phones": [
+        "061-441100",
+        "9856031337"
+      ],
+      "district": "Kaski",
+      "province": "Gandaki",
+      "area": "Bindabasini, Kaski",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "bindabasini",
+      "name": "Ambulance Service Bindabasini",
+      "phones": [
+        "061-532888",
+        "9860882041"
+      ],
+      "district": "Kaski",
+      "province": "Gandaki",
+      "area": "Bindabasini, Kaski",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "gramin-bikas-lamjung",
+      "name": "Gramin Bikas Samudayik Sewa, Besisahar",
+      "phones": [
+        "9846995290"
+      ],
+      "district": "Lamjung",
+      "province": "Gandaki",
+      "area": "Besisahar, Lamjung",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "daldale",
+      "name": "Daldale Ambulance",
+      "phones": [
+        "9821554469"
+      ],
+      "district": "Nawalpur",
+      "province": "Gandaki",
+      "area": "Narayani Road, Devachuli, Nawalpur",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "santosh-smriti",
+      "name": "Santosh Smriti Pratisthan",
+      "phones": [
+        "9857041376"
+      ],
+      "district": "Nawalpur",
+      "province": "Gandaki",
+      "area": "Devachuli, Nawalpur",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "tulsi-hospital",
+      "name": "Tulsi Hospital Pvt. Ltd.",
+      "phones": [
+        "082-523125",
+        "9809872400"
+      ],
+      "district": "Dang",
+      "province": "Lumbini",
+      "area": "Tulsipur, Dang",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "redcross-banke",
+      "name": "Red Cross Ambulance, Banke",
+      "phones": [
+        "081-520104"
+      ],
+      "district": "Banke",
+      "province": "Lumbini",
+      "area": "Nepalgunj, Banke",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "redcross-kohalpur",
+      "name": "Red Cross Ambulance, Kohalpur",
+      "phones": [
+        "081-541300"
+      ],
+      "district": "Banke",
+      "province": "Lumbini",
+      "area": "Kohalpur, Banke",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "shahid-prathisthan",
+      "name": "Shahid Prathisthan, Kohalpur",
+      "phones": [
+        "9858080140"
+      ],
+      "district": "Banke",
+      "province": "Lumbini",
+      "area": "Kohalpur, Banke",
+      "source": {
+        "name": "Nagarik Alert — Ambulance Services directory (Nepal)",
+        "url": "https://nagarikalert.com/content/ambulance"
+      }
+    },
+    {
+      "id": "nrcs-province-koshi",
+      "name": "Nepal Red Cross Society — Koshi Province Chapter (Biratnagar)",
+      "phones": [
+        "9842071321"
+      ],
+      "district": "Morang",
+      "province": "Koshi",
+      "area": "Red Cross Marga, Biratnagar",
+      "level": "province",
+      "note": "Province Red Cross office. It coordinates every district chapter in the province — call it if a district line does not answer.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-province-madhesh",
+      "name": "Nepal Red Cross Society — Madhesh Province Chapter (Birgunj)",
+      "phones": [
+        "9855027150"
+      ],
+      "district": "Parsa",
+      "province": "Madhesh",
+      "area": "Ghantaghar, Birgunj",
+      "level": "province",
+      "note": "Province Red Cross office. It coordinates every district chapter in the province — call it if a district line does not answer.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-province-bagmati",
+      "name": "Nepal Red Cross Society — Bagmati Province Chapter (Hetauda)",
+      "phones": [
+        "9845032060"
+      ],
+      "district": "Makwanpur",
+      "province": "Bagmati",
+      "area": "Hetauda",
+      "level": "province",
+      "note": "Province Red Cross office. It coordinates every district chapter in the province — call it if a district line does not answer.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-province-gandaki",
+      "name": "Nepal Red Cross Society — Gandaki Province Chapter (Pokhara)",
+      "phones": [
+        "9846043950",
+        "071-531911",
+        "071-531910"
+      ],
+      "district": "Kaski",
+      "province": "Gandaki",
+      "area": "Rambazar, Pokhara",
+      "level": "province",
+      "note": "Province Red Cross office. It coordinates every district chapter in the province — call it if a district line does not answer.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-province-lumbini",
+      "name": "Nepal Red Cross Society — Lumbini Province Chapter (Butwal)",
+      "phones": [
+        "9857061390"
+      ],
+      "district": "Rupandehi",
+      "province": "Lumbini",
+      "area": "Butwal",
+      "level": "province",
+      "note": "Province Red Cross office. It coordinates every district chapter in the province — call it if a district line does not answer.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-province-karnali",
+      "name": "Nepal Red Cross Society — Karnali Province Chapter (Birendranagar)",
+      "phones": [
+        "083-590255",
+        "083-590256",
+        "9848120255"
+      ],
+      "district": "Surkhet",
+      "province": "Karnali",
+      "area": "Birendranagar, Surkhet",
+      "level": "province",
+      "note": "Province Red Cross office. It coordinates every district chapter in the province — call it if a district line does not answer.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-province-sudurpashchim",
+      "name": "Nepal Red Cross Society — Sudurpashchim Province Chapter (Mahendranagar)",
+      "phones": [
+        "9858750319"
+      ],
+      "district": "Kanchanpur",
+      "province": "Sudurpashchim",
+      "area": "Mahendranagar, Kanchanpur",
+      "level": "province",
+      "note": "Province Red Cross office. It coordinates every district chapter in the province — call it if a district line does not answer.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-bhojpur",
+      "name": "Nepal Red Cross Society — Bhojpur District Chapter",
+      "phones": [
+        "029-420137"
+      ],
+      "district": "Bhojpur",
+      "province": "Koshi",
+      "area": "Bhojpur Municipality-7",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-dhankuta",
+      "name": "Nepal Red Cross Society — Dhankuta District Chapter",
+      "phones": [
+        "026-520352"
+      ],
+      "district": "Dhankuta",
+      "province": "Koshi",
+      "area": "Dhankuta Municipality-5",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-ilam",
+      "name": "Nepal Red Cross Society — Ilam District Chapter",
+      "phones": [
+        "027-520102",
+        "027-521723"
+      ],
+      "district": "Ilam",
+      "province": "Koshi",
+      "area": "Ilam Municipality-2, Opidhara",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-jhapa",
+      "name": "Nepal Red Cross Society — Jhapa District Chapter",
+      "phones": [
+        "023-520102",
+        "023-521202",
+        "023-520814"
+      ],
+      "district": "Jhapa",
+      "province": "Koshi",
+      "area": "Bhadrapur Municipality-8",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-khotang",
+      "name": "Nepal Red Cross Society — Khotang District Chapter",
+      "phones": [
+        "063-420282"
+      ],
+      "district": "Khotang",
+      "province": "Koshi",
+      "area": "Diktel Rupakot Majhuwagadhi Municipality-1",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-morang",
+      "name": "Nepal Red Cross Society — Morang District Chapter",
+      "phones": [
+        "021-590281",
+        "021-513326"
+      ],
+      "district": "Morang",
+      "province": "Koshi",
+      "area": "Biratnagar-10, Red Cross Marga",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-okhaldhunga",
+      "name": "Nepal Red Cross Society — Okhaldhunga District Chapter",
+      "phones": [
+        "037-520178"
+      ],
+      "district": "Okhaldhunga",
+      "province": "Koshi",
+      "area": "Siddhicharan Municipality-12",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-panchthar",
+      "name": "Nepal Red Cross Society — Panchthar District Chapter",
+      "phones": [
+        "024-520273",
+        "024-520001"
+      ],
+      "district": "Panchthar",
+      "province": "Koshi",
+      "area": "Phidim Municipality-1",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-sankhuwasabha",
+      "name": "Nepal Red Cross Society — Sankhuwasabha District Chapter",
+      "phones": [
+        "029-560190",
+        "029-560090"
+      ],
+      "district": "Sankhuwasabha",
+      "province": "Koshi",
+      "area": "Khandbari Municipality-1, Pokhari Bazar",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-solukhumbu",
+      "name": "Nepal Red Cross Society — Solukhumbu District Chapter",
+      "phones": [
+        "038-520104",
+        "038-520304",
+        "038-520341"
+      ],
+      "district": "Solukhumbu",
+      "province": "Koshi",
+      "area": "Salleri-5",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-sunsari",
+      "name": "Nepal Red Cross Society — Sunsari District Chapter",
+      "phones": [
+        "025-520258"
+      ],
+      "district": "Sunsari",
+      "province": "Koshi",
+      "area": "Dharan-1, Red Cross Marga",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-taplejung",
+      "name": "Nepal Red Cross Society — Taplejung District Chapter",
+      "phones": [
+        "024-460102",
+        "024-460492"
+      ],
+      "district": "Taplejung",
+      "province": "Koshi",
+      "area": "Phungling Municipality-6",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-terhathum",
+      "name": "Nepal Red Cross Society — Terhathum District Chapter",
+      "phones": [
+        "026-460101",
+        "026-460141"
+      ],
+      "district": "Terhathum",
+      "province": "Koshi",
+      "area": "Myanglung-1, Myanglung Bazar",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-udayapur",
+      "name": "Nepal Red Cross Society — Udayapur District Chapter",
+      "phones": [
+        "035-420200",
+        "035-420350"
+      ],
+      "district": "Udayapur",
+      "province": "Koshi",
+      "area": "Triyuga Municipality-1, Gaighat",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-bara",
+      "name": "Nepal Red Cross Society — Bara District Chapter",
+      "phones": [
+        "053-550096"
+      ],
+      "district": "Bara",
+      "province": "Madhesh",
+      "area": "Kalaiya Sub-Metropolitan-5",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-dhanusha",
+      "name": "Nepal Red Cross Society — Dhanusha District Chapter",
+      "phones": [
+        "041-520870",
+        "041-524102"
+      ],
+      "district": "Dhanusha",
+      "province": "Madhesh",
+      "area": "Janakpur Sub-Metropolitan",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-mahottari",
+      "name": "Nepal Red Cross Society — Mahottari District Chapter",
+      "phones": [
+        "044-520633"
+      ],
+      "district": "Mahottari",
+      "province": "Madhesh",
+      "area": "Jaleshwar Municipality-5",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-parsa",
+      "name": "Nepal Red Cross Society — Parsa District Chapter",
+      "phones": [
+        "051-522525",
+        "051-527864"
+      ],
+      "district": "Parsa",
+      "province": "Madhesh",
+      "area": "Birgunj Sub-Metropolitan-9, Ghantaghar",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-rautahat",
+      "name": "Nepal Red Cross Society — Rautahat District Chapter",
+      "phones": [
+        "055-520141"
+      ],
+      "district": "Rautahat",
+      "province": "Madhesh",
+      "area": "Gaur Municipality-5",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-saptari",
+      "name": "Nepal Red Cross Society — Saptari District Chapter",
+      "phones": [
+        "031-521121"
+      ],
+      "district": "Saptari",
+      "province": "Madhesh",
+      "area": "Rajbiraj Municipality",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-sarlahi",
+      "name": "Nepal Red Cross Society — Sarlahi District Chapter",
+      "phones": [
+        "046-520195"
+      ],
+      "district": "Sarlahi",
+      "province": "Madhesh",
+      "area": "Malangwa Municipality-9",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-siraha",
+      "name": "Nepal Red Cross Society — Siraha District Chapter",
+      "phones": [
+        "033-520095",
+        "033-520561",
+        "033-521077"
+      ],
+      "district": "Siraha",
+      "province": "Madhesh",
+      "area": "Siraha Municipality-7",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-bhaktapur",
+      "name": "Nepal Red Cross Society — Bhaktapur District Chapter",
+      "phones": [
+        "01-6619661"
+      ],
+      "district": "Bhaktapur",
+      "province": "Bagmati",
+      "area": "Bhaktapur Municipality-17, Dudhpati",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-chitwan",
+      "name": "Nepal Red Cross Society — Chitwan District Chapter",
+      "phones": [
+        "056-520133"
+      ],
+      "district": "Chitwan",
+      "province": "Bagmati",
+      "area": "Bharatpur Metropolitan-1, Narayanghat",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-dhading",
+      "name": "Nepal Red Cross Society — Dhading District Chapter",
+      "phones": [
+        "010-520137",
+        "010-521037"
+      ],
+      "district": "Dhading",
+      "province": "Bagmati",
+      "area": "Nilkantha Municipality-3, Dhading Besi",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-dolakha",
+      "name": "Nepal Red Cross Society — Dolakha District Chapter",
+      "phones": [
+        "049-421374",
+        "049-421900"
+      ],
+      "district": "Dolakha",
+      "province": "Bagmati",
+      "area": "Bhimeshwor Municipality-2",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-kathmandu",
+      "name": "Nepal Red Cross Society — Kathmandu District Chapter",
+      "phones": [
+        "01-4229410",
+        "01-4219131"
+      ],
+      "district": "Kathmandu",
+      "province": "Bagmati",
+      "area": "Kathmandu Metropolitan-31, Bhagbazar",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-kavrepalanchok",
+      "name": "Nepal Red Cross Society — Kavrepalanchok District Chapter",
+      "phones": [
+        "011-661431"
+      ],
+      "district": "Kavrepalanchok",
+      "province": "Bagmati",
+      "area": "Banepa Municipality-10",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-lalitpur",
+      "name": "Nepal Red Cross Society — Lalitpur District Chapter",
+      "phones": [
+        "01-5186320",
+        "01-5186266"
+      ],
+      "district": "Lalitpur",
+      "province": "Bagmati",
+      "area": "Lalitpur-9, Balkumari",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-makwanpur",
+      "name": "Nepal Red Cross Society — Makwanpur District Chapter",
+      "phones": [
+        "057-520711"
+      ],
+      "district": "Makwanpur",
+      "province": "Bagmati",
+      "area": "Hetauda Municipality-1",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-nuwakot",
+      "name": "Nepal Red Cross Society — Nuwakot District Chapter",
+      "phones": [
+        "010-560070",
+        "010-560970"
+      ],
+      "district": "Nuwakot",
+      "province": "Bagmati",
+      "area": "Bidur Municipality-4",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-ramechhap",
+      "name": "Nepal Red Cross Society — Ramechhap District Chapter",
+      "phones": [
+        "048-540033",
+        "048-540058"
+      ],
+      "district": "Ramechhap",
+      "province": "Bagmati",
+      "area": "Manthali Municipality",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-rasuwa",
+      "name": "Nepal Red Cross Society — Rasuwa District Chapter",
+      "phones": [
+        "010-540195"
+      ],
+      "district": "Rasuwa",
+      "province": "Bagmati",
+      "area": "Dhunche-5",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-sindhuli",
+      "name": "Nepal Red Cross Society — Sindhuli District Chapter",
+      "phones": [
+        "047-520120",
+        "047-520226"
+      ],
+      "district": "Sindhuli",
+      "province": "Bagmati",
+      "area": "Kamalamai Municipality-6, Madibazar",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-sindhupalchok",
+      "name": "Nepal Red Cross Society — Sindhupalchok District Chapter",
+      "phones": [
+        "011-620134",
+        "011-620259"
+      ],
+      "district": "Sindhupalchok",
+      "province": "Bagmati",
+      "area": "Chautara Sangachokgadhi Municipality-5",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-baglung",
+      "name": "Nepal Red Cross Society — Baglung District Chapter",
+      "phones": [
+        "068-520169"
+      ],
+      "district": "Baglung",
+      "province": "Gandaki",
+      "area": "Baglung Municipality-11",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-gorkha",
+      "name": "Nepal Red Cross Society — Gorkha District Chapter",
+      "phones": [
+        "064-420104",
+        "064-421403"
+      ],
+      "district": "Gorkha",
+      "province": "Gandaki",
+      "area": "Gorkha Municipality-3, Harmatari",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-kaski",
+      "name": "Nepal Red Cross Society — Kaski District Chapter",
+      "phones": [
+        "061-520347",
+        "061-521762"
+      ],
+      "district": "Kaski",
+      "province": "Gandaki",
+      "area": "Pokhara-8, Srijanachok",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-lamjung",
+      "name": "Nepal Red Cross Society — Lamjung District Chapter",
+      "phones": [
+        "066-520169",
+        "066-521237"
+      ],
+      "district": "Lamjung",
+      "province": "Gandaki",
+      "area": "Besisahar Municipality-10, Bhimsen Chowk",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-manang",
+      "name": "Nepal Red Cross Society — Manang District Chapter",
+      "phones": [
+        "066-440174",
+        "066-440157"
+      ],
+      "district": "Manang",
+      "province": "Gandaki",
+      "area": "Chame",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-mustang",
+      "name": "Nepal Red Cross Society — Mustang District Chapter",
+      "phones": [
+        "069-440149"
+      ],
+      "district": "Mustang",
+      "province": "Gandaki",
+      "area": "Jomsom-7",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-myagdi",
+      "name": "Nepal Red Cross Society — Myagdi District Chapter",
+      "phones": [
+        "069-520169",
+        "069-520116"
+      ],
+      "district": "Myagdi",
+      "province": "Gandaki",
+      "area": "Beni Municipality, Beni Bazar",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-nawalpur",
+      "name": "Nepal Red Cross Society — Nawalpur District Chapter",
+      "phones": [
+        "078-540532"
+      ],
+      "district": "Nawalpur",
+      "province": "Gandaki",
+      "area": "Kawasoti-8 (Nawalparasi East)",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-parbat",
+      "name": "Nepal Red Cross Society — Parbat District Chapter",
+      "phones": [
+        "076-420169",
+        "067-420859"
+      ],
+      "district": "Parbat",
+      "province": "Gandaki",
+      "area": "Kushma Municipality-5",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-syangja",
+      "name": "Nepal Red Cross Society — Syangja District Chapter",
+      "phones": [
+        "063-420114"
+      ],
+      "district": "Syangja",
+      "province": "Gandaki",
+      "area": "Putalibazar Municipality-1, Syangja Bazar",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-tanahun",
+      "name": "Nepal Red Cross Society — Tanahun District Chapter",
+      "phones": [
+        "065-563169",
+        "065-564720"
+      ],
+      "district": "Tanahun",
+      "province": "Gandaki",
+      "area": "Vyas Municipality-3, Damauli",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-arghakhanchi",
+      "name": "Nepal Red Cross Society — Arghakhanchi District Chapter",
+      "phones": [
+        "077-420275"
+      ],
+      "district": "Arghakhanchi",
+      "province": "Lumbini",
+      "area": "Sandhikharka Municipality-1",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-banke",
+      "name": "Nepal Red Cross Society — Banke District Chapter",
+      "phones": [
+        "081-520104",
+        "081-521256"
+      ],
+      "district": "Banke",
+      "province": "Lumbini",
+      "area": "Nepalgunj Sub-Metropolitan-9, Banke Bagiya",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-bardiya",
+      "name": "Nepal Red Cross Society — Bardiya District Chapter",
+      "phones": [
+        "084-421182",
+        "084-420845"
+      ],
+      "district": "Bardiya",
+      "province": "Lumbini",
+      "area": "Gulariya Municipality-6, Red Cross Marga",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-dang",
+      "name": "Nepal Red Cross Society — Dang District Chapter",
+      "phones": [
+        "082-520022"
+      ],
+      "district": "Dang",
+      "province": "Lumbini",
+      "area": "Tulsipur-6, Trisiddheswori Tole",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-gulmi",
+      "name": "Nepal Red Cross Society — Gulmi District Chapter",
+      "phones": [
+        "079-520163",
+        "079-690163"
+      ],
+      "district": "Gulmi",
+      "province": "Lumbini",
+      "area": "Tamghas",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-kapilvastu",
+      "name": "Nepal Red Cross Society — Kapilvastu District Chapter",
+      "phones": [
+        "076-560015"
+      ],
+      "district": "Kapilvastu",
+      "province": "Lumbini",
+      "area": "Kapilvastu Municipality-5, Taulihawa",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-nawalparasi-west",
+      "name": "Nepal Red Cross Society — Nawalparasi West District Chapter",
+      "phones": [
+        "078-520125",
+        "078-520527"
+      ],
+      "district": "Nawalparasi West",
+      "province": "Lumbini",
+      "area": "Ramgram Municipality-5, Parasi Bazar",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-palpa",
+      "name": "Nepal Red Cross Society — Palpa District Chapter",
+      "phones": [
+        "075-520080"
+      ],
+      "district": "Palpa",
+      "province": "Lumbini",
+      "area": "Tansen Municipality-2, Asantole",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-pyuthan",
+      "name": "Nepal Red Cross Society — Pyuthan District Chapter",
+      "phones": [
+        "086-420021"
+      ],
+      "district": "Pyuthan",
+      "province": "Lumbini",
+      "area": "Khalanga, Mallarani-4",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-rolpa",
+      "name": "Nepal Red Cross Society — Rolpa District Chapter",
+      "phones": [
+        "086-440036"
+      ],
+      "district": "Rolpa",
+      "province": "Lumbini",
+      "area": "Rolpa Municipality-2",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-rupandehi",
+      "name": "Nepal Red Cross Society — Rupandehi District Chapter",
+      "phones": [
+        "071-520263"
+      ],
+      "district": "Rupandehi",
+      "province": "Lumbini",
+      "area": "Siddharthanagar Municipality-13, Bhairahawa",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-dailekh",
+      "name": "Nepal Red Cross Society — Dailekh District Chapter",
+      "phones": [
+        "089-420179"
+      ],
+      "district": "Dailekh",
+      "province": "Karnali",
+      "area": "Narayan Municipality-2, Nayabazar",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-dolpa",
+      "name": "Nepal Red Cross Society — Dolpa District Chapter",
+      "phones": [
+        "087-550141"
+      ],
+      "district": "Dolpa",
+      "province": "Karnali",
+      "area": "Dunai-1",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-humla",
+      "name": "Nepal Red Cross Society — Humla District Chapter",
+      "phones": [
+        "087-680130"
+      ],
+      "district": "Humla",
+      "province": "Karnali",
+      "area": "Simikot-5",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-jajarkot",
+      "name": "Nepal Red Cross Society — Jajarkot District Chapter",
+      "phones": [
+        "089-430042"
+      ],
+      "district": "Jajarkot",
+      "province": "Karnali",
+      "area": "Bheri Municipality-3, Thadibazar",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-jumla",
+      "name": "Nepal Red Cross Society — Jumla District Chapter",
+      "phones": [
+        "087-520036"
+      ],
+      "district": "Jumla",
+      "province": "Karnali",
+      "area": "Chandannath Municipality-4, Jumla Bazar",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-kalikot",
+      "name": "Nepal Red Cross Society — Kalikot District Chapter",
+      "phones": [
+        "087-440125"
+      ],
+      "district": "Kalikot",
+      "province": "Karnali",
+      "area": "Manma-5",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-mugu",
+      "name": "Nepal Red Cross Society — Mugu District Chapter",
+      "phones": [
+        "087-460007"
+      ],
+      "district": "Mugu",
+      "province": "Karnali",
+      "area": "Chhayanath Rara Municipality-1, Gamgadi",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-salyan",
+      "name": "Nepal Red Cross Society — Salyan District Chapter",
+      "phones": [
+        "088-520004"
+      ],
+      "district": "Salyan",
+      "province": "Karnali",
+      "area": "Sharada Municipality-2, Khalanga",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-surkhet",
+      "name": "Nepal Red Cross Society — Surkhet District Chapter",
+      "phones": [
+        "083-520310",
+        "083-521670"
+      ],
+      "district": "Surkhet",
+      "province": "Karnali",
+      "area": "Birendranagar Municipality-9",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-achham",
+      "name": "Nepal Red Cross Society — Achham District Chapter",
+      "phones": [
+        "097-620148"
+      ],
+      "district": "Achham",
+      "province": "Sudurpashchim",
+      "area": "Mangalsen Municipality-5",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-baitadi",
+      "name": "Nepal Red Cross Society — Baitadi District Chapter",
+      "phones": [
+        "095-520156",
+        "095-520356"
+      ],
+      "district": "Baitadi",
+      "province": "Sudurpashchim",
+      "area": "Dasharathchand Municipality-1, Gothalapani",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-bajhang",
+      "name": "Nepal Red Cross Society — Bajhang District Chapter",
+      "phones": [
+        "092-421133"
+      ],
+      "district": "Bajhang",
+      "province": "Sudurpashchim",
+      "area": "Jayaprithvi Municipality-4, Chainpur",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-bajura",
+      "name": "Nepal Red Cross Society — Bajura District Chapter",
+      "phones": [
+        "097-541109"
+      ],
+      "district": "Bajura",
+      "province": "Sudurpashchim",
+      "area": "Badimalika Municipality-8",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-dadeldhura",
+      "name": "Nepal Red Cross Society — Dadeldhura District Chapter",
+      "phones": [
+        "096-410140"
+      ],
+      "district": "Dadeldhura",
+      "province": "Sudurpashchim",
+      "area": "Amargadhi Municipality-5",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-darchula",
+      "name": "Nepal Red Cross Society — Darchula District Chapter",
+      "phones": [
+        "093-410066",
+        "096-410133"
+      ],
+      "district": "Darchula",
+      "province": "Sudurpashchim",
+      "area": "Mahakali Municipality-4, Khalanga",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-doti",
+      "name": "Nepal Red Cross Society — Doti District Chapter",
+      "phones": [
+        "094-420228"
+      ],
+      "district": "Doti",
+      "province": "Sudurpashchim",
+      "area": "Dipayal Silgadhi Municipality-1",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-kailali",
+      "name": "Nepal Red Cross Society — Kailali District Chapter",
+      "phones": [
+        "091-521333",
+        "091-523424"
+      ],
+      "district": "Kailali",
+      "province": "Sudurpashchim",
+      "area": "Dhangadhi Sub-Metropolitan-1, Bandevi Road",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "nrcs-district-kanchanpur",
+      "name": "Nepal Red Cross Society — Kanchanpur District Chapter",
+      "phones": [
+        "099-523983",
+        "099-525588"
+      ],
+      "district": "Kanchanpur",
+      "province": "Sudurpashchim",
+      "area": "Bhimdatta Municipality-18",
+      "level": "district",
+      "note": "District Red Cross chapter. It is the published ambulance, blood and disaster line that covers the whole district, including its rural municipalities.",
+      "source": {
+        "name": "Nepal Red Cross Society — Our Presence",
+        "url": "https://nrcs.org/our-presence/"
+      }
+    },
+    {
+      "id": "city-shankarapur-hospital",
+      "name": "Shankarapur Hospital",
+      "phones": [
+        "01-4911032"
+      ],
+      "district": "Kathmandu",
+      "province": "Bagmati",
+      "area": "Jorpati, Kathmandu",
+      "level": "hospital",
+      "source": {
+        "name": "NepMeds — Ambulance list (Nepal)",
+        "url": "https://www.nepmeds.com.np/ambulance"
+      }
+    },
+    {
+      "id": "city-tuth",
+      "name": "Teaching Hospital (TUTH)",
+      "phones": [
+        "01-4412303"
+      ],
+      "district": "Kathmandu",
+      "province": "Bagmati",
+      "area": "Maharajgunj, Kathmandu",
+      "level": "hospital",
+      "note": "Tribhuvan University Teaching Hospital switchboard; ask for the ambulance desk.",
+      "source": {
+        "name": "Tanka Adhikari — आपत्कालीन हेल्पलाइन (emergency helpline directory)",
+        "url": "https://tankaadhikari.com.np/emergency.php"
+      }
+    },
+    {
+      "id": "city-nepal-mediciti",
+      "name": "Nepal Mediciti Hospital",
+      "phones": [
+        "9858777111",
+        "1134"
+      ],
+      "district": "Lalitpur",
+      "province": "Bagmati",
+      "area": "Bhaisepati, Lalitpur",
+      "level": "hospital",
+      "note": "Emergency (24/7) mobile is 9858777111; 1134 is the hospital's emergency short code, reachable only inside Nepal.",
+      "source": {
+        "name": "Nepal Mediciti Hospital — Contact",
+        "url": "https://www.nepalmediciti.com/contact-mediciti-the-best-hospital-in-kathmandu-nepal"
+      }
+    },
+    {
+      "id": "city-bharatpur-hospital",
+      "name": "Bharatpur Hospital",
+      "phones": [
+        "056-527012"
+      ],
+      "district": "Chitwan",
+      "province": "Bagmati",
+      "area": "Bharatpur, Chitwan",
+      "level": "hospital",
+      "source": {
+        "name": "Tanka Adhikari — आपत्कालीन हेल्पलाइन (emergency helpline directory)",
+        "url": "https://tankaadhikari.com.np/emergency.php"
+      }
+    },
+    {
+      "id": "city-college-medical-sciences-chitwan",
+      "name": "College of Medical Sciences",
+      "phones": [
+        "056-524260"
+      ],
+      "district": "Chitwan",
+      "province": "Bagmati",
+      "area": "Bharatpur, Chitwan",
+      "level": "hospital",
+      "source": {
+        "name": "Tanka Adhikari — आपत्कालीन हेल्पलाइन (emergency helpline directory)",
+        "url": "https://tankaadhikari.com.np/emergency.php"
+      }
+    },
+    {
+      "id": "city-chitwan-ambulance",
+      "name": "Chitwan Ambulance",
+      "phones": [
+        "056-520111"
+      ],
+      "district": "Chitwan",
+      "province": "Bagmati",
+      "area": "Bharatpur, Chitwan",
+      "level": "community",
+      "source": {
+        "name": "Tanka Adhikari — आपत्कालीन हेल्पलाइन (emergency helpline directory)",
+        "url": "https://tankaadhikari.com.np/emergency.php"
+      }
+    },
+    {
+      "id": "city-koshi-hospital",
+      "name": "Koshi Hospital",
+      "phones": [
+        "021-525200"
+      ],
+      "district": "Morang",
+      "province": "Koshi",
+      "area": "Biratnagar, Morang",
+      "level": "hospital",
+      "source": {
+        "name": "Tanka Adhikari — आपत्कालीन हेल्पलाइन (emergency helpline directory)",
+        "url": "https://tankaadhikari.com.np/emergency.php"
+      }
+    },
+    {
+      "id": "city-nobel-medical-college",
+      "name": "Nobel Medical College Teaching Hospital",
+      "phones": [
+        "021-531500"
+      ],
+      "district": "Morang",
+      "province": "Koshi",
+      "area": "Biratnagar, Morang",
+      "level": "hospital",
+      "source": {
+        "name": "Tanka Adhikari — आपत्कालीन हेल्पलाइन (emergency helpline directory)",
+        "url": "https://tankaadhikari.com.np/emergency.php"
+      }
+    },
+    {
+      "id": "city-saptakoshi-hospital",
+      "name": "Saptakoshi Hospital & Nursing Home",
+      "phones": [
+        "9842031637"
+      ],
+      "district": "Morang",
+      "province": "Koshi",
+      "area": "Binayak Marg, Biratnagar, Morang",
+      "level": "hospital",
+      "source": {
+        "name": "NepMeds — Ambulance list (Nepal)",
+        "url": "https://www.nepmeds.com.np/ambulance"
+      }
+    },
+    {
+      "id": "city-surakhsya-hospital",
+      "name": "Surakhsya Hospital",
+      "phones": [
+        "9802753797"
+      ],
+      "district": "Morang",
+      "province": "Koshi",
+      "area": "Shahid Marg, Biratnagar, Morang",
+      "level": "hospital",
+      "source": {
+        "name": "NepMeds — Ambulance list (Nepal)",
+        "url": "https://www.nepmeds.com.np/ambulance"
+      }
+    },
+    {
+      "id": "city-bpkihs-dharan",
+      "name": "B. P. Koirala Institute of Health Sciences (BPKIHS)",
+      "phones": [
+        "025-525555"
+      ],
+      "district": "Sunsari",
+      "province": "Koshi",
+      "area": "Ghopa, Dharan, Sunsari",
+      "level": "hospital",
+      "note": "Institute main switchboard in Dharan; ask to be routed to the emergency / ambulance service.",
+      "source": {
+        "name": "B. P. Koirala Institute of Health Sciences — Contact",
+        "url": "https://www.bpkihs.edu/contact"
+      }
+    },
+    {
+      "id": "city-fishtail-hospital",
+      "name": "Fishtail Hospital",
+      "phones": [
+        "9766610044",
+        "061-578999"
+      ],
+      "district": "Kaski",
+      "province": "Gandaki",
+      "area": "Gairapatan, Pokhara, Kaski",
+      "level": "hospital",
+      "note": "Ambulance line is 9766610044; the emergency reception is 061-578999.",
+      "source": {
+        "name": "Fishtail Hospital, Pokhara",
+        "url": "https://www.fishtailhospital.com.np/"
+      }
+    },
+    {
+      "id": "city-caremark-hospital-pokhara",
+      "name": "Caremark Hospital",
+      "phones": [
+        "9851353499",
+        "061-591441"
+      ],
+      "district": "Kaski",
+      "province": "Gandaki",
+      "area": "Lakeside, Pokhara, Kaski",
+      "level": "hospital",
+      "note": "Ground ambulance is 9851353499; the 24/7 hotline is 061-591441. A heli-rescue number (9851171975) is also published for the Annapurna region.",
+      "source": {
+        "name": "Caremark Hospital, Lakeside Pokhara",
+        "url": "https://caremarkhospitals.com/"
+      }
+    },
+    {
+      "id": "city-pahs-pokhara",
+      "name": "Pokhara Academy of Health Sciences — Western Regional Hospital",
+      "phones": [
+        "061-520310",
+        "061-520461"
+      ],
+      "district": "Kaski",
+      "province": "Gandaki",
+      "area": "Ramghat, Pokhara, Kaski",
+      "level": "hospital",
+      "source": {
+        "name": "Pokhara Academy of Health Sciences — Western Regional Hospital",
+        "url": "https://pahs.gov.np/"
+      }
+    },
+    {
+      "id": "city-gandaki-ambulance",
+      "name": "Gandaki Ambulance",
+      "phones": [
+        "061-520111"
+      ],
+      "district": "Kaski",
+      "province": "Gandaki",
+      "area": "Pokhara, Kaski",
+      "level": "community",
+      "source": {
+        "name": "Tanka Adhikari — आपत्कालीन हेल्पलाइन (emergency helpline directory)",
+        "url": "https://tankaadhikari.com.np/emergency.php"
+      }
+    },
+    {
+      "id": "city-lumbini-provincial-hospital",
+      "name": "Lumbini Provincial Hospital",
+      "phones": [
+        "071-520111"
+      ],
+      "district": "Rupandehi",
+      "province": "Lumbini",
+      "area": "Butwal, Rupandehi",
+      "level": "hospital",
+      "source": {
+        "name": "Tanka Adhikari — आपत्कालीन हेल्पलाइन (emergency helpline directory)",
+        "url": "https://tankaadhikari.com.np/emergency.php"
+      }
+    },
+    {
+      "id": "city-ucms-bhairahawa",
+      "name": "Universal College of Medical Sciences",
+      "phones": [
+        "071-523700"
+      ],
+      "district": "Rupandehi",
+      "province": "Lumbini",
+      "area": "Bhairahawa, Rupandehi",
+      "level": "hospital",
+      "source": {
+        "name": "Tanka Adhikari — आपत्कालीन हेल्पलाइन (emergency helpline directory)",
+        "url": "https://tankaadhikari.com.np/emergency.php"
+      }
+    },
+    {
+      "id": "city-lumbini-ambulance",
+      "name": "Lumbini Ambulance",
+      "phones": [
+        "071-540111"
+      ],
+      "district": "Rupandehi",
+      "province": "Lumbini",
+      "area": "Butwal, Rupandehi",
+      "level": "community",
+      "source": {
+        "name": "Tanka Adhikari — आपत्कालीन हेल्पलाइन (emergency helpline directory)",
+        "url": "https://tankaadhikari.com.np/emergency.php"
+      }
+    },
+    {
+      "id": "city-ngmc-kohalpur",
+      "name": "Nepalgunj Medical College Teaching Hospital",
+      "phones": [
+        "081-540404",
+        "9858025219"
+      ],
+      "district": "Banke",
+      "province": "Lumbini",
+      "area": "Das Bigha, Kohalpur, Banke",
+      "level": "hospital",
+      "note": "Teaching hospital inquiry line is 081-540404; the hospital hotline is 9858025219.",
+      "source": {
+        "name": "Nepalgunj Medical College Teaching Hospital — Contact",
+        "url": "https://www.ngmc.edu.np/contact-us"
+      }
+    },
+    {
+      "id": "city-prabhu-hospital-birgunj",
+      "name": "Prabhu Hospital and Research Center",
+      "phones": [
+        "051-520259",
+        "9801559811"
+      ],
+      "district": "Parsa",
+      "province": "Madhesh",
+      "area": "Barrack Road, Panitanki, Birgunj, Parsa",
+      "level": "hospital",
+      "note": "24-hour emergency line is 9801559811; the hospital line is 051-520259.",
+      "source": {
+        "name": "Prabhu Hospital and Research Center, Birgunj",
+        "url": "https://www.prabhuhospital.org/"
+      }
+    },
+    {
+      "id": "city-province-hospital-janakpur",
+      "name": "Province Hospital Janakpur",
+      "phones": [
+        "041-526937",
+        "041-520133"
+      ],
+      "district": "Dhanusha",
+      "province": "Madhesh",
+      "area": "Hospital Road, Janakpur, Dhanusha",
+      "level": "hospital",
+      "note": "Emergency number is 041-526937; the office number is 041-520133.",
+      "source": {
+        "name": "Province Hospital Janakpur — Contact Us",
+        "url": "https://phj.p2.gov.np/contact"
+      }
+    },
+    {
+      "id": "city-dhangadhi-redcross",
+      "name": "Dhangadhi Red Cross Ambulance",
+      "phones": [
+        "9858427770"
+      ],
+      "district": "Kailali",
+      "province": "Sudurpashchim",
+      "area": "Tara Nagar, Dhangadhi, Kailali",
+      "level": "community",
+      "note": "Red Cross ambulance line covering Dhangadhi and Kailali district.",
+      "source": {
+        "name": "NepMeds — Ambulance list (Nepal)",
+        "url": "https://www.nepmeds.com.np/ambulance"
+      }
+    },
+    {
+      "id": "city-province-hospital-karnali",
+      "name": "Province Hospital, Karnali Province",
+      "phones": [
+        "083-520200"
+      ],
+      "district": "Surkhet",
+      "province": "Karnali",
+      "area": "Birendranagar-4, Kalagaun, Surkhet",
+      "level": "hospital",
+      "note": "Emergency (24x7) number of the province hospital at Birendranagar.",
+      "source": {
+        "name": "Province Hospital, Karnali Province (Surkhet)",
+        "url": "https://provincehospital.karnali.gov.np/"
+      }
+    },
+    {
+      "id": "city-kahs-jumla",
+      "name": "Karnali Academy of Health Sciences (KAHS)",
+      "phones": [
+        "9843736730"
+      ],
+      "district": "Jumla",
+      "province": "Karnali",
+      "area": "Chandannath, Jumla",
+      "level": "hospital",
+      "note": "KAHS 24-hour emergency and ambulance service in Jumla.",
+      "source": {
+        "name": "Karnali Academy of Health Sciences — Ambulance Services",
+        "url": "https://kahs.edu.np/services_ambulance-services"
+      }
+    },
+    {
+      "id": "rural-jumla-patarasi-rm",
+      "name": "Patarasi Rural Municipality ambulance",
+      "phones": [
+        "9863163512"
+      ],
+      "district": "Jumla",
+      "province": "Karnali",
+      "level": "municipality",
+      "note": "Rural municipality ambulance service in Jumla, listed by Karnali Academy of Health Sciences (KAHS).",
+      "source": {
+        "name": "Karnali Academy of Health Sciences — Ambulance Services",
+        "url": "https://kahs.edu.np/services_ambulance-services"
+      }
+    },
+    {
+      "id": "rural-jumla-tatopani-rm",
+      "name": "Tatopani Rural Municipality ambulance",
+      "phones": [
+        "9848313606"
+      ],
+      "district": "Jumla",
+      "province": "Karnali",
+      "level": "municipality",
+      "note": "Rural municipality ambulance service in Jumla, listed by Karnali Academy of Health Sciences (KAHS).",
+      "source": {
+        "name": "Karnali Academy of Health Sciences — Ambulance Services",
+        "url": "https://kahs.edu.np/services_ambulance-services"
+      }
+    },
+    {
+      "id": "rural-jumla-hima-rm",
+      "name": "Hima Rural Municipality ambulance",
+      "phones": [
+        "9866164136"
+      ],
+      "district": "Jumla",
+      "province": "Karnali",
+      "level": "municipality",
+      "note": "Rural municipality ambulance service in Jumla, listed by Karnali Academy of Health Sciences (KAHS).",
+      "source": {
+        "name": "Karnali Academy of Health Sciences — Ambulance Services",
+        "url": "https://kahs.edu.np/services_ambulance-services"
+      }
+    },
+    {
+      "id": "rural-jumla-tila-rm",
+      "name": "Tila Rural Municipality ambulance",
+      "phones": [
+        "9868971015"
+      ],
+      "district": "Jumla",
+      "province": "Karnali",
+      "level": "municipality",
+      "note": "Rural municipality ambulance service in Jumla, listed by Karnali Academy of Health Sciences (KAHS).",
+      "source": {
+        "name": "Karnali Academy of Health Sciences — Ambulance Services",
+        "url": "https://kahs.edu.np/services_ambulance-services"
+      }
+    },
+    {
+      "id": "rural-jumla-sinja-rm",
+      "name": "Sinja Rural Municipality ambulance",
+      "phones": [
+        "9868368203"
+      ],
+      "district": "Jumla",
+      "province": "Karnali",
+      "level": "municipality",
+      "note": "Rural municipality ambulance service in Jumla, listed by Karnali Academy of Health Sciences (KAHS).",
+      "source": {
+        "name": "Karnali Academy of Health Sciences — Ambulance Services",
+        "url": "https://kahs.edu.np/services_ambulance-services"
+      }
+    },
+    {
+      "id": "rural-jumla-kanakasundari-rm",
+      "name": "Kanakasundari Rural Municipality ambulance",
+      "phones": [
+        "9847642209"
+      ],
+      "district": "Jumla",
+      "province": "Karnali",
+      "level": "municipality",
+      "note": "Rural municipality ambulance service in Jumla, listed by Karnali Academy of Health Sciences (KAHS).",
+      "source": {
+        "name": "Karnali Academy of Health Sciences — Ambulance Services",
+        "url": "https://kahs.edu.np/services_ambulance-services"
+      }
+    },
+    {
+      "id": "rural-sankhuwasabha-khandbari-municipality",
+      "name": "Khandbari Municipality ambulance",
+      "phones": [
+        "9862033913"
+      ],
+      "district": "Sankhuwasabha",
+      "province": "Koshi",
+      "area": "Khandbari, Sankhuwasabha",
+      "level": "municipality",
+      "note": "Ambulance run by Khandbari Municipality; the driver line is published in the district ambulance register of the District Administration Office.",
+      "source": {
+        "name": "District Administration Office Sankhuwasabha — एम्बुलेन्स सेवा व्यवस्थापन",
+        "url": "https://daosankhuwasabha.moha.gov.np/page/ema-b-l-na-sa-sa-va-va-yavasa-tha-pana-1"
+      }
+    },
+    {
+      "id": "rural-sankhuwasabha-chainpur-municipality",
+      "name": "Chainpur Municipality ambulance",
+      "phones": [
+        "9842962288"
+      ],
+      "district": "Sankhuwasabha",
+      "province": "Koshi",
+      "area": "Chainpur, Sankhuwasabha",
+      "level": "municipality",
+      "note": "Ambulance run by Chainpur Municipality; the driver line is published in the district ambulance register of the District Administration Office.",
+      "source": {
+        "name": "District Administration Office Sankhuwasabha — एम्बुलेन्स सेवा व्यवस्थापन",
+        "url": "https://daosankhuwasabha.moha.gov.np/page/ema-b-l-na-sa-sa-va-va-yavasa-tha-pana-1"
+      }
+    },
+    {
+      "id": "rural-sankhuwasabha-madi-municipality",
+      "name": "Madi Municipality ambulance",
+      "phones": [
+        "9811033002"
+      ],
+      "district": "Sankhuwasabha",
+      "province": "Koshi",
+      "area": "Madi, Sankhuwasabha",
+      "level": "municipality",
+      "note": "Ambulance run by Madi Municipality; the driver line is published in the district ambulance register of the District Administration Office.",
+      "source": {
+        "name": "District Administration Office Sankhuwasabha — एम्बुलेन्स सेवा व्यवस्थापन",
+        "url": "https://daosankhuwasabha.moha.gov.np/page/ema-b-l-na-sa-sa-va-va-yavasa-tha-pana-1"
+      }
+    },
+    {
+      "id": "rural-sankhuwasabha-chichila-rm",
+      "name": "Chichila Rural Municipality ambulance",
+      "phones": [
+        "9742125125"
+      ],
+      "district": "Sankhuwasabha",
+      "province": "Koshi",
+      "area": "Chichila, Sankhuwasabha",
+      "level": "municipality",
+      "note": "Ambulance run by Chichila Rural Municipality; the driver line is published in the district ambulance register of the District Administration Office.",
+      "source": {
+        "name": "District Administration Office Sankhuwasabha — एम्बुलेन्स सेवा व्यवस्थापन",
+        "url": "https://daosankhuwasabha.moha.gov.np/page/ema-b-l-na-sa-sa-va-va-yavasa-tha-pana-1"
+      }
+    },
+    {
+      "id": "rural-sankhuwasabha-makalu-rm",
+      "name": "Makalu Rural Municipality ambulance",
+      "phones": [
+        "9842099209"
+      ],
+      "district": "Sankhuwasabha",
+      "province": "Koshi",
+      "area": "Makalu, Sankhuwasabha",
+      "level": "municipality",
+      "note": "Ambulance run by Makalu Rural Municipality; the driver line is published in the district ambulance register of the District Administration Office.",
+      "source": {
+        "name": "District Administration Office Sankhuwasabha — एम्बुलेन्स सेवा व्यवस्थापन",
+        "url": "https://daosankhuwasabha.moha.gov.np/page/ema-b-l-na-sa-sa-va-va-yavasa-tha-pana-1"
+      }
+    },
+    {
+      "id": "rural-gulmi-rurukshetra-rm",
+      "name": "Rurukshetra Rural Municipality ambulance",
+      "phones": [
+        "9869793304"
+      ],
+      "district": "Gulmi",
+      "province": "Lumbini",
+      "area": "Rurukshetra, Gulmi",
+      "level": "municipality",
+      "note": "Ambulance run by Rurukshetra Rural Municipality; driver line published in the District Administration Office, Gulmi ambulance register.",
+      "source": {
+        "name": "District Administration Office Gulmi — एम्बुलेन्सहरुको विवरण",
+        "url": "https://daogulmi.moha.gov.np/post/ema-b-l-na-sahara-ka-va-varanae"
+      }
+    },
+    {
+      "id": "rural-gulmi-isma-rajsthal-health-post",
+      "name": "Isma Rural Municipality — Rajsthal Health Post ambulance",
+      "phones": [
+        "9867423994"
+      ],
+      "district": "Gulmi",
+      "province": "Lumbini",
+      "area": "Rajsthal, Isma, Gulmi",
+      "level": "community",
+      "note": "Health-post ambulance under Isma Rural Municipality; driver line published in the District Administration Office, Gulmi ambulance register.",
+      "source": {
+        "name": "District Administration Office Gulmi — एम्बुलेन्सहरुको विवरण",
+        "url": "https://daogulmi.moha.gov.np/post/ema-b-l-na-sahara-ka-va-varanae"
+      }
+    },
+    {
+      "id": "rural-gulmi-dhurkot-pipaldhara-health-post",
+      "name": "Dhurkot Rural Municipality — Pipaldhara Health Post ambulance",
+      "phones": [
+        "9866134536"
+      ],
+      "district": "Gulmi",
+      "province": "Lumbini",
+      "area": "Pipaldhara, Dhurkot, Gulmi",
+      "level": "community",
+      "note": "Health-post ambulance under Dhurkot Rural Municipality; driver line published in the District Administration Office, Gulmi ambulance register.",
+      "source": {
+        "name": "District Administration Office Gulmi — एम्बुलेन्सहरुको विवरण",
+        "url": "https://daogulmi.moha.gov.np/post/ema-b-l-na-sahara-ka-va-varanae"
+      }
+    },
+    {
+      "id": "rural-dhading-thakre-rm",
+      "name": "Thakre Rural Municipality ambulance",
+      "phones": [
+        "9841068149",
+        "9851157098"
+      ],
+      "district": "Dhading",
+      "province": "Bagmati",
+      "area": "Thakre, Dhading",
+      "level": "municipality",
+      "note": "Two ambulance driver lines operated by Thakre Rural Municipality, from the Dhading Post phone directory.",
+      "source": {
+        "name": "Dhading Post — धादिङको महत्वपूर्ण फोन नम्बरहरु (phone directory)",
+        "url": "https://dhadingpost.com/phone-diary/"
+      }
+    },
+    {
+      "id": "rural-dhading-ganga-jamuna-rm",
+      "name": "Ganga Jamuna Rural Municipality — Phulkharka ambulance",
+      "phones": [
+        "9851277521"
+      ],
+      "district": "Dhading",
+      "province": "Bagmati",
+      "area": "Phulkharka, Ganga Jamuna, Dhading",
+      "level": "municipality",
+      "note": "Ambulance operated by Ganga Jamuna Rural Municipality at Phulkharka, from the Dhading Post phone directory.",
+      "source": {
+        "name": "Dhading Post — धादिङको महत्वपूर्ण फोन नम्बरहरु (phone directory)",
+        "url": "https://dhadingpost.com/phone-diary/"
+      }
+    },
+    {
+      "id": "rural-dhading-gajuri-rm",
+      "name": "Gajuri Rural Municipality ambulance",
+      "phones": [
+        "9861834063"
+      ],
+      "district": "Dhading",
+      "province": "Bagmati",
+      "area": "Gajuri, Dhading",
+      "level": "municipality",
+      "note": "Ambulance operated by Gajuri Rural Municipality, from the Dhading Post phone directory.",
+      "source": {
+        "name": "Dhading Post — धादिङको महत्वपूर्ण फोन नम्बरहरु (phone directory)",
+        "url": "https://dhadingpost.com/phone-diary/"
+      }
+    },
+    {
+      "id": "rural-dhading-galchhi-rm",
+      "name": "Galchhi Rural Municipality ambulance",
+      "phones": [
+        "9840906010"
+      ],
+      "district": "Dhading",
+      "province": "Bagmati",
+      "area": "Galchhi, Dhading",
+      "level": "municipality",
+      "note": "Ambulance operated by Galchhi Rural Municipality, from the Dhading Post phone directory.",
+      "source": {
+        "name": "Dhading Post — धादिङको महत्वपूर्ण फोन नम्बरहरु (phone directory)",
+        "url": "https://dhadingpost.com/phone-diary/"
+      }
+    },
+    {
+      "id": "rural-sindhupalchok-jugal-rm",
+      "name": "Jugal Rural Municipality ambulance",
+      "phones": [
+        "9843964922"
+      ],
+      "district": "Sindhupalchok",
+      "province": "Bagmati",
+      "area": "Chanaute, Jugal, Sindhupalchok",
+      "level": "municipality",
+      "note": "Rural municipality ambulance line listed in the Namaste Sindhupalchowk ambulance directory.",
+      "source": {
+        "name": "Namaste Sindhupalchowk — Ambulance Services in Nepal with their Contact Numbers",
+        "url": "https://www.namastesindhupalchowk.com/blog/ambulance-service-nepal"
+      }
+    },
+    {
+      "id": "rural-sindhupalchok-bhotekoshi-rm",
+      "name": "Bhotekoshi Rural Municipality ambulance",
+      "phones": [
+        "9843431705",
+        "9865993510"
+      ],
+      "district": "Sindhupalchok",
+      "province": "Bagmati",
+      "area": "Bhotekoshi, Sindhupalchok",
+      "level": "municipality",
+      "note": "Two rural municipality ambulance lines listed in the Namaste Sindhupalchowk ambulance directory.",
+      "source": {
+        "name": "Namaste Sindhupalchowk — Ambulance Services in Nepal with their Contact Numbers",
+        "url": "https://www.namastesindhupalchowk.com/blog/ambulance-service-nepal"
+      }
+    },
+    {
+      "id": "rural-bara-kolhabi-municipality",
+      "name": "Kolhabi Municipality ambulance",
+      "phones": [
+        "9811188963",
+        "9845666969",
+        "9845266160"
+      ],
+      "district": "Bara",
+      "province": "Madhesh",
+      "area": "Kolhabi, Bara",
+      "level": "municipality",
+      "note": "Municipality ambulance lines listed in the Namaste Sindhupalchowk ambulance directory.",
+      "source": {
+        "name": "Namaste Sindhupalchowk — Ambulance Services in Nepal with their Contact Numbers",
+        "url": "https://www.namastesindhupalchowk.com/blog/ambulance-service-nepal"
+      }
+    },
+    {
+      "id": "rural-mahottari-rm",
+      "name": "Mahottari Rural Municipality ambulance",
+      "phones": [
+        "9854032510"
+      ],
+      "district": "Mahottari",
+      "province": "Madhesh",
+      "level": "municipality",
+      "note": "Rural municipality ambulance line listed in the Namaste Sindhupalchowk ambulance directory.",
+      "source": {
+        "name": "Namaste Sindhupalchowk — Ambulance Services in Nepal with their Contact Numbers",
+        "url": "https://www.namastesindhupalchowk.com/blog/ambulance-service-nepal"
+      }
+    },
+    {
+      "id": "rural-saptari-saptakoshi-municipality",
+      "name": "Saptakoshi Municipality ambulance (सप्तकोशी नगरपालिका)",
+      "phones": [
+        "031-550019"
+      ],
+      "district": "Saptari",
+      "province": "Madhesh",
+      "level": "municipality",
+      "note": "Ambulance service of Saptakoshi Municipality, listed on the Rupani Rural Municipality emergency-number page.",
+      "source": {
+        "name": "Rupani Rural Municipality (Saptari) — Emergency Number",
+        "url": "https://rupanimun.gov.np/content/emergency-number"
+      }
+    },
+    {
+      "id": "rural-bajhang-daulichaur-health-post",
+      "name": "Daulichaur Health Post ambulance (Surma Rural Municipality)",
+      "phones": [
+        "9868671909"
+      ],
+      "district": "Bajhang",
+      "province": "Sudurpashchim",
+      "area": "Daulichaur, Surma, Bajhang",
+      "level": "community",
+      "note": "Ambulance number published for Daulichaur Health Post, ward 1, Surma Rural Municipality; from the National Health Facility Registry as republished by Nepal Next.",
+      "source": {
+        "name": "Nepal Next — Surma Rural Municipality (Bajhang) services register",
+        "url": "https://www.nepalnext.com/sajha/bajhang-surma"
+      }
+    }
+  ]
+}

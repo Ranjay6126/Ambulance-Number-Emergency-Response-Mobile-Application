@@ -26,6 +26,10 @@ COPY --from=build --chown=node:node /app/node_modules ./node_modules
 COPY --from=build --chown=node:node /app/dist ./dist
 COPY --from=build --chown=node:node /app/package.json ./package.json
 
+# The directory snapshot the API serves. It lives outside `dist` because it is
+# data, not compiled output, so it is copied in explicitly.
+COPY --chown=node:node data ./data
+
 ENV PORT=4000
 EXPOSE 4000
 

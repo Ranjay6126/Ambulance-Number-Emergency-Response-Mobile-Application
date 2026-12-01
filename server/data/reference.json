@@ -1,0 +1,225 @@
+{
+  "generatedFrom": "ambulanceDirectory.ts",
+  "generatedAt": "2026-12-01T16:54:05.772Z",
+  "nationalAmbulanceNumber": "102",
+  "provinces": [
+    "Koshi",
+    "Madhesh",
+    "Bagmati",
+    "Gandaki",
+    "Lumbini",
+    "Karnali",
+    "Sudurpashchim"
+  ],
+  "emergencyNumbers": [
+    {
+      "id": "ambulance",
+      "label": "Ambulance",
+      "number": "102",
+      "description": "Nepal's toll-free, round-the-clock ambulance dispatch (Nepal Ambulance Service / HEOC).",
+      "source": {
+        "name": "Nepal Ambulance Service — contact page",
+        "url": "https://nepalambulanceservice.org/contact"
+      }
+    },
+    {
+      "id": "police",
+      "label": "Nepal Police",
+      "number": "100",
+      "description": "Police control room — rescue, accidents, crime and anything you are unsure about.",
+      "source": {
+        "name": "Imperial College of Engineering — Emergency help in Nepal",
+        "url": "https://icenepal.com/emergency"
+      }
+    },
+    {
+      "id": "fire",
+      "label": "Fire Brigade",
+      "number": "101",
+      "description": "Fire, building collapse and structural rescue.",
+      "source": {
+        "name": "Imperial College of Engineering — Emergency help in Nepal",
+        "url": "https://icenepal.com/emergency"
+      }
+    },
+    {
+      "id": "traffic",
+      "label": "Traffic Police",
+      "number": "103",
+      "description": "Road accidents and whether a route is open — worth calling before you travel.",
+      "source": {
+        "name": "Imperial College of Engineering — Emergency help in Nepal",
+        "url": "https://icenepal.com/emergency"
+      }
+    },
+    {
+      "id": "tourist-police",
+      "label": "Tourist Police",
+      "number": "1144",
+      "description": "For visitors and trekkers. Also on 01-4247041 and +977-9851289444.",
+      "source": {
+        "name": "Imperial College of Engineering — Emergency help in Nepal",
+        "url": "https://icenepal.com/emergency"
+      }
+    },
+    {
+      "id": "red-cross",
+      "label": "Nepal Red Cross Society",
+      "number": "1130",
+      "description": "NRCS toll-free line for ambulance, blood and disaster support.",
+      "source": {
+        "name": "The Rising Nepal — NRCS blood appeal (toll-free 1130)",
+        "url": "https://www.risingnepaldaily.com/news/88148"
+      }
+    },
+    {
+      "id": "disaster",
+      "label": "Disaster Helpline",
+      "number": "1234",
+      "description": "Ministry of Home Affairs disaster and rescue coordination, extended to all districts.",
+      "source": {
+        "name": "Nepalnews — Disaster hotline 1234 extended to all districts",
+        "url": "https://english.nepalnews.com/s/nation/disaster-hotline-1234-extended-to-all-districts-to-enhance-rescue-operations/"
+      }
+    },
+    {
+      "id": "health",
+      "label": "Health Emergency Centre",
+      "number": "1115",
+      "description": "Ministry of Health and Population — health advice and which hospital is taking patients.",
+      "source": {
+        "name": "Imperial College of Engineering — Emergency help in Nepal",
+        "url": "https://icenepal.com/emergency"
+      }
+    },
+    {
+      "id": "home-ministry",
+      "label": "Home Ministry Control Room",
+      "number": "1112",
+      "description": "National disaster control room coordinating rescue across districts.",
+      "source": {
+        "name": "Imperial College of Engineering — Emergency help in Nepal",
+        "url": "https://icenepal.com/emergency"
+      }
+    },
+    {
+      "id": "women",
+      "label": "Women Helpline (Khabar Garau)",
+      "number": "1145",
+      "description": "National Women Commission — 24-hour support for women and girls.",
+      "source": {
+        "name": "Imperial College of Engineering — Emergency help in Nepal",
+        "url": "https://icenepal.com/emergency"
+      }
+    },
+    {
+      "id": "child",
+      "label": "Child Helpline (CWIN)",
+      "number": "1098",
+      "description": "For a child who is missing, unaccompanied or at risk.",
+      "source": {
+        "name": "Imperial College of Engineering — Emergency help in Nepal",
+        "url": "https://icenepal.com/emergency"
+      }
+    },
+    {
+      "id": "hello-sarkar",
+      "label": "Hello Sarkar (PM Office)",
+      "number": "1111",
+      "description": "Prime Minister's Office grievance line — for when a government office is not responding.",
+      "source": {
+        "name": "Imperial College of Engineering — Emergency help in Nepal",
+        "url": "https://icenepal.com/emergency"
+      }
+    }
+  ],
+  "provincePoliceOffices": [
+    {
+      "province": "Koshi",
+      "city": "Biratnagar",
+      "phones": [
+        "021-437001"
+      ],
+      "districts": "Bhojpur, Dhankuta, Ilam, Jhapa, Khotang, Morang, Okhaldhunga, Panchthar, Sankhuwasabha, Solukhumbu, Sunsari, Taplejung, Terhathum, Udayapur",
+      "source": {
+        "name": "Imperial College of Engineering — Emergency help in Nepal",
+        "url": "https://icenepal.com/emergency"
+      }
+    },
+    {
+      "province": "Madhesh",
+      "city": "Janakpur",
+      "phones": [
+        "9854029742"
+      ],
+      "districts": "Bara, Dhanusha, Mahottari, Parsa, Rautahat, Saptari, Sarlahi, Siraha",
+      "source": {
+        "name": "Imperial College of Engineering — Emergency help in Nepal",
+        "url": "https://icenepal.com/emergency"
+      }
+    },
+    {
+      "province": "Bagmati",
+      "city": "Hetauda",
+      "phones": [
+        "057-521499",
+        "9855090240"
+      ],
+      "districts": "Bhaktapur, Chitwan, Dhading, Dolakha, Kathmandu, Kavrepalanchok, Lalitpur, Makwanpur, Nuwakot, Ramechhap, Rasuwa, Sindhuli, Sindhupalchok",
+      "source": {
+        "name": "Imperial College of Engineering — Emergency help in Nepal",
+        "url": "https://icenepal.com/emergency"
+      }
+    },
+    {
+      "province": "Gandaki",
+      "city": "Pokhara",
+      "phones": [
+        "061-462500",
+        "9856028433"
+      ],
+      "districts": "Baglung, Gorkha, Kaski, Lamjung, Manang, Mustang, Myagdi, Nawalpur, Parbat, Syangja, Tanahun",
+      "source": {
+        "name": "Imperial College of Engineering — Emergency help in Nepal",
+        "url": "https://icenepal.com/emergency"
+      }
+    },
+    {
+      "province": "Lumbini",
+      "city": "Tulsipur (Dang)",
+      "phones": [
+        "082-523410"
+      ],
+      "districts": "Arghakhanchi, Banke, Bardiya, Dang, Eastern Rukum, Gulmi, Kapilvastu, Nawalparasi West, Palpa, Pyuthan, Rolpa, Rupandehi",
+      "source": {
+        "name": "Imperial College of Engineering — Emergency help in Nepal",
+        "url": "https://icenepal.com/emergency"
+      }
+    },
+    {
+      "province": "Karnali",
+      "city": "Birendranagar (Surkhet)",
+      "phones": [
+        "083-520811"
+      ],
+      "districts": "Dailekh, Dolpa, Humla, Jajarkot, Jumla, Kalikot, Mugu, Salyan, Surkhet, Western Rukum",
+      "source": {
+        "name": "Imperial College of Engineering — Emergency help in Nepal",
+        "url": "https://icenepal.com/emergency"
+      }
+    },
+    {
+      "province": "Sudurpashchim",
+      "city": "Dhangadhi",
+      "phones": [
+        "091-521103",
+        "9858490050"
+      ],
+      "districts": "Achham, Baitadi, Bajhang, Bajura, Dadeldhura, Darchula, Doti, Kailali, Kanchanpur",
+      "source": {
+        "name": "Imperial College of Engineering — Emergency help in Nepal",
+        "url": "https://icenepal.com/emergency"
+      }
+    }
+  ]
+}
