@@ -1,5 +1,6 @@
 import { Router } from "express";
 import { providersRouter } from "./providers.js";
+import { searchRouter } from "./search.js";
 
 /**
  * Every data endpoint, mounted once under the API prefix. Each resource gets a
@@ -8,5 +9,6 @@ import { providersRouter } from "./providers.js";
 export function createApiRouter(): Router {
   const router = Router();
   router.use("/providers", providersRouter);
+  router.use("/search", searchRouter);
   return router;
 }
