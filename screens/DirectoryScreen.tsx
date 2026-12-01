@@ -3,11 +3,14 @@ import { FlatList, Pressable, ScrollView, StyleSheet, Text, View } from "react-n
 import type { LocationObjectCoords } from "expo-location";
 import { colors, radius, spacing, typography } from "../theme";
 import { AmbulanceCard } from "../components/AmbulanceCard";
-import { Chip, EmptyState, Icon, NoticeCard, ScreenTitle, SearchField, Segmented } from "../components/ui";
+import { Chip, EmptyState, Icon, NoticeCard, Pill, ScreenTitle, SearchField, Segmented } from "../components/ui";
+import type { IconName, Tone } from "../components/ui";
 import { callPhone, cleanText, coordsToOrigin, openMapsDirections, openUrl } from "../lib/links";
 import { pageContainer, useResponsive } from "../lib/responsive";
 import { searchDirectory } from "../lib/search";
 import { useDebouncedValue } from "../lib/useDebounce";
+import { apiEnabled } from "../lib/api";
+import { useLiveDirectory, type LiveStatus } from "../lib/useLiveDirectory";
 import { useSaved } from "../lib/favorites";
 import {
   ambulanceDirectory,
@@ -32,6 +35,17 @@ const SEGMENTS: { key: Segment; label: string; icon: "list" | "phone" }[] = [
   { key: "Helplines", label: "Helplines", icon: "phone" },
 ];
 
+/**
+ * The badge beside the result count. It tells the user where the numbers came
+ * from, so they never have to wonder whether the list is fresh or the bundled
+ * offline copy.
+ */
+const LIVE_STATUS: Record<LiveStatus, { label: string; tone: Tone; icon: IconName }> = {
+  connecting: { label: "Connecting", tone: "info", icon: "refresh" },
+  live: { label: "Live directory", tone: "success", icon: "globe" },
+  offline: { label: "Offline copy", tone: "neutral", icon: "lock" },
+};
+
 export function DirectoryScreen({ location }: Props) {
   const layout = useResponsive();
   const saved = useSaved();
@@ -42,14 +56,19 @@ export function DirectoryScreen({ location }: Props) {
 
   const origin = coordsToOrigin(location);
   const debouncedQuery = useDebouncedValue(query, 180);
+  const live = useLiveDirectory(debouncedQuery, province);
 
   const results = useMemo(() => {
-    const base = searchDirectory(debouncedQuery, { province: savedOnly ? "All" : province });
-    if (!savedOnly) {
-      return base;
+    if (savedOnly) {
+      const savedMatches = searchDirectory(debouncedQuery, { province: "All" });
+      return savedMatches.filter((item) => saved.ids.includes(item.id));
     }
-    return base.filter((item) => saved.ids.includes(item.id));
-  }, [debouncedQuery, province, savedOnly, saved.ids]);
+    // When the service answered, its ranked, province-filtered list wins.
+    if (live.items) {
+      return live.items;
+    }
+    return searchDirectory(debouncedQuery, { province });
+  }, [debouncedQuery, province, savedOnly, saved.ids, live.items]);
 
   const routeTo = useCallback(
     (item: AmbulanceListing) => openMapsDirections({ destination: listingLocation(item), origin }),
@@ -208,10 +227,19 @@ export function DirectoryScreen({ location }: Props) {
             )}
           </ScrollView>
 
-          <Text style={styles.resultCount}>
-            {results.length} {savedOnly ? "saved" : ""} {results.length === 1 ? "contact" : "contacts"}
-            {savedOnly ? "" : province === "All" ? "" : ` in ${province}`}
-          </Text>
+          <View style={styles.resultRow}>
+            <Text style={styles.resultCount}>
+              {results.length} {savedOnly ? "saved" : ""} {results.length === 1 ? "contact" : "contacts"}
+              {savedOnly ? "" : province === "All" ? "" : ` in ${province}`}
+            </Text>
+            {apiEnabled ? (
+              <Pill
+                label={LIVE_STATUS[live.status].label}
+                tone={LIVE_STATUS[live.status].tone}
+                icon={LIVE_STATUS[live.status].icon}
+              />
+            ) : null}
+          </View>
         </>
       }
       ListEmptyComponent={
@@ -240,7 +268,14 @@ const styles = StyleSheet.create({
   searchWrap: { marginTop: spacing.lg },
 
   chips: { gap: spacing.sm, paddingVertical: spacing.sm + 2, paddingBottom: spacing.md },
-  resultCount: { color: colors.neutral, fontSize: typography.size.sm, fontWeight: typography.weight.bold, marginBottom: spacing.md },
+  resultRow: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "space-between",
+    gap: spacing.sm,
+    marginBottom: spacing.md,
+  },
+  resultCount: { color: colors.neutral, fontSize: typography.size.sm, fontWeight: typography.weight.bold, flexShrink: 1 },
 
   column: { gap: spacing.md },
   cell: { flex: 1 },

@@ -17,6 +17,9 @@ ambulance directory on your phone, with one-tap calling and road routing through
   open the real road route (with live roads and traffic) in Google Maps. No map key required.
 - **Offline friendly** — the whole directory ships inside the app, so numbers are available
   without mobile data.
+- **Optional live directory** — point the app at the included [SwiftCare API](server/README.md)
+  with `EXPO_PUBLIC_API_URL` and search results come from the service (ranked, with a live
+  badge). Without it, or with no signal, the app silently falls back to the bundled copy.
 - **Validated links and calls** — every number is format-checked and every external link is
   scheme-checked before it opens, so a bad entry cannot launch a bad URL.
 - **Privacy by design** — the position is rounded before it is used and never leaves the device.
@@ -30,18 +33,31 @@ ambulance directory on your phone, with one-tap calling and road routing through
 | [theme.ts](theme.ts) | Colours, radii, spacing and shadows used everywhere. |
 | [ambulanceDirectory.ts](ambulanceDirectory.ts) | All directory data: national short codes, province police offices and provider listings, each with its public source. |
 | [lib/links.ts](lib/links.ts) | Dialer and Google Maps deep-link helpers, with the URL and phone validation used everywhere. |
+| [lib/api.ts](lib/api.ts) | Offline-safe client for the SwiftCare API; every call degrades to `null` so the app never depends on the network. |
+| [lib/useLiveDirectory.ts](lib/useLiveDirectory.ts) | Hook that overlays API results (and a live/offline badge) on the bundled directory. |
 | [lib/validate.ts](lib/validate.ts) | Start-up audit of the directory: bad numbers and unsafe source links are dropped. |
 | [lib/tabs.ts](lib/tabs.ts) | Tab definitions. |
 | [components/ui.tsx](components/ui.tsx) | Reusable UI pieces (Icon, Chip, SectionHeader, CallButton, NoticeCard…). |
 | [components/AmbulanceCard.tsx](components/AmbulanceCard.tsx) | A single provider card. |
 | [screens/](screens) | Home, Directory, Routes and Profile screens. |
+| [server/](server) | The SwiftCare API — a standalone Node + TypeScript + Express service that serves the same directory. See [server/README.md](server/README.md). |
 
 ## Run it
+
+The app runs on its own, fully offline:
 
 ```bash
 npm install
 npm start          # then press a / i / w for Android, iOS or web
 npm run typecheck  # TypeScript check
+```
+
+To enable the live directory, start the API and pass its origin to the app:
+
+```bash
+npm run api:install   # once
+npm run api:dev       # terminal 1 — the API on http://localhost:4000
+EXPO_PUBLIC_API_URL=http://localhost:4000 npm start   # terminal 2
 ```
 
 ## Data & coverage
@@ -70,8 +86,10 @@ Jumla, Sankhuwasabha, Gulmi, Dhading, Sindhupalchok, Bara, Saptari and Bajhang.
 
 The app is deliberately small and closed, so the attack surface stays small:
 
-- **Nothing leaves the phone.** There is no account, no analytics, no tracking and no server.
-  The directory is bundled at build time and works without data.
+- **Offline by default.** There is no account, no analytics and no tracking. The directory is
+  bundled at build time and works without data; only if you configure `EXPO_PUBLIC_API_URL`
+  does the app send a search term (and province) to your own API, and it falls back to the
+  bundled copy the moment that API is unreachable.
 - **No API keys.** Maps and directions are opened as plain Google Maps deep links, so there is
   no key to leak or rotate.
 - **Every dial and link is checked.** [lib/links.ts](lib/links.ts) only allows `http`, `https`
