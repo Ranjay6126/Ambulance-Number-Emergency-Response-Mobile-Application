@@ -1,6 +1,9 @@
+import compression from "compression";
 import express, { type Express, type Request, type Response } from "express";
 import { API_PREFIX, SERVICE_NAME, SERVICE_VERSION } from "./meta.js";
 import { httpLogger } from "./middleware/httpLogger.js";
+import { apiRateLimit } from "./middleware/rateLimit.js";
+import { corsMiddleware, securityHeaders } from "./middleware/security.js";
 import { healthRouter } from "./routes/health.js";
 import { createApiRouter } from "./routes/index.js";
 
@@ -23,8 +26,16 @@ export function createApp(): Express {
   app.disable("x-powered-by");
   app.set("trust proxy", true);
 
+  // Hardening headers, CORS and gzip, applied to every response.
+  app.use(securityHeaders);
+  app.use(corsMiddleware);
+  app.use(compression());
+
   // One structured log line per request, with a correlation id.
   app.use(httpLogger);
+
+  // Throttle before doing any work; health probes are exempt.
+  app.use(apiRateLimit);
 
   // Requests are tiny JSON-free GETs, so a small cap is generous.
   app.use(express.json({ limit: "16kb" }));
