@@ -1,11 +1,11 @@
 import React from "react";
 import { StyleSheet, View, type StyleProp, type ViewStyle } from "react-native";
-import { BlurView } from "expo-blur";
-import { glass, radius, shadow } from "../theme";
+import { glass, radius } from "../theme";
+import { LiquidGlass } from "./LiquidGlass";
 
 type GlassProps = {
   children?: React.ReactNode;
-  /** Margins, padding and sizing for the outer surface. */
+  /** Margins, padding and sizing for the surface. */
   style?: StyleProp<ViewStyle>;
   /** Corner radius of the panel. */
   corner?: number;
@@ -23,9 +23,9 @@ type GlassProps = {
 };
 
 /**
- * A glassmorphism panel: a translucent white film over a blur of whatever sits
- * behind it, with a hairline rim. The blur is clipped to the panel's corners by
- * an inner view, so the shadow on the outer view is never cut off.
+ * A frosted panel: the LiquidGlass material with a translucent white film on
+ * top, which is what keeps text legible on glass. The `sheen` value dials that
+ * film from faint (over colour) to strong (over content).
  */
 export function Glass({
   children,
@@ -37,29 +37,13 @@ export function Glass({
   elevated = true,
 }: GlassProps) {
   return (
-    <View
-      style={[
-        elevated ? shadow.card : null,
-        { borderRadius: corner, backgroundColor: glass.tint },
-        style,
-      ]}
-    >
-      <View style={[styles.clip, { borderRadius: corner }]}>
-        {blur ? <BlurView intensity={intensity} tint="light" style={StyleSheet.absoluteFill} /> : null}
-        <View
-          style={[
-            StyleSheet.absoluteFill,
-            {
-              borderRadius: corner,
-              backgroundColor: `rgba(255,255,255,${sheen})`,
-              borderWidth: 1,
-              borderColor: glass.border,
-            },
-          ]}
-        />
-        {children}
-      </View>
-    </View>
+    <LiquidGlass corner={corner} intensity={intensity} blur={blur} elevated={elevated} style={style}>
+      <View
+        pointerEvents="none"
+        style={[StyleSheet.absoluteFill, { borderRadius: corner, backgroundColor: `rgba(255,255,255,${sheen})` }]}
+      />
+      {children}
+    </LiquidGlass>
   );
 }
 
@@ -81,8 +65,6 @@ export function AmbientBackground() {
 }
 
 const styles = StyleSheet.create({
-  clip: { overflow: "hidden" },
-
   blob: {
     position: "absolute",
     width: 12,
