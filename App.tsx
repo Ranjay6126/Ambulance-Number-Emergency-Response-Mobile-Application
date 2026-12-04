@@ -3,9 +3,9 @@ import { Alert, Pressable, StyleSheet, Text, View } from "react-native";
 import { SafeAreaProvider, SafeAreaView, useSafeAreaInsets } from "react-native-safe-area-context";
 import { StatusBar } from "expo-status-bar";
 import * as Location from "expo-location";
-import { colors, radius, shadow, spacing, typography } from "./theme";
+import { colors, liquid, radius, shadow, spacing, typography } from "./theme";
 import { Icon } from "./components/ui";
-import { AmbientBackground } from "./components/Glass";
+import { AmbientBackground, Glass } from "./components/Glass";
 import { TABS, type Tab } from "./lib/tabs";
 import { SavedProvider, useSaved } from "./lib/favorites";
 import { RecentsProvider } from "./lib/recents";
@@ -141,28 +141,30 @@ function Shell({
         ) : null}
 
         <View style={styles.body}>
-          <View style={[styles.header, { paddingHorizontal: layout.gutter }]}>
-            <View style={styles.brand}>
-              <View style={styles.brandMark}>
-                <Icon name="ambulance" size={20} color={colors.white} />
+          <Glass corner={0} intensity={liquid.blur.tile} elevated={false} style={styles.headerGlass}>
+            <View style={[styles.header, { paddingHorizontal: layout.gutter }]}>
+              <View style={styles.brand}>
+                <View style={styles.brandMark}>
+                  <Icon name="ambulance" size={20} color={colors.white} />
+                </View>
+                <View style={styles.brandText}>
+                  <Text style={styles.brandName}>SwiftCare</Text>
+                  <Text style={styles.brandDesc} numberOfLines={1}>
+                    Nepal ambulance & emergency numbers
+                  </Text>
+                </View>
               </View>
-              <View style={styles.brandText}>
-                <Text style={styles.brandName}>SwiftCare</Text>
-                <Text style={styles.brandDesc} numberOfLines={1}>
-                  Nepal ambulance & emergency numbers
-                </Text>
-              </View>
+              <Pressable
+                style={styles.emergencyPill}
+                onPress={() => callPhone(nationalAmbulanceNumber)}
+                accessibilityRole="button"
+                accessibilityLabel={`Call the national ambulance number ${nationalAmbulanceNumber}`}
+              >
+                <Icon name="phone" size={13} color={colors.white} />
+                <Text style={styles.emergencyPillText}>{nationalAmbulanceNumber}</Text>
+              </Pressable>
             </View>
-            <Pressable
-              style={styles.emergencyPill}
-              onPress={() => callPhone(nationalAmbulanceNumber)}
-              accessibilityRole="button"
-              accessibilityLabel={`Call the national ambulance number ${nationalAmbulanceNumber}`}
-            >
-              <Icon name="phone" size={13} color={colors.white} />
-              <Text style={styles.emergencyPillText}>{nationalAmbulanceNumber}</Text>
-            </Pressable>
-          </View>
+          </Glass>
 
           <View style={styles.screen}>
             {tab === "Home" && (
@@ -217,6 +219,7 @@ function Shell({
 const styles = StyleSheet.create({
   safe: { flex: 1, backgroundColor: colors.background },
 
+  headerGlass: { zIndex: 2 },
   header: {
     flexDirection: "row",
     alignItems: "center",
