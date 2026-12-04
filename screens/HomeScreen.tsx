@@ -262,18 +262,22 @@ export function HomeScreen({ location, isLocating, locationDenied, onFindLocatio
       ) : null}
 
       <View style={styles.exploreRow}>
-        <ActionButton
-          title="Browse providers"
-          icon="list"
-          variant="secondary"
-          onPress={() => onNavigate("Directory")}
-        />
-        <ActionButton
-          title="Plan a route"
-          icon="map"
-          variant="secondary"
-          onPress={() => onNavigate("Routes")}
-        />
+        <View style={styles.exploreItem}>
+          <ActionButton
+            title="Browse providers"
+            icon="list"
+            variant="secondary"
+            onPress={() => onNavigate("Directory")}
+          />
+        </View>
+        <View style={styles.exploreItem}>
+          <ActionButton
+            title="Plan a route"
+            icon="map"
+            variant="secondary"
+            onPress={() => onNavigate("Routes")}
+          />
+        </View>
       </View>
 
       <NoticeCard tone="info" title={`Every district covered`}>
@@ -405,6 +409,7 @@ const styles = StyleSheet.create({
   nearbyNote: { color: colors.muted, fontSize: typography.size.sm, lineHeight: typography.lineHeight.sm, marginBottom: spacing.md },
 
   exploreRow: { flexDirection: "row", gap: spacing.sm, marginTop: spacing.sm, marginBottom: spacing.lg },
+  exploreItem: { flex: 1 },
 
   privacyRow: {
     flexDirection: "row",

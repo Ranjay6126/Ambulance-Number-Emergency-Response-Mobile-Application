@@ -449,10 +449,12 @@ export function CardGrid({ columns, children }: { columns: number; children: Rea
   if (columns <= 1) {
     return <View>{items}</View>;
   }
+  // A cell basis a little under an exact 1/n leaves room for the row gap.
+  const basis = columns >= 3 ? "30%" : "46%";
   return (
     <View style={styles.gridRow}>
       {items.map((child, index) => (
-        <View key={index} style={styles.gridCell}>
+        <View key={index} style={[styles.gridCell, { flexBasis: basis }]}>
           {child}
         </View>
       ))}
@@ -653,7 +655,7 @@ const styles = StyleSheet.create({
   disabled: { opacity: 0.5 },
 
   gridRow: { flexDirection: "row", flexWrap: "wrap", gap: spacing.md },
-  gridCell: { flexGrow: 1, flexBasis: "44%", minWidth: 300 },
+  gridCell: { flexGrow: 1, minWidth: 0 },
 
   divider: { flex: 1, height: 1, backgroundColor: colors.border },
   dividerLabelRow: { flexDirection: "row", alignItems: "center", gap: spacing.md },

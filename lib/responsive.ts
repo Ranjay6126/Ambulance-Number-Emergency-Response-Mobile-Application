@@ -4,28 +4,40 @@ import { spacing } from "../theme";
 /**
  * One place that decides how the UI adapts to the screen it is drawn on.
  *
- * Phones get a single, comfortable column; tablets and the web get a wider,
- * centred column with bigger gutters, and the lists can split into two
- * columns. Everything is derived from the live window width, so rotating the
- * device or resizing the browser re-lays the app out immediately.
+ * Three device classes are recognised and each gets its own arrangement:
+ *   - phone   — a single, comfortable column with phone-sized gutters;
+ *   - tablet  — a wider centred column that splits card lists into two;
+ *   - desktop — a side rail, three card columns and generous gutters.
+ *
+ * Everything is derived from the live window width, so rotating the device or
+ * resizing the browser re-lays the app out immediately.
  */
 
 export const BREAKPOINT = {
   /** Below this the layout is treated as a phone. */
   medium: 700,
-  /** At or above this the layout can show two columns and a side rail. */
+  /** At or above this the side rail replaces the bottom tab bar. */
   wide: 1000,
+  /** At or above this card lists can show three columns. */
+  desktop: 1280,
 } as const;
+
+/** The device class a viewport belongs to. */
+export type Device = "phone" | "tablet" | "desktop";
 
 export type Layout = {
   width: number;
   height: number;
+  /** Phone, tablet or desktop. */
+  device: Device;
   /** Phone-sized viewport. */
   isCompact: boolean;
-  /** Tablet / small desktop viewport. */
+  /** Tablet / desktop viewport. */
   isMedium: boolean;
-  /** Large tablet / desktop viewport. */
+  /** Desktop-width viewport that shows the side rail. */
   isWide: boolean;
+  /** Large desktop viewport that can hold three columns. */
+  isDesktop: boolean;
   /** How many card columns the content area can hold. */
   columns: number;
   /** Horizontal page gutter. */
@@ -36,17 +48,22 @@ export type Layout = {
 
 /** Pure mapping from a viewport size to the layout it should use. */
 export function layoutFor(width: number, height = 0): Layout {
-  const isWide = width >= BREAKPOINT.wide;
   const isMedium = width >= BREAKPOINT.medium;
+  const isWide = width >= BREAKPOINT.wide;
+  const isDesktop = width >= BREAKPOINT.desktop;
+  const device: Device = isDesktop ? "desktop" : isMedium ? "tablet" : "phone";
+
   return {
     width,
     height,
+    device,
     isCompact: !isMedium,
     isMedium,
     isWide,
-    columns: isWide ? 2 : 1,
-    gutter: isWide ? spacing.xxl + spacing.sm : isMedium ? spacing.xxl : spacing.xl,
-    contentMaxWidth: isWide ? 1120 : isMedium ? 840 : 720,
+    isDesktop,
+    columns: isDesktop ? 3 : isMedium ? 2 : 1,
+    gutter: isDesktop ? spacing.xxxl : isMedium ? spacing.xxl : spacing.xl,
+    contentMaxWidth: isDesktop ? 1360 : isMedium ? 960 : 720,
   };
 }
 

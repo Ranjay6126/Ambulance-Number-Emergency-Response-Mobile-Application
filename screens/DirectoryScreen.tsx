@@ -176,7 +176,7 @@ export function DirectoryScreen({ location }: Props) {
 
   return (
     <FlatList
-      key={hasColumns ? "grid" : "list"}
+      key={hasColumns ? `grid-${layout.columns}` : "list"}
       data={results}
       keyExtractor={(item) => item.id}
       numColumns={layout.columns}

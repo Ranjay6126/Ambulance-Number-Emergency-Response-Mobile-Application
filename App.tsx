@@ -118,29 +118,6 @@ function Shell({
       {/* Soft colour behind everything, so the glass panels have something to blur. */}
       <AmbientBackground />
 
-      <View style={styles.header}>
-        <View style={styles.brand}>
-          <View style={styles.brandMark}>
-            <Icon name="ambulance" size={20} color={colors.white} />
-          </View>
-          <View style={styles.brandText}>
-            <Text style={styles.brandName}>SwiftCare</Text>
-            <Text style={styles.brandDesc} numberOfLines={1}>
-              Nepal ambulance & emergency numbers
-            </Text>
-          </View>
-        </View>
-        <Pressable
-          style={styles.emergencyPill}
-          onPress={() => callPhone(nationalAmbulanceNumber)}
-          accessibilityRole="button"
-          accessibilityLabel={`Call the national ambulance number ${nationalAmbulanceNumber}`}
-        >
-          <Icon name="phone" size={13} color={colors.white} />
-          <Text style={styles.emergencyPillText}>{nationalAmbulanceNumber}</Text>
-        </Pressable>
-      </View>
-
       <View style={styles.shell}>
         {wide ? (
           <View style={styles.rail} accessibilityRole="tablist" accessibilityLabel="Main navigation">
@@ -164,20 +141,45 @@ function Shell({
         ) : null}
 
         <View style={styles.body}>
-          {tab === "Home" && (
-            <HomeScreen
-              location={location}
-              isLocating={isLocating}
-              locationDenied={locationDenied}
-              onFindLocation={findMyLocation}
-              onNavigate={goTo}
-            />
-          )}
-          {tab === "Directory" && <DirectoryScreen location={location} />}
-          {tab === "Routes" && (
-            <RoutesScreen location={location} isLocating={isLocating} onFindLocation={findMyLocation} />
-          )}
-          {tab === "Profile" && <ProfileScreen />}
+          <View style={[styles.header, { paddingHorizontal: layout.gutter }]}>
+            <View style={styles.brand}>
+              <View style={styles.brandMark}>
+                <Icon name="ambulance" size={20} color={colors.white} />
+              </View>
+              <View style={styles.brandText}>
+                <Text style={styles.brandName}>SwiftCare</Text>
+                <Text style={styles.brandDesc} numberOfLines={1}>
+                  Nepal ambulance & emergency numbers
+                </Text>
+              </View>
+            </View>
+            <Pressable
+              style={styles.emergencyPill}
+              onPress={() => callPhone(nationalAmbulanceNumber)}
+              accessibilityRole="button"
+              accessibilityLabel={`Call the national ambulance number ${nationalAmbulanceNumber}`}
+            >
+              <Icon name="phone" size={13} color={colors.white} />
+              <Text style={styles.emergencyPillText}>{nationalAmbulanceNumber}</Text>
+            </Pressable>
+          </View>
+
+          <View style={styles.screen}>
+            {tab === "Home" && (
+              <HomeScreen
+                location={location}
+                isLocating={isLocating}
+                locationDenied={locationDenied}
+                onFindLocation={findMyLocation}
+                onNavigate={goTo}
+              />
+            )}
+            {tab === "Directory" && <DirectoryScreen location={location} />}
+            {tab === "Routes" && (
+              <RoutesScreen location={location} isLocating={isLocating} onFindLocation={findMyLocation} />
+            )}
+            {tab === "Profile" && <ProfileScreen />}
+          </View>
         </View>
       </View>
 
@@ -220,7 +222,6 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "space-between",
     gap: spacing.md,
-    paddingHorizontal: spacing.xl,
     paddingTop: spacing.md,
     paddingBottom: spacing.lg - 2,
   },
@@ -250,11 +251,13 @@ const styles = StyleSheet.create({
 
   shell: { flex: 1, flexDirection: "row" },
   body: { flex: 1 },
+  screen: { flex: 1 },
 
   rail: {
     width: 232,
     paddingHorizontal: spacing.md,
-    paddingTop: spacing.sm,
+    paddingTop: spacing.md,
+    paddingBottom: spacing.md,
     gap: spacing.xs + 2,
     borderRightWidth: 1,
     borderRightColor: colors.border,
