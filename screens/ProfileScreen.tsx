@@ -1,7 +1,8 @@
 import React, { useMemo } from "react";
 import { ScrollView, StyleSheet, Text, View } from "react-native";
-import { colors, radius, spacing, typography } from "../theme";
+import { colors, liquid, radius, spacing, typography } from "../theme";
 import { Icon, IconTile, InfoRow, NoticeCard, ScreenTitle, StatTile, type IconName } from "../components/ui";
+import { Glass } from "../components/Glass";
 import { openUrl } from "../lib/links";
 import { pageContainer, useResponsive } from "../lib/responsive";
 import { ambulanceDirectory, countByProvince, emergencyNumbers, provincePoliceOffices, provinces } from "../ambulanceDirectory";
@@ -90,21 +91,23 @@ export function ProfileScreen() {
       </View>
 
       <Text style={styles.sectionTitle}>Listings per province</Text>
-      <View style={styles.provinceCard}>
-        {provinces.map((name, index) => {
-          const count = countByProvince(name);
-          const ratio = count / maxProvinceCount;
-          return (
-            <View key={name} style={[styles.provinceRow, index > 0 && styles.provinceRowBordered]}>
-              <Text style={styles.provinceName}>{name}</Text>
-              <View style={styles.barTrack}>
-                <View style={[styles.barFill, { width: `${Math.round(ratio * 100)}%` }]} />
+      <Glass corner={radius.lg} intensity={liquid.blur.tile}>
+        <View style={styles.provinceCard}>
+          {provinces.map((name, index) => {
+            const count = countByProvince(name);
+            const ratio = count / maxProvinceCount;
+            return (
+              <View key={name} style={[styles.provinceRow, index > 0 && styles.provinceRowBordered]}>
+                <Text style={styles.provinceName}>{name}</Text>
+                <View style={styles.barTrack}>
+                  <View style={[styles.barFill, { width: `${Math.round(ratio * 100)}%` }]} />
+                </View>
+                <Text style={styles.provinceCount}>{count}</Text>
               </View>
-              <Text style={styles.provinceCount}>{count}</Text>
-            </View>
-          );
-        })}
-      </View>
+            );
+          })}
+        </View>
+      </Glass>
 
       <Text style={styles.sectionTitle}>Data sources</Text>
       <View style={styles.sourceList}>
@@ -125,24 +128,26 @@ export function ProfileScreen() {
         the service area when you call.
       </NoticeCard>
 
-      <View style={styles.securityCard}>
-        <View style={styles.securityHead}>
-          <IconTile name="shield" tone="success" />
-          <View style={styles.securityHeadText}>
-            <Text style={styles.securityTitle}>Security & privacy</Text>
-            <Text style={styles.securitySubtitle}>How SwiftCare protects your data</Text>
-          </View>
-        </View>
-        {SECURITY_ITEMS.map((item, index) => (
-          <View key={item.title} style={[styles.securityItem, index > 0 && styles.securityItemBordered]}>
-            <Icon name={item.icon} size={17} color={colors.success} />
-            <View style={styles.securityItemBody}>
-              <Text style={styles.securityItemTitle}>{item.title}</Text>
-              <Text style={styles.securityItemDetail}>{item.detail}</Text>
+      <Glass corner={radius.xl} intensity={liquid.blur.pane} style={styles.securityWrap}>
+        <View style={styles.securityCard}>
+          <View style={styles.securityHead}>
+            <IconTile name="shield" tone="success" />
+            <View style={styles.securityHeadText}>
+              <Text style={styles.securityTitle}>Security & privacy</Text>
+              <Text style={styles.securitySubtitle}>How SwiftCare protects your data</Text>
             </View>
           </View>
-        ))}
-      </View>
+          {SECURITY_ITEMS.map((item, index) => (
+            <View key={item.title} style={[styles.securityItem, index > 0 && styles.securityItemBordered]}>
+              <Icon name={item.icon} size={17} color={colors.success} />
+              <View style={styles.securityItemBody}>
+                <Text style={styles.securityItemTitle}>{item.title}</Text>
+                <Text style={styles.securityItemDetail}>{item.detail}</Text>
+              </View>
+            </View>
+          ))}
+        </View>
+      </Glass>
 
       <Text style={styles.version}>SwiftCare · version {APP_VERSION}</Text>
     </ScrollView>
@@ -182,10 +187,6 @@ const styles = StyleSheet.create({
   sectionTitle: { color: colors.ink, fontSize: typography.size.lg, fontWeight: typography.weight.bold, marginTop: spacing.md, marginBottom: spacing.md },
 
   provinceCard: {
-    backgroundColor: colors.surface,
-    borderRadius: radius.lg,
-    borderWidth: 1,
-    borderColor: colors.border,
     paddingHorizontal: spacing.lg - 2,
   },
   provinceRow: { flexDirection: "row", alignItems: "center", gap: spacing.md, paddingVertical: spacing.md },
@@ -197,15 +198,10 @@ const styles = StyleSheet.create({
 
   sourceList: { gap: spacing.sm },
 
+  securityWrap: { marginTop: spacing.md, marginBottom: spacing.lg },
   securityCard: {
-    backgroundColor: colors.surface,
-    borderRadius: radius.xl,
-    borderWidth: 1,
-    borderColor: colors.border,
     paddingHorizontal: spacing.lg - 2,
     paddingBottom: spacing.sm,
-    marginTop: spacing.md,
-    marginBottom: spacing.lg,
   },
   securityHead: { flexDirection: "row", alignItems: "center", gap: spacing.md, paddingVertical: spacing.lg - 2 },
   securityHeadText: { flex: 1 },
