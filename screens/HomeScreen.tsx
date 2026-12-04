@@ -134,19 +134,20 @@ export function HomeScreen({ location, isLocating, locationDenied, onFindLocatio
       <SectionHeader title="Quick dial" subtitle="Other nationwide emergency lines" />
       <View style={styles.quickGrid}>
         {QUICK_NUMBERS.map((entry) => (
-          <PressScale
-            key={entry.id}
-            style={styles.quickTile}
-            onPress={() => callPhone(entry.number)}
-            haptic="call"
-            accessibilityRole="button"
-            accessibilityLabel={`Call ${entry.label} on ${entry.number}`}
-          >
-            <Text style={styles.quickNumber}>{entry.number}</Text>
-            <Text style={styles.quickLabel} numberOfLines={2}>
-              {entry.label}
-            </Text>
-          </PressScale>
+          <Glass key={entry.id} corner={radius.md} intensity={liquid.blur.tile} style={styles.quickTile}>
+            <PressScale
+              style={styles.quickTilePress}
+              onPress={() => callPhone(entry.number)}
+              haptic="call"
+              accessibilityRole="button"
+              accessibilityLabel={`Call ${entry.label} on ${entry.number}`}
+            >
+              <Text style={styles.quickNumber}>{entry.number}</Text>
+              <Text style={styles.quickLabel} numberOfLines={2}>
+                {entry.label}
+              </Text>
+            </PressScale>
+          </Glass>
         ))}
       </View>
 
@@ -344,20 +345,14 @@ const styles = StyleSheet.create({
   shareLocationText: { color: colors.muted, fontSize: typography.size.sm, lineHeight: typography.lineHeight.sm, marginTop: spacing.xs },
 
   quickGrid: { flexDirection: "row", flexWrap: "wrap", gap: spacing.sm, marginBottom: spacing.md },
-  quickTile: {
-    flexGrow: 1,
-    flexBasis: "30%",
-    minHeight: 68,
-    borderRadius: radius.md,
-    backgroundColor: glass.panel,
-    borderWidth: 1,
-    borderColor: glass.border,
+  quickTile: { flexGrow: 1, flexBasis: "30%", minHeight: 68 },
+  quickTilePress: {
+    flex: 1,
     alignItems: "center",
     justifyContent: "center",
     paddingHorizontal: spacing.sm,
     paddingVertical: spacing.sm,
     gap: spacing.xs,
-    ...shadow.card,
   },
   quickNumber: { color: colors.primary, fontSize: typography.size.xl, fontWeight: typography.weight.black, letterSpacing: 0.5 },
   quickLabel: { color: colors.neutral, fontSize: typography.size.xs, fontWeight: typography.weight.semibold, textAlign: "center" },
