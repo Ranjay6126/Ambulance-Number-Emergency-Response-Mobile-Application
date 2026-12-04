@@ -27,6 +27,20 @@ const POPULAR_CITIES = [
   "Butwal",
   "Nepalgunj",
   "Janakpur",
+  "Gaur",
+  "Bharatpur",
+  "Hetauda",
+  "Bhaktapur",
+  "Dharan",
+  "Damak",
+  "Bhadrapur",
+  "Dhangadhi",
+  "Tulsipur",
+  "Birendranagar",
+  "Gulariya",
+  "Rajbiraj",
+  "Bhairahawa",
+  "Ilam",
 ];
 
 /** Results stay short here; the Directory screen is where you browse at length. */
