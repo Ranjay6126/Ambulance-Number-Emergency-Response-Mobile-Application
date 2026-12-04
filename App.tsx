@@ -5,6 +5,7 @@ import { StatusBar } from "expo-status-bar";
 import * as Location from "expo-location";
 import { colors, radius, shadow, spacing, typography } from "./theme";
 import { Icon } from "./components/ui";
+import { AmbientBackground } from "./components/Glass";
 import { TABS, type Tab } from "./lib/tabs";
 import { SavedProvider, useSaved } from "./lib/favorites";
 import { RecentsProvider } from "./lib/recents";
@@ -113,6 +114,9 @@ function Shell({
   return (
     <SafeAreaView style={styles.safe} edges={["top", "left", "right"]}>
       <StatusBar style="dark" />
+
+      {/* Soft colour behind everything, so the glass panels have something to blur. */}
+      <AmbientBackground />
 
       <View style={styles.header}>
         <View style={styles.brand}>

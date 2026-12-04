@@ -134,3 +134,26 @@ export const shadow = {
 
 /** The elevation set under a friendlier name. */
 export const elevation = shadow;
+
+/**
+ * Glassmorphism surfaces.
+ *
+ * A glass panel is a translucent white film over a blur of whatever sits
+ * behind it, finished with a hairline rim that catches the light. The film is
+ * translucent rather than opaque on purpose: the colours behind it must show
+ * through for the effect to read.
+ */
+export const glass = {
+  /** The film laid over the blur, 0–1 white. */
+  sheen: 0.42,
+  /** A stronger film for panels that carry text and need more contrast. */
+  sheenStrong: 0.62,
+  /** Base translucency of the panel before the blur. */
+  tint: "rgba(255,255,255,0.32)",
+  /** A frosted panel that carries text — translucent, but readable without a blur. */
+  panel: "rgba(255,255,255,0.62)",
+  /** Hairline rim along the top edge of the glass. */
+  border: "rgba(255,255,255,0.7)",
+  /** The rim along the bottom edge, which sits in shadow. */
+  borderSoft: "rgba(23,36,58,0.06)",
+} as const;

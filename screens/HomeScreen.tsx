@@ -1,9 +1,11 @@
 import React, { useCallback, useMemo } from "react";
 import { ActivityIndicator, Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
 import type { LocationObjectCoords } from "expo-location";
-import { colors, radius, shadow, spacing, typography } from "../theme";
+import { colors, glass, radius, shadow, spacing, typography } from "../theme";
 import { AmbulanceCard } from "../components/AmbulanceCard";
 import { PressScale } from "../components/PressScale";
+import { Glass } from "../components/Glass";
+import { CitySearch } from "../components/CitySearch";
 import { ActionButton, CallButton, CardGrid, Icon, IconTile, NoticeCard, Pill, SectionHeader } from "../components/ui";
 import type { Tab } from "../lib/tabs";
 import { pageContainer, useResponsive } from "../lib/responsive";
@@ -94,24 +96,32 @@ export function HomeScreen({ location, isLocating, locationDenied, onFindLocatio
         <Text style={styles.heroHint}>Free · 24 hours · nationwide</Text>
       </View>
 
-      <PressScale
-        style={styles.shareLocation}
-        onPress={shareLocation}
-        haptic="light"
-        accessibilityRole="button"
-        accessibilityLabel="Share an emergency message with your location"
-      >
-        <IconTile name="share" tone="primary" />
-        <View style={styles.shareLocationBody}>
-          <Text style={styles.shareLocationTitle}>Share my location</Text>
-          <Text style={styles.shareLocationText}>
-            {location
-              ? `Send ${nearby ? nearby.district : "your area"} and a map pin to a family member or the ambulance service.`
-              : "Turn on location to add a map pin to your emergency message."}
-          </Text>
-        </View>
-        <Icon name="chevron" size={18} color={colors.faint} />
-      </PressScale>
+      <CitySearch
+        onDirections={routeTo}
+        onOpenSource={openSource}
+        onBrowseAll={() => onNavigate("Directory")}
+      />
+
+      <Glass corner={radius.md} intensity={35} style={styles.shareLocationWrap}>
+        <PressScale
+          style={styles.shareLocation}
+          onPress={shareLocation}
+          haptic="light"
+          accessibilityRole="button"
+          accessibilityLabel="Share an emergency message with your location"
+        >
+          <IconTile name="share" tone="primary" />
+          <View style={styles.shareLocationBody}>
+            <Text style={styles.shareLocationTitle}>Share my location</Text>
+            <Text style={styles.shareLocationText}>
+              {location
+                ? `Send ${nearby ? nearby.district : "your area"} and a map pin to a family member or the ambulance service.`
+                : "Turn on location to add a map pin to your emergency message."}
+            </Text>
+          </View>
+          <Icon name="chevron" size={18} color={colors.faint} />
+        </PressScale>
+      </Glass>
 
       <SectionHeader title="Quick dial" subtitle="Other nationwide emergency lines" />
       <View style={styles.quickGrid}>
@@ -312,18 +322,13 @@ const styles = StyleSheet.create({
   },
   heroHint: { color: "#FFD9DC", fontSize: typography.size.xs, marginTop: spacing.md, fontWeight: typography.weight.semibold, letterSpacing: typography.letterSpacing.wide },
 
+  shareLocationWrap: { marginTop: spacing.sm, marginBottom: spacing.md },
   shareLocation: {
     flexDirection: "row",
     alignItems: "center",
     gap: spacing.md,
-    borderRadius: radius.md,
-    backgroundColor: colors.surface,
-    borderWidth: 1,
-    borderColor: colors.borderStrong,
     paddingHorizontal: spacing.lg - 2,
     paddingVertical: spacing.md,
-    marginTop: spacing.sm,
-    marginBottom: spacing.md,
   },
   shareLocationBody: { flex: 1 },
   shareLocationTitle: { color: colors.ink, fontSize: typography.size.md, fontWeight: typography.weight.bold },
@@ -335,14 +340,15 @@ const styles = StyleSheet.create({
     flexBasis: "30%",
     minHeight: 68,
     borderRadius: radius.md,
-    backgroundColor: colors.surface,
+    backgroundColor: glass.panel,
     borderWidth: 1,
-    borderColor: colors.border,
+    borderColor: glass.border,
     alignItems: "center",
     justifyContent: "center",
     paddingHorizontal: spacing.sm,
     paddingVertical: spacing.sm,
     gap: spacing.xs,
+    ...shadow.card,
   },
   quickNumber: { color: colors.primary, fontSize: typography.size.xl, fontWeight: typography.weight.black, letterSpacing: 0.5 },
   quickLabel: { color: colors.neutral, fontSize: typography.size.xs, fontWeight: typography.weight.semibold, textAlign: "center" },
@@ -361,12 +367,13 @@ const styles = StyleSheet.create({
     alignItems: "center",
     gap: spacing.md,
     borderRadius: radius.md,
-    backgroundColor: colors.surface,
+    backgroundColor: glass.panel,
     borderWidth: 1,
-    borderColor: colors.border,
+    borderColor: glass.border,
     paddingHorizontal: spacing.lg - 2,
     paddingVertical: spacing.lg - 2,
     marginBottom: spacing.lg,
+    ...shadow.card,
   },
   stateText: { flex: 1, color: colors.inkSoft, fontSize: typography.size.sm, fontWeight: typography.weight.semibold },
 
@@ -375,12 +382,13 @@ const styles = StyleSheet.create({
     alignItems: "center",
     gap: spacing.md,
     borderRadius: radius.md,
-    backgroundColor: colors.primaryTint,
+    backgroundColor: glass.panel,
     borderWidth: 1,
-    borderColor: colors.primarySoft,
+    borderColor: glass.border,
     paddingHorizontal: spacing.lg - 2,
     paddingVertical: spacing.lg - 2,
     marginBottom: spacing.lg,
+    ...shadow.card,
   },
   promptBody: { flex: 1 },
   promptTitle: { color: colors.inkSoft, fontSize: typography.size.md, fontWeight: typography.weight.bold },
