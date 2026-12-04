@@ -1,8 +1,9 @@
 import React, { useCallback, useMemo, useState } from "react";
 import { FlatList, Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
 import type { LocationObjectCoords } from "expo-location";
-import { colors, radius, spacing, typography } from "../theme";
+import { colors, liquid, radius, spacing, typography } from "../theme";
 import { AmbulanceCard } from "../components/AmbulanceCard";
+import { Glass } from "../components/Glass";
 import { Chip, EmptyState, Icon, NoticeCard, Pill, ScreenTitle, SearchField, Segmented } from "../components/ui";
 import type { IconName, Tone } from "../components/ui";
 import { callPhone, cleanText, coordsToOrigin, openMapsDirections, openUrl } from "../lib/links";
@@ -110,29 +111,31 @@ export function DirectoryScreen({ location }: Props) {
 
         <Text style={styles.groupTitle}>National emergency short codes</Text>
         {emergencyNumbers.map((entry) => (
-          <View key={entry.id} style={styles.helpline}>
-            <Pressable
-              style={styles.helplineNumber}
-              onPress={() => callPhone(entry.number)}
-              accessibilityRole="button"
-              accessibilityLabel={`Call ${entry.label} on ${entry.number}`}
-            >
-              <Text style={styles.helplineNumberText}>{entry.number}</Text>
-            </Pressable>
-            <View style={styles.helplineBody}>
-              <Text style={styles.helplineLabel}>{entry.label}</Text>
-              <Text style={styles.helplineDescription}>{entry.description}</Text>
+          <Glass key={entry.id} corner={radius.lg} intensity={liquid.blur.tile} style={styles.helplineWrap}>
+            <View style={styles.helpline}>
               <Pressable
-                onPress={() => openUrl(entry.source.url, "Unable to open the source")}
-                accessibilityRole="link"
-                accessibilityLabel={`Open source: ${entry.source.name}`}
+                style={styles.helplineNumber}
+                onPress={() => callPhone(entry.number)}
+                accessibilityRole="button"
+                accessibilityLabel={`Call ${entry.label} on ${entry.number}`}
               >
-                <Text style={styles.source} numberOfLines={1}>
-                  Source: {entry.source.name}
-                </Text>
+                <Text style={styles.helplineNumberText}>{entry.number}</Text>
               </Pressable>
+              <View style={styles.helplineBody}>
+                <Text style={styles.helplineLabel}>{entry.label}</Text>
+                <Text style={styles.helplineDescription}>{entry.description}</Text>
+                <Pressable
+                  onPress={() => openUrl(entry.source.url, "Unable to open the source")}
+                  accessibilityRole="link"
+                  accessibilityLabel={`Open source: ${entry.source.name}`}
+                >
+                  <Text style={styles.source} numberOfLines={1}>
+                    Source: {entry.source.name}
+                  </Text>
+                </Pressable>
+              </View>
             </View>
-          </View>
+          </Glass>
         ))}
 
         <Text style={[styles.groupTitle, styles.groupTitleSpaced]}>Province police control rooms</Text>
@@ -140,31 +143,33 @@ export function DirectoryScreen({ location }: Props) {
           Each province office coordinates the district offices below it. Police control on 100 reaches all of them.
         </Text>
         {provincePoliceOffices.map((office) => (
-          <View key={office.province} style={styles.policeCard}>
-            <View style={styles.policeHead}>
-              <View style={styles.policeBody}>
-                <Text style={styles.policeProvince}>{office.province}</Text>
-                <Text style={styles.policeCity}>{office.city}</Text>
+          <Glass key={office.province} corner={radius.lg} intensity={liquid.blur.tile} style={styles.policeWrap}>
+            <View style={styles.policeCard}>
+              <View style={styles.policeHead}>
+                <View style={styles.policeBody}>
+                  <Text style={styles.policeProvince}>{office.province}</Text>
+                  <Text style={styles.policeCity}>{office.city}</Text>
+                </View>
+                <Pressable
+                  style={styles.policeCall}
+                  onPress={() => callPhone(office.phones[0])}
+                  accessibilityRole="button"
+                  accessibilityLabel={`Call ${office.province} province police on ${office.phones[0]}`}
+                >
+                  <Icon name="phone" size={14} color={colors.white} />
+                  <Text style={styles.policeCallText}>{office.phones[0]}</Text>
+                </Pressable>
               </View>
-              <Pressable
-                style={styles.policeCall}
-                onPress={() => callPhone(office.phones[0])}
-                accessibilityRole="button"
-                accessibilityLabel={`Call ${office.province} province police on ${office.phones[0]}`}
-              >
-                <Icon name="phone" size={14} color={colors.white} />
-                <Text style={styles.policeCallText}>{office.phones[0]}</Text>
-              </Pressable>
+              <Text style={styles.policeDistricts}>{office.districts}</Text>
+              {office.phones.length > 1 ? (
+                <View style={styles.policeAlt}>
+                  {office.phones.slice(1).map((phone) => (
+                    <Chip key={phone} label={phone} onPress={() => callPhone(phone)} />
+                  ))}
+                </View>
+              ) : null}
             </View>
-            <Text style={styles.policeDistricts}>{office.districts}</Text>
-            {office.phones.length > 1 ? (
-              <View style={styles.policeAlt}>
-                {office.phones.slice(1).map((phone) => (
-                  <Chip key={phone} label={phone} onPress={() => callPhone(phone)} />
-                ))}
-              </View>
-            ) : null}
-          </View>
+          </Glass>
         ))}
 
         <NoticeCard tone="info">
@@ -284,15 +289,11 @@ const styles = StyleSheet.create({
   groupTitleSpaced: { marginTop: spacing.md },
   groupHint: { color: colors.muted, fontSize: typography.size.sm, lineHeight: typography.lineHeight.sm, marginBottom: spacing.md, marginTop: -spacing.xs },
 
+  helplineWrap: { marginBottom: spacing.sm + 2 },
   helpline: {
     flexDirection: "row",
     gap: spacing.md,
-    backgroundColor: colors.surface,
-    borderRadius: radius.lg,
-    borderWidth: 1,
-    borderColor: colors.border,
     padding: spacing.md,
-    marginBottom: spacing.sm + 2,
   },
   helplineNumber: {
     minWidth: 64,
@@ -309,13 +310,9 @@ const styles = StyleSheet.create({
   helplineDescription: { color: colors.muted, fontSize: typography.size.sm, lineHeight: typography.lineHeight.sm, marginTop: 3 },
   source: { color: colors.link, fontSize: typography.size.xs, fontWeight: typography.weight.semibold, marginTop: spacing.md - 2 },
 
+  policeWrap: { marginBottom: spacing.sm + 2 },
   policeCard: {
-    backgroundColor: colors.surface,
-    borderRadius: radius.lg,
-    borderWidth: 1,
-    borderColor: colors.border,
     padding: spacing.lg - 2,
-    marginBottom: spacing.sm + 2,
   },
   policeHead: { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: spacing.sm },
   policeBody: { flex: 1 },
