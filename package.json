@@ -22,6 +22,7 @@
     "expo-blur": "~14.0.3",
     "expo-clipboard": "~7.0.1",
     "expo-haptics": "~14.0.1",
+    "expo-linear-gradient": "~14.0.2",
     "expo-location": "~18.0.10",
     "expo-status-bar": "~2.0.1",
     "react": "18.3.1",
