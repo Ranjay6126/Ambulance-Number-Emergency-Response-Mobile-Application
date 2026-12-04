@@ -186,31 +186,37 @@ function Shell({
       </View>
 
       {!wide ? (
-        <View style={[styles.tabBar, { paddingBottom: Math.max(insets.bottom, spacing.sm + 2) }]}>
-          {TABS.map((item) => {
-            const active = tab === item.key;
-            return (
-              <Pressable
-                key={item.key}
-                style={styles.tabItem}
-                onPress={() => goTo(item.key)}
-                accessibilityRole="tab"
-                accessibilityLabel={`${item.label} tab`}
-                accessibilityState={{ selected: active }}
-              >
-                <View style={[styles.tabIconWrap, active && styles.tabIconWrapActive]}>
-                  <Icon name={item.icon} size={20} color={active ? colors.white : colors.faint} />
-                  {item.key === "Directory" && savedCount > 0 ? (
-                    <View style={styles.tabBadge}>
-                      <Text style={styles.tabBadgeText}>{savedCount > 99 ? "99+" : savedCount}</Text>
-                    </View>
-                  ) : null}
-                </View>
-                <Text style={[styles.tabLabel, active && styles.tabLabelActive]}>{item.label}</Text>
-              </Pressable>
-            );
-          })}
-        </View>
+        <Glass
+          corner={radius.xl}
+          intensity={liquid.blur.pane}
+          style={[styles.tabBarGlass, { marginBottom: Math.max(insets.bottom, spacing.sm) }]}
+        >
+          <View style={styles.tabBar}>
+            {TABS.map((item) => {
+              const active = tab === item.key;
+              return (
+                <Pressable
+                  key={item.key}
+                  style={styles.tabItem}
+                  onPress={() => goTo(item.key)}
+                  accessibilityRole="tab"
+                  accessibilityLabel={`${item.label} tab`}
+                  accessibilityState={{ selected: active }}
+                >
+                  <View style={[styles.tabIconWrap, active && styles.tabIconWrapActive]}>
+                    <Icon name={item.icon} size={20} color={active ? colors.white : colors.faint} />
+                    {item.key === "Directory" && savedCount > 0 ? (
+                      <View style={styles.tabBadge}>
+                        <Text style={styles.tabBadgeText}>{savedCount > 99 ? "99+" : savedCount}</Text>
+                      </View>
+                    ) : null}
+                  </View>
+                  <Text style={[styles.tabLabel, active && styles.tabLabelActive]}>{item.label}</Text>
+                </Pressable>
+              );
+            })}
+          </View>
+        </Glass>
       ) : null}
     </SafeAreaView>
   );
@@ -277,16 +283,16 @@ const styles = StyleSheet.create({
   railLabel: { color: colors.muted, fontSize: typography.size.md, fontWeight: typography.weight.semibold },
   railLabelActive: { color: colors.white, fontWeight: typography.weight.bold },
 
+  tabBarGlass: {
+    marginHorizontal: spacing.sm,
+    marginTop: spacing.xs,
+    ...shadow.sheet,
+  },
   tabBar: {
     flexDirection: "row",
-    backgroundColor: colors.surface,
-    borderTopWidth: 1,
-    borderTopColor: colors.border,
     paddingTop: spacing.sm,
+    paddingBottom: spacing.sm,
     paddingHorizontal: spacing.sm,
-    borderTopLeftRadius: radius.lg,
-    borderTopRightRadius: radius.lg,
-    ...shadow.sheet,
   },
   tabItem: { flex: 1, minHeight: 48, alignItems: "center", justifyContent: "center", gap: spacing.xxs },
   tabIconWrap: {
