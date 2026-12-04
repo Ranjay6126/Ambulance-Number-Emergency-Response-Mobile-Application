@@ -1,10 +1,11 @@
 import React, { useCallback, useMemo } from "react";
 import { ActivityIndicator, Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
 import type { LocationObjectCoords } from "expo-location";
-import { colors, glass, radius, shadow, spacing, typography } from "../theme";
+import { colors, glass, liquid, radius, shadow, spacing, typography } from "../theme";
 import { AmbulanceCard } from "../components/AmbulanceCard";
 import { PressScale } from "../components/PressScale";
 import { Glass } from "../components/Glass";
+import { LiquidGlass } from "../components/LiquidGlass";
 import { CitySearch } from "../components/CitySearch";
 import { ActionButton, CallButton, CardGrid, Icon, IconTile, NoticeCard, Pill, SectionHeader } from "../components/ui";
 import type { Tab } from "../lib/tabs";
@@ -78,7 +79,14 @@ export function HomeScreen({ location, isLocating, locationDenied, onFindLocatio
 
   return (
     <ScrollView contentContainerStyle={[styles.page, pageContainer(layout)]} showsVerticalScrollIndicator={false}>
-      <View style={styles.hero}>
+      <LiquidGlass
+        corner={radius.xl}
+        tone="brand"
+        intensity={liquid.blur.pane + 6}
+        elevated={false}
+        style={styles.hero}
+        contentStyle={styles.heroContent}
+      >
         <View style={styles.heroBadge}>
           <Icon name="ambulance" size={30} color={colors.white} />
         </View>
@@ -94,7 +102,7 @@ export function HomeScreen({ location, isLocating, locationDenied, onFindLocatio
           fullWidth
         />
         <Text style={styles.heroHint}>Free · 24 hours · nationwide</Text>
-      </View>
+      </LiquidGlass>
 
       <CitySearch
         onDirections={routeTo}
@@ -297,14 +305,11 @@ export function HomeScreen({ location, isLocating, locationDenied, onFindLocatio
 const styles = StyleSheet.create({
   page: { paddingHorizontal: spacing.xl, paddingTop: spacing.xs, paddingBottom: spacing.xxl },
 
-  hero: {
-    borderRadius: radius.xl,
-    backgroundColor: colors.primary,
+  hero: { marginBottom: spacing.sm, ...shadow.raised },
+  heroContent: {
     alignItems: "center",
     paddingHorizontal: spacing.xl + 2,
     paddingVertical: spacing.xxl,
-    marginBottom: spacing.sm,
-    ...shadow.raised,
   },
   heroBadge: {
     width: 62,
