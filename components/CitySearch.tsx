@@ -5,6 +5,7 @@ import { Chip, Icon, IconTile, SearchField } from "./ui";
 import { Glass } from "./Glass";
 import { PressScale } from "./PressScale";
 import { searchDirectory } from "../lib/search";
+import { useResponsive } from "../lib/responsive";
 import { useDebouncedValue } from "../lib/useDebounce";
 import { useLiveDirectory } from "../lib/useLiveDirectory";
 import { useRecents } from "../lib/recents";
@@ -56,9 +57,12 @@ const MIN_TERM = 2;
  */
 export function CitySearch({ onDirections, onOpenSource, onBrowseAll }: Props) {
   const recents = useRecents();
+  const layout = useResponsive();
   const [query, setQuery] = useState("");
   const term = useDebouncedValue(query, 180).trim();
   const live = useLiveDirectory(term, "All");
+  /** A phone scrolls the chips sideways; wider screens let them wrap. */
+  const wrapChips = layout.device !== "phone";
 
   const results = useMemo(() => {
     if (term.length < MIN_TERM) {
@@ -97,16 +101,24 @@ export function CitySearch({ onDirections, onOpenSource, onBrowseAll }: Props) {
       </View>
 
       {!searching ? (
-        <ScrollView
-          horizontal
-          showsHorizontalScrollIndicator={false}
-          contentContainerStyle={styles.chips}
-          keyboardShouldPersistTaps="handled"
-        >
-          {POPULAR_CITIES.map((city) => (
-            <Chip key={city} label={city} onPress={() => setQuery(city)} accessibilityLabel={`Search ${city}`} />
-          ))}
-        </ScrollView>
+        wrapChips ? (
+          <View style={[styles.chips, styles.chipsWrap]}>
+            {POPULAR_CITIES.map((city) => (
+              <Chip key={city} label={city} onPress={() => setQuery(city)} accessibilityLabel={`Search ${city}`} />
+            ))}
+          </View>
+        ) : (
+          <ScrollView
+            horizontal
+            showsHorizontalScrollIndicator={false}
+            contentContainerStyle={styles.chips}
+            keyboardShouldPersistTaps="handled"
+          >
+            {POPULAR_CITIES.map((city) => (
+              <Chip key={city} label={city} onPress={() => setQuery(city)} accessibilityLabel={`Search ${city}`} />
+            ))}
+          </ScrollView>
+        )
       ) : null}
 
       {searching ? (
@@ -199,6 +211,7 @@ const styles = StyleSheet.create({
   field: { marginTop: spacing.md },
 
   chips: { gap: spacing.sm, paddingTop: spacing.md, paddingBottom: spacing.xxs },
+  chipsWrap: { flexDirection: "row", flexWrap: "wrap" },
 
   results: { marginTop: spacing.md, gap: spacing.sm },
   resultCount: { color: colors.neutral, fontSize: typography.size.sm, fontWeight: typography.weight.bold },
