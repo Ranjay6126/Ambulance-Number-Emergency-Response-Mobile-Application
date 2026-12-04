@@ -48,11 +48,12 @@ export function Glass({
 }
 
 /**
- * The colour behind the glass.
+ * The water behind the glass.
  *
- * Three soft, off-screen glows in the brand colours. Without them a translucent
- * panel would sit over flat grey and the blur would have nothing to show — this
- * is what makes the glass read as glass.
+ * Soft, off-screen glows in the brand and supporting colours. Without them a
+ * translucent panel would sit over flat grey and the blur would have nothing to
+ * show — this is what makes the glass read as glass, and what gives every pane
+ * its slow, swimming colour as the page scrolls past.
  */
 export function AmbientBackground() {
   return (
@@ -60,6 +61,8 @@ export function AmbientBackground() {
       <View style={[styles.blob, styles.blobBrand]} />
       <View style={[styles.blob, styles.blobInfo]} />
       <View style={[styles.blob, styles.blobSuccess]} />
+      <View style={[styles.blob, styles.blobAqua]} />
+      <View style={[styles.blob, styles.blobWarm]} />
     </View>
   );
 }
@@ -73,27 +76,43 @@ const styles = StyleSheet.create({
     backgroundColor: "transparent",
   },
   blobBrand: {
-    top: 40,
-    right: -20,
+    top: 20,
+    right: -30,
     shadowColor: "#D92735",
-    shadowOpacity: 0.5,
-    shadowRadius: 150,
+    shadowOpacity: 0.52,
+    shadowRadius: 165,
     shadowOffset: { width: 0, height: 0 },
   },
   blobInfo: {
-    top: 320,
-    left: -40,
+    top: 300,
+    left: -50,
     shadowColor: "#2563A6",
-    shadowOpacity: 0.42,
-    shadowRadius: 170,
+    shadowOpacity: 0.46,
+    shadowRadius: 185,
     shadowOffset: { width: 0, height: 0 },
   },
   blobSuccess: {
-    bottom: 80,
-    right: 20,
+    bottom: 60,
+    right: 10,
     shadowColor: "#2D8A68",
-    shadowOpacity: 0.36,
-    shadowRadius: 160,
+    shadowOpacity: 0.38,
+    shadowRadius: 170,
+    shadowOffset: { width: 0, height: 0 },
+  },
+  blobAqua: {
+    top: "52%",
+    right: -60,
+    shadowColor: "#1FA9B8",
+    shadowOpacity: 0.34,
+    shadowRadius: 190,
+    shadowOffset: { width: 0, height: 0 },
+  },
+  blobWarm: {
+    bottom: -40,
+    left: -30,
+    shadowColor: "#E9A23B",
+    shadowOpacity: 0.3,
+    shadowRadius: 175,
     shadowOffset: { width: 0, height: 0 },
   },
 });
