@@ -157,3 +157,33 @@ export const glass = {
   /** The rim along the bottom edge, which sits in shadow. */
   borderSoft: "rgba(23,36,58,0.06)",
 } as const;
+
+/** A gradient needs at least two stops, so the type carries that guarantee. */
+type Gradient = [string, string, ...string[]];
+
+/**
+ * Liquid glass — the iOS-style "water" material.
+ *
+ * Where `glass` describes the film, `liquid` describes the light: a blurred
+ * pane lit from above by a soft gradient, finished with a specular highlight
+ * along its top edge and a bright rim. The same material tints any surface,
+ * which is how the emergency hero can stay unmistakably red while still
+ * reading as glass.
+ */
+export const liquid = {
+  /** Backdrop blur strength for the three pane sizes, 0–100. */
+  blur: { pane: 28, tile: 22, chip: 18 },
+  /** Neutral pane: lit at the top, clear through the middle, glowing at the foot. */
+  paneSheen: ["rgba(255,255,255,0.5)", "rgba(255,255,255,0.14)", "rgba(255,255,255,0.3)"] as Gradient,
+  paneStops: [0, 0.55, 1],
+  /** Brand pane: the same light over a red body, so the hero stays red. */
+  brandSheen: ["rgba(255,255,255,0.42)", "rgba(217,39,53,0.08)", "rgba(120,12,22,0.34)"] as Gradient,
+  brandStops: [0, 0.5, 1],
+  /** The specular highlight that runs down from the top inside edge. */
+  highlight: ["rgba(255,255,255,0.85)", "rgba(255,255,255,0)"] as Gradient,
+  highlightStops: [0, 1],
+  /** How far down the pane the highlight reaches. */
+  highlightHeight: "58%",
+  /** The hairline rim that catches the light around the pane. */
+  rim: "rgba(255,255,255,0.72)",
+};
