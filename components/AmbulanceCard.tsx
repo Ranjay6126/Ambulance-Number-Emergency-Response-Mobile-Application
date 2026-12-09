@@ -1,6 +1,7 @@
 import React from "react";
 import { Pressable, StyleSheet, Text, View } from "react-native";
-import { colors, radius, shadow, spacing, typography } from "../theme";
+import { LinearGradient } from "expo-linear-gradient";
+import { colors, gradient, radius, shadow, spacing, typography } from "../theme";
 import { Icon, IconTile, LevelBadge, Pill, type Tone } from "./ui";
 import { PressScale } from "./PressScale";
 import { copyText } from "../lib/clipboard";
@@ -81,6 +82,13 @@ function AmbulanceCardBase({ item, onCall, onDirections, onOpenSource }: Props) 
       <View style={styles.phones}>
         {item.phones.map((phone) => (
           <View key={phone} style={styles.phoneRow}>
+            <LinearGradient
+              colors={gradient.brandTint}
+              start={{ x: 0, y: 0 }}
+              end={{ x: 1, y: 1 }}
+              style={[StyleSheet.absoluteFill, { borderRadius: radius.sm }]}
+              pointerEvents="none"
+            />
             <PressScale
               onPress={() => viewed(() => onCall(phone))}
               haptic="call"
@@ -179,6 +187,7 @@ const styles = StyleSheet.create({
     borderRadius: radius.sm,
     backgroundColor: colors.primaryTint,
     paddingRight: spacing.xxs,
+    overflow: "hidden",
   },
   phoneCall: {
     flex: 1,
