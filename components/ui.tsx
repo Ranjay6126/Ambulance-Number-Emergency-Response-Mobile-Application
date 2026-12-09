@@ -292,9 +292,19 @@ export function SearchField({
   accessibilityLabel: string;
   onSubmitEditing?: () => void;
 }) {
+  const [focused, setFocused] = React.useState(false);
   return (
-    <View style={styles.searchField}>
-      <Icon name="search" size={18} color={colors.muted} />
+    <View style={[styles.searchField, focused && styles.searchFieldFocused]}>
+      {focused ? (
+        <LinearGradient
+          colors={gradient.brandTint}
+          start={{ x: 0, y: 0 }}
+          end={{ x: 1, y: 1 }}
+          style={[StyleSheet.absoluteFill, { borderRadius: radius.md }]}
+          pointerEvents="none"
+        />
+      ) : null}
+      <Icon name="search" size={18} color={focused ? colors.primary : colors.muted} />
       <TextInput
         value={value}
         onChangeText={onChangeText}
@@ -304,6 +314,8 @@ export function SearchField({
         accessibilityLabel={accessibilityLabel}
         returnKeyType="search"
         onSubmitEditing={onSubmitEditing}
+        onFocus={() => setFocused(true)}
+        onBlur={() => setFocused(false)}
         autoCorrect={false}
         autoCapitalize="none"
       />
@@ -620,7 +632,9 @@ const styles = StyleSheet.create({
     alignItems: "center",
     paddingLeft: spacing.md,
     paddingRight: spacing.sm,
+    overflow: "hidden",
   },
+  searchFieldFocused: { borderColor: colors.primary },
   searchInput: { flex: 1, minHeight: 50, paddingHorizontal: spacing.sm, color: colors.inkSoft, fontSize: typography.size.md },
   searchClear: { width: 32, height: 32, borderRadius: radius.pill, alignItems: "center", justifyContent: "center" },
 
