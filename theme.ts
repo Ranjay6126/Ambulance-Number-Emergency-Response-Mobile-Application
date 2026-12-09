@@ -11,11 +11,11 @@ export const colors = {
   // Surfaces & lines
   background: "#F4F6FA",
   surface: "#FFFFFF",
-  surfaceAlt: "#EEF2F7",
-  surfaceSunken: "#E4EAF3",
-  border: "#E9EDF3",
-  borderSoft: "#EEF0F5",
-  borderStrong: "#D5DDE9",
+  surfaceAlt: "#EDF1F8",
+  surfaceSunken: "#E2E9F4",
+  border: "#E8EDF5",
+  borderSoft: "#EDF1F8",
+  borderStrong: "#D3DCEA",
 
   // Neutral text ramp (dark → light)
   ink: "#17243A",
@@ -49,6 +49,23 @@ export const colors = {
   overlay: "rgba(23, 36, 58, 0.45)",
   white: "#FFFFFF",
   black: "#0B1220",
+} as const;
+
+/**
+ * Gradient fills.
+ *
+ * A flat red reads as a sticker; a slight lightening toward one corner reads
+ * as a lit surface. These pairs give the primary actions, the brand mark and
+ * the active navigation item one shared light source, which is what ties the
+ * screens together as a single system rather than a pile of red buttons.
+ */
+export const gradient = {
+  /** The primary action: brand red, lit from the top-left. */
+  brand: ["#F0454F", "#D92735", "#A81B28"] as const,
+  /** A deeper cut of the same light, for dark and pressed surfaces. */
+  brandDeep: ["#C0202D", "#8E1420"] as const,
+  /** The softest tint, for quiet accents that still belong to the brand. */
+  brandTint: ["#FFF3F3", "#FDE7E9"] as const,
 } as const;
 
 /** A single spacing scale (4pt grid) so padding and gaps stay consistent. */
