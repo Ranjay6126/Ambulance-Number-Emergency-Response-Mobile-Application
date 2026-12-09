@@ -1,6 +1,7 @@
 import React, { useMemo } from "react";
 import { ScrollView, StyleSheet, Text, View } from "react-native";
-import { colors, liquid, radius, spacing, typography } from "../theme";
+import { LinearGradient } from "expo-linear-gradient";
+import { colors, gradient, liquid, radius, spacing, typography } from "../theme";
 import { Icon, IconTile, InfoRow, NoticeCard, ScreenTitle, StatTile, type IconName } from "../components/ui";
 import { Glass } from "../components/Glass";
 import { openUrl } from "../lib/links";
@@ -78,7 +79,21 @@ export function ProfileScreen() {
       />
 
       <View style={styles.heroCard}>
+        <LinearGradient
+          colors={gradient.brandDeep}
+          start={{ x: 0, y: 0 }}
+          end={{ x: 1, y: 1 }}
+          style={[StyleSheet.absoluteFill, { borderRadius: radius.xl }]}
+          pointerEvents="none"
+        />
         <View style={styles.heroMark}>
+          <LinearGradient
+            colors={gradient.brand}
+            start={{ x: 0, y: 0 }}
+            end={{ x: 1, y: 1 }}
+            style={[StyleSheet.absoluteFill, { borderRadius: radius.xl - 4 }]}
+            pointerEvents="none"
+          />
           <Icon name="ambulance" size={26} color={colors.white} />
         </View>
         <Text style={styles.heroTitle}>SwiftCare</Text>
@@ -100,7 +115,12 @@ export function ProfileScreen() {
               <View key={name} style={[styles.provinceRow, index > 0 && styles.provinceRowBordered]}>
                 <Text style={styles.provinceName}>{name}</Text>
                 <View style={styles.barTrack}>
-                  <View style={[styles.barFill, { width: `${Math.round(ratio * 100)}%` }]} />
+                  <LinearGradient
+                    colors={gradient.brand}
+                    start={{ x: 0, y: 0 }}
+                    end={{ x: 1, y: 0 }}
+                    style={[styles.barFill, { width: `${Math.round(ratio * 100)}%` }]}
+                  />
                 </View>
                 <Text style={styles.provinceCount}>{count}</Text>
               </View>
@@ -164,6 +184,7 @@ const styles = StyleSheet.create({
     paddingVertical: spacing.xxl,
     paddingHorizontal: spacing.xl,
     marginBottom: spacing.lg,
+    overflow: "hidden",
   },
   heroMark: {
     width: 62,
@@ -172,6 +193,7 @@ const styles = StyleSheet.create({
     backgroundColor: colors.primary,
     alignItems: "center",
     justifyContent: "center",
+    overflow: "hidden",
   },
   heroTitle: { color: colors.white, fontSize: typography.size.xl, fontWeight: typography.weight.black, marginTop: spacing.md },
   heroSub: { color: colors.neutralLight, fontSize: typography.size.sm, marginTop: spacing.xs },

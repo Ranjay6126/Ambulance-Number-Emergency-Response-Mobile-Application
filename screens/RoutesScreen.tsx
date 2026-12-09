@@ -1,7 +1,8 @@
 import React, { useMemo, useState } from "react";
 import { Pressable, ScrollView, StyleSheet, Text, TextInput, View } from "react-native";
 import type { LocationObjectCoords } from "expo-location";
-import { colors, liquid, radius, shadow, spacing, typography } from "../theme";
+import { LinearGradient } from "expo-linear-gradient";
+import { colors, gradient, liquid, radius, shadow, spacing, typography } from "../theme";
 import { ActionButton, Icon, IconTile, NoticeCard, ScreenTitle, Segmented } from "../components/ui";
 import { Glass } from "../components/Glass";
 import type { TravelMode } from "../lib/links";
@@ -160,6 +161,13 @@ export function RoutesScreen({ location, isLocating, onFindLocation }: Props) {
             accessibilityRole="button"
             accessibilityLabel="Search for hospitals near me on the map"
           >
+            <LinearGradient
+              colors={gradient.brand}
+              start={{ x: 0, y: 0 }}
+              end={{ x: 1, y: 0 }}
+              style={styles.quickAccent}
+              pointerEvents="none"
+            />
             <IconTile name="hospital" tone="primary" />
             <Text style={styles.quickTitle}>Hospitals near me</Text>
             <Text style={styles.quickSub}>Open the map with hospitals around you</Text>
@@ -172,6 +180,13 @@ export function RoutesScreen({ location, isLocating, onFindLocation }: Props) {
             accessibilityRole="button"
             accessibilityLabel="Search for ambulance services near me on the map"
           >
+            <LinearGradient
+              colors={gradient.brand}
+              start={{ x: 0, y: 0 }}
+              end={{ x: 1, y: 0 }}
+              style={styles.quickAccent}
+              pointerEvents="none"
+            />
             <IconTile name="ambulance" tone="primary" />
             <Text style={styles.quickTitle}>Ambulance near me</Text>
             <Text style={styles.quickSub}>Search providers on the map</Text>
@@ -275,6 +290,7 @@ const styles = StyleSheet.create({
   quickCardPress: {
     padding: spacing.lg - 2,
   },
+  quickAccent: { width: 26, height: 3, borderRadius: 2, marginBottom: spacing.md },
   quickTitle: { color: colors.ink, fontSize: typography.size.md, fontWeight: typography.weight.bold, marginTop: spacing.sm + 2 },
   quickSub: { color: colors.muted, fontSize: typography.size.sm, lineHeight: typography.lineHeight.xs, marginTop: spacing.xs },
 
