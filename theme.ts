@@ -175,12 +175,12 @@ type Stops = [number, number, ...number[]];
  */
 export const liquid = {
   /** Backdrop blur strength for the three pane sizes, 0–100. */
-  blur: { pane: 28, tile: 22, chip: 18 },
+  blur: { pane: 28, tile: 22, chip: 18, hero: 16 },
   /** Neutral pane: lit at the top, clear through the middle, glowing at the foot. */
   paneSheen: ["rgba(255,255,255,0.5)", "rgba(255,255,255,0.14)", "rgba(255,255,255,0.3)"] as Gradient,
   paneStops: [0, 0.55, 1] as Stops,
-  /** Brand pane: the same light over a red body, so the hero stays red. */
-  brandSheen: ["rgba(255,255,255,0.42)", "rgba(217,39,53,0.08)", "rgba(120,12,22,0.34)"] as Gradient,
+  /** Brand pane: a clear, deep red lit from the top, so white text stays crisp. */
+  brandSheen: ["rgba(235,70,84,0.94)", "rgba(214,38,52,0.93)", "rgba(150,18,30,0.98)"] as Gradient,
   brandStops: [0, 0.5, 1] as Stops,
   /** The specular highlight that runs down from the top inside edge. */
   highlight: ["rgba(255,255,255,0.85)", "rgba(255,255,255,0)"] as Gradient,

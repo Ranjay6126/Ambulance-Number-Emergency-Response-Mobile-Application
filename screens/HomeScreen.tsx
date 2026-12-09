@@ -82,7 +82,7 @@ export function HomeScreen({ location, isLocating, locationDenied, onFindLocatio
       <LiquidGlass
         corner={radius.xl}
         tone="brand"
-        intensity={liquid.blur.pane + 6}
+        intensity={liquid.blur.hero}
         elevated={false}
         style={styles.hero}
         contentStyle={styles.heroContent}
@@ -316,21 +316,43 @@ const styles = StyleSheet.create({
     width: 62,
     height: 62,
     borderRadius: radius.xl - 4,
-    backgroundColor: "rgba(255,255,255,0.18)",
+    backgroundColor: "rgba(255,255,255,0.26)",
+    borderWidth: 1,
+    borderColor: "rgba(255,255,255,0.55)",
     alignItems: "center",
     justifyContent: "center",
     marginBottom: spacing.md,
   },
-  heroTitle: { color: colors.white, fontSize: typography.size.xl + 1, fontWeight: typography.weight.black, letterSpacing: typography.letterSpacing.tight },
+  heroTitle: {
+    color: colors.white,
+    fontSize: typography.size.xl + 1,
+    fontWeight: typography.weight.black,
+    letterSpacing: typography.letterSpacing.tight,
+    textShadowColor: "rgba(70,6,12,0.45)",
+    textShadowOffset: { width: 0, height: 1 },
+    textShadowRadius: 3,
+  },
   heroText: {
-    color: "#FFE5E7",
+    color: colors.white,
     fontSize: typography.size.sm + 0.5,
     lineHeight: typography.lineHeight.md,
     textAlign: "center",
     marginTop: spacing.sm,
     marginBottom: spacing.lg,
+    textShadowColor: "rgba(70,6,12,0.4)",
+    textShadowOffset: { width: 0, height: 1 },
+    textShadowRadius: 3,
   },
-  heroHint: { color: "#FFD9DC", fontSize: typography.size.xs, marginTop: spacing.md, fontWeight: typography.weight.semibold, letterSpacing: typography.letterSpacing.wide },
+  heroHint: {
+    color: "rgba(255,255,255,0.96)",
+    fontSize: typography.size.xs,
+    marginTop: spacing.md,
+    fontWeight: typography.weight.semibold,
+    letterSpacing: typography.letterSpacing.wide,
+    textShadowColor: "rgba(70,6,12,0.4)",
+    textShadowOffset: { width: 0, height: 1 },
+    textShadowRadius: 3,
+  },
 
   shareLocationWrap: { marginTop: spacing.sm, marginBottom: spacing.md },
   shareLocation: {
