@@ -135,6 +135,15 @@ export function Chip({
       accessibilityLabel={accessibilityLabel ?? label}
       accessibilityState={{ selected: !!active }}
     >
+      {active ? (
+        <LinearGradient
+          colors={gradient.brand}
+          start={{ x: 0, y: 0 }}
+          end={{ x: 1, y: 1 }}
+          style={[StyleSheet.absoluteFill, { borderRadius: radius.pill }]}
+          pointerEvents="none"
+        />
+      ) : null}
       <Text style={[styles.chipText, active && styles.chipTextActive]}>{label}</Text>
     </Pressable>
   );
@@ -536,8 +545,9 @@ const styles = StyleSheet.create({
     paddingHorizontal: spacing.lg - 2,
     alignItems: "center",
     justifyContent: "center",
+    overflow: "hidden",
   },
-  chipActive: { backgroundColor: colors.inkSoft, borderColor: colors.inkSoft },
+  chipActive: { backgroundColor: colors.primary, borderColor: colors.primary },
   chipText: { color: colors.neutral, fontSize: typography.size.sm, fontWeight: typography.weight.semibold },
   chipTextActive: { color: colors.white },
 
