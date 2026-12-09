@@ -3,7 +3,8 @@ import { Alert, Pressable, StyleSheet, Text, View } from "react-native";
 import { SafeAreaProvider, SafeAreaView, useSafeAreaInsets } from "react-native-safe-area-context";
 import { StatusBar } from "expo-status-bar";
 import * as Location from "expo-location";
-import { colors, liquid, radius, shadow, spacing, typography } from "./theme";
+import { LinearGradient } from "expo-linear-gradient";
+import { colors, gradient, liquid, radius, shadow, spacing, typography } from "./theme";
 import { Icon } from "./components/ui";
 import { AmbientBackground, Glass } from "./components/Glass";
 import { TABS, type Tab } from "./lib/tabs";
@@ -132,6 +133,15 @@ function Shell({
                   accessibilityLabel={`${item.label} tab`}
                   accessibilityState={{ selected: active }}
                 >
+                  {active ? (
+                    <LinearGradient
+                      colors={gradient.brand}
+                      start={{ x: 0, y: 0 }}
+                      end={{ x: 1, y: 1 }}
+                      style={[StyleSheet.absoluteFill, { borderRadius: radius.md }]}
+                      pointerEvents="none"
+                    />
+                  ) : null}
                   <Icon name={item.icon} size={20} color={active ? colors.white : colors.faint} />
                   <Text style={[styles.railLabel, active && styles.railLabelActive]}>{item.label}</Text>
                 </Pressable>
@@ -145,6 +155,13 @@ function Shell({
             <View style={[styles.header, { paddingHorizontal: layout.gutter }]}>
               <View style={styles.brand}>
                 <View style={styles.brandMark}>
+                  <LinearGradient
+                    colors={gradient.brand}
+                    start={{ x: 0, y: 0 }}
+                    end={{ x: 1, y: 1 }}
+                    style={[StyleSheet.absoluteFill, { borderRadius: radius.md }]}
+                    pointerEvents="none"
+                  />
                   <Icon name="ambulance" size={20} color={colors.white} />
                 </View>
                 <View style={styles.brandText}>
@@ -160,6 +177,13 @@ function Shell({
                 accessibilityRole="button"
                 accessibilityLabel={`Call the national ambulance number ${nationalAmbulanceNumber}`}
               >
+                <LinearGradient
+                  colors={gradient.brand}
+                  start={{ x: 0, y: 0 }}
+                  end={{ x: 1, y: 1 }}
+                  style={[StyleSheet.absoluteFill, { borderRadius: radius.pill }]}
+                  pointerEvents="none"
+                />
                 <Icon name="phone" size={13} color={colors.white} />
                 <Text style={styles.emergencyPillText}>{nationalAmbulanceNumber}</Text>
               </Pressable>
@@ -242,6 +266,7 @@ const styles = StyleSheet.create({
     backgroundColor: colors.primary,
     alignItems: "center",
     justifyContent: "center",
+    overflow: "hidden",
   },
   brandText: { flex: 1 },
   brandName: { color: colors.ink, fontSize: typography.size.xl, fontWeight: typography.weight.black, letterSpacing: typography.letterSpacing.tight },
@@ -254,6 +279,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: spacing.lg - 4,
     borderRadius: radius.pill,
     backgroundColor: colors.primary,
+    overflow: "hidden",
     ...shadow.raised,
   },
   emergencyPillText: { color: colors.white, fontSize: typography.size.md, fontWeight: typography.weight.black, letterSpacing: 0.5 },
@@ -278,6 +304,7 @@ const styles = StyleSheet.create({
     minHeight: 54,
     borderRadius: radius.md,
     paddingHorizontal: spacing.md,
+    overflow: "hidden",
   },
   railItemActive: { backgroundColor: colors.primary, ...shadow.raised },
   railLabel: { color: colors.muted, fontSize: typography.size.md, fontWeight: typography.weight.semibold },
