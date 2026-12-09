@@ -49,8 +49,11 @@ export function LiquidGlass({
   elevated = true,
   highlight = true,
 }: Props) {
-  const sheen = tone === "brand" ? liquid.brandSheen : liquid.paneSheen;
-  const stops = tone === "brand" ? liquid.brandStops : liquid.paneStops;
+  const isBrand = tone === "brand";
+  const sheen = isBrand ? liquid.brandSheen : liquid.paneSheen;
+  const stops = isBrand ? liquid.brandStops : liquid.paneStops;
+  const highlightColors = isBrand ? liquid.brandHighlight : liquid.highlight;
+  const highlightHeight = isBrand ? liquid.brandHighlightHeight : liquid.highlightHeight;
 
   return (
     <View style={[elevated ? shadow.card : null, { borderRadius: corner }, style]}>
@@ -65,11 +68,11 @@ export function LiquidGlass({
         />
         {highlight ? (
           <LinearGradient
-            colors={liquid.highlight}
+            colors={highlightColors}
             locations={liquid.highlightStops}
             start={{ x: 0.5, y: 0 }}
             end={{ x: 0.5, y: 1 }}
-            style={[styles.highlight, { height: liquid.highlightHeight as DimensionValue }]}
+            style={[styles.highlight, { height: highlightHeight as DimensionValue }]}
           />
         ) : null}
         <View style={[StyleSheet.absoluteFill, styles.rim, { borderRadius: corner }]} />
