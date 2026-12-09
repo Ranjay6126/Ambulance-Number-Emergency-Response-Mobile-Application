@@ -1,14 +1,14 @@
 import React from "react";
 import { Pressable, StyleSheet, Text, View } from "react-native";
 import { colors, radius, shadow, spacing, typography } from "../theme";
-import { Icon, IconTile, LevelBadge, type Tone } from "./ui";
+import { Icon, IconTile, LevelBadge, Pill, type Tone } from "./ui";
 import { PressScale } from "./PressScale";
 import { copyText } from "../lib/clipboard";
 import { shareProvider } from "../lib/share";
 import { useSaved } from "../lib/favorites";
 import { useRecents } from "../lib/recents";
 import { tapFeedback } from "../lib/haptics";
-import { listingLevelLabel, listingLocation, listingNote, type AmbLevel, type AmbulanceListing } from "../ambulanceDirectory";
+import { listingLevelLabel, listingLocation, listingNote, listingWard, type AmbLevel, type AmbulanceListing } from "../ambulanceDirectory";
 
 type Props = {
   item: AmbulanceListing;
@@ -33,6 +33,7 @@ function AmbulanceCardBase({ item, onCall, onDirections, onOpenSource }: Props) 
   const { push } = useRecents();
   const saved = isSaved(item.id);
   const level = listingLevelLabel(item);
+  const ward = listingWard(item);
   const tone: Tone = item.level ? LEVEL_TONE[item.level] : "neutral";
 
   /** Any real use of a card — calling it, routing, sharing — marks it as viewed. */
@@ -49,9 +50,12 @@ function AmbulanceCardBase({ item, onCall, onDirections, onOpenSource }: Props) 
           <Text style={styles.name} numberOfLines={1}>
             {item.name}
           </Text>
-          <Text style={styles.location} numberOfLines={1}>
-            {listingLocation(item)}
-          </Text>
+          <View style={styles.metaRow}>
+            <Text style={styles.location} numberOfLines={1}>
+              {listingLocation(item)}
+            </Text>
+            {ward ? <Pill label={`Ward ${ward}`} tone="neutral" /> : null}
+          </View>
         </View>
         {level ? <LevelBadge label={level} tone={tone} /> : null}
         <PressScale
@@ -164,7 +168,8 @@ const styles = StyleSheet.create({
     justifyContent: "center",
   },
   name: { color: colors.ink, fontSize: typography.size.md, fontWeight: typography.weight.bold, lineHeight: typography.lineHeight.md },
-  location: { color: colors.muted, fontSize: typography.size.sm, marginTop: 3 },
+  metaRow: { flexDirection: "row", alignItems: "center", gap: spacing.xs, marginTop: 3 },
+  location: { color: colors.muted, fontSize: typography.size.sm, flexShrink: 1 },
   note: { color: colors.faint, fontSize: typography.size.sm, lineHeight: typography.lineHeight.sm, marginTop: spacing.sm + 2 },
 
   phones: { gap: spacing.sm, marginTop: spacing.md },
