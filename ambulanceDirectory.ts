@@ -1904,6 +1904,27 @@ export function listingLocation(item: AmbulanceListing): string {
   return `${place}, ${item.district}`;
 }
 
+/**
+ * Matches the ward number a source writes into an address — either a
+ * hyphenated one ("Gaur Municipality-5", "Dharan-1") or a spelled-out one
+ * ("Ward 28").
+ */
+const WARD_PATTERN = /(?:ward\s+|-)(\d{1,3})\b/i;
+
+/**
+ * The ward number published in a listing's address, or null when the source
+ * states none.
+ *
+ * This surfaces only what a source already writes: some offices publish their
+ * ward ("Gaur Municipality-5", "Bhaktapur Municipality-17"), most do not. There
+ * is no ward-by-ward phone list for Nepal, so no number is ever invented here —
+ * the listing's own published line is the number for that address.
+ */
+export function listingWard(item: AmbulanceListing): string | null {
+  const match = WARD_PATTERN.exec(item.area ?? "");
+  return match ? match[1] : null;
+}
+
 export function countByProvince(province: Province): number {
   return ambulanceDirectory.filter((item) => item.province === province).length;
 }
