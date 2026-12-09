@@ -1,4 +1,4 @@
-import { ambulanceDirectory, type AmbulanceListing, type Province } from "../ambulanceDirectory";
+import { ambulanceDirectory, listingWard, type AmbulanceListing, type Province } from "../ambulanceDirectory";
 
 /**
  * A prebuilt search index.
@@ -13,10 +13,15 @@ type IndexedListing = {
   haystack: string;
 };
 
-const INDEX: IndexedListing[] = ambulanceDirectory.map((item) => ({
-  item,
-  haystack: [item.name, item.area ?? "", item.district, item.province, ...item.phones].join(" ").toLowerCase(),
-}));
+const INDEX: IndexedListing[] = ambulanceDirectory.map((item) => {
+  const ward = listingWard(item);
+  return {
+    item,
+    haystack: [item.name, item.area ?? "", item.district, item.province, ward ? `ward ${ward}` : "", ...item.phones]
+      .join(" ")
+      .toLowerCase(),
+  };
+});
 
 export type SearchOptions = {
   province?: Province | "All";
