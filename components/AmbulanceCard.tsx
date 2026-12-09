@@ -46,7 +46,9 @@ function AmbulanceCardBase({ item, onCall, onDirections, onOpenSource }: Props) 
       <View style={styles.head}>
         <IconTile name="ambulance" tone="primary" size={20} />
         <View style={styles.headText}>
-          <Text style={styles.name}>{item.name}</Text>
+          <Text style={styles.name} numberOfLines={1}>
+            {item.name}
+          </Text>
           <Text style={styles.location} numberOfLines={1}>
             {listingLocation(item)}
           </Text>
