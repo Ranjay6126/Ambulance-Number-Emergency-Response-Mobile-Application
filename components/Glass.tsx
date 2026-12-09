@@ -60,6 +60,7 @@ export function AmbientBackground() {
     <View pointerEvents="none" style={StyleSheet.absoluteFill}>
       <View style={[styles.blob, styles.blobBrand]} />
       <View style={[styles.blob, styles.blobInfo]} />
+      <View style={[styles.blob, styles.blobViolet]} />
       <View style={[styles.blob, styles.blobSuccess]} />
       <View style={[styles.blob, styles.blobAqua]} />
       <View style={[styles.blob, styles.blobWarm]} />
@@ -89,6 +90,14 @@ const styles = StyleSheet.create({
     shadowColor: "#2563A6",
     shadowOpacity: 0.46,
     shadowRadius: 185,
+    shadowOffset: { width: 0, height: 0 },
+  },
+  blobViolet: {
+    top: "30%",
+    right: -40,
+    shadowColor: "#7C5CFA",
+    shadowOpacity: 0.3,
+    shadowRadius: 200,
     shadowOffset: { width: 0, height: 0 },
   },
   blobSuccess: {
