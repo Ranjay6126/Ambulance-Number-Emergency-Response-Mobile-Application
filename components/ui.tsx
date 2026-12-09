@@ -1,7 +1,8 @@
 import React from "react";
 import { Pressable, StyleSheet, Text, TextInput, View } from "react-native";
 import Ionicons from "@expo/vector-icons/Ionicons";
-import { colors, radius, spacing, typography } from "../theme";
+import { LinearGradient } from "expo-linear-gradient";
+import { colors, gradient, radius, spacing, typography } from "../theme";
 import { callFeedback } from "../lib/haptics";
 
 /** Semantic icon names mapped onto the Ionicons set so screens stay readable. */
@@ -202,6 +203,15 @@ export function CallButton({
         disabled && styles.disabled,
       ]}
     >
+      {!isLight ? (
+        <LinearGradient
+          colors={gradient.brand}
+          start={{ x: 0, y: 0 }}
+          end={{ x: 1, y: 1 }}
+          style={[StyleSheet.absoluteFill, { borderRadius: size === "lg" ? radius.lg : radius.md }]}
+          pointerEvents="none"
+        />
+      ) : null}
       <Icon name="phone" size={size === "lg" ? 20 : 17} color={isLight ? colors.primary : colors.white} />
       <Text
         style={[styles.callButtonText, size === "lg" && styles.callButtonTextLg, isLight && styles.callButtonTextLight]}
@@ -431,6 +441,15 @@ export function ActionButton({
         disabled && styles.disabled,
       ]}
     >
+      {variant === "primary" ? (
+        <LinearGradient
+          colors={gradient.brand}
+          start={{ x: 0, y: 0 }}
+          end={{ x: 1, y: 1 }}
+          style={[StyleSheet.absoluteFill, { borderRadius: radius.md }]}
+          pointerEvents="none"
+        />
+      ) : null}
       {icon ? <Icon name={icon} size={16} color={ink} /> : null}
       <Text style={[styles.actionButtonText, { color: ink }]} numberOfLines={1}>
         {title}
@@ -544,6 +563,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
     paddingHorizontal: spacing.xl,
+    overflow: "hidden",
   },
   callButtonLg: { minHeight: 64, borderRadius: radius.lg, gap: spacing.md },
   callButtonLight: { backgroundColor: colors.white },
@@ -646,6 +666,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
     paddingHorizontal: spacing.lg,
+    overflow: "hidden",
   },
   actionButtonPrimary: { backgroundColor: colors.primary },
   actionButtonSecondary: { backgroundColor: colors.surfaceAlt },
