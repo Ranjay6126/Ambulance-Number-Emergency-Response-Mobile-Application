@@ -1,7 +1,8 @@
 import React, { useCallback, useMemo, useState } from "react";
 import { FlatList, Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
 import type { LocationObjectCoords } from "expo-location";
-import { colors, liquid, radius, spacing, typography } from "../theme";
+import { LinearGradient } from "expo-linear-gradient";
+import { colors, gradient, liquid, radius, spacing, typography } from "../theme";
 import { AmbulanceCard } from "../components/AmbulanceCard";
 import { Glass } from "../components/Glass";
 import { Chip, EmptyState, Icon, NoticeCard, Pill, ScreenTitle, SearchField, Segmented } from "../components/ui";
@@ -119,6 +120,13 @@ export function DirectoryScreen({ location }: Props) {
                 accessibilityRole="button"
                 accessibilityLabel={`Call ${entry.label} on ${entry.number}`}
               >
+                <LinearGradient
+                  colors={gradient.brandTint}
+                  start={{ x: 0, y: 0 }}
+                  end={{ x: 1, y: 1 }}
+                  style={[StyleSheet.absoluteFill, { borderRadius: radius.sm }]}
+                  pointerEvents="none"
+                />
                 <Text style={styles.helplineNumberText}>{entry.number}</Text>
               </Pressable>
               <View style={styles.helplineBody}>
@@ -303,6 +311,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
     paddingHorizontal: spacing.sm + 2,
+    overflow: "hidden",
   },
   helplineNumberText: { color: colors.primary, fontSize: typography.size.xl, fontWeight: typography.weight.black },
   helplineBody: { flex: 1 },
