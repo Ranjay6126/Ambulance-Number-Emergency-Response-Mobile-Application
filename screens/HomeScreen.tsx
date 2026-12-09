@@ -1,7 +1,8 @@
 import React, { useCallback, useMemo } from "react";
 import { ActivityIndicator, Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
 import type { LocationObjectCoords } from "expo-location";
-import { colors, glass, liquid, radius, shadow, spacing, typography } from "../theme";
+import { LinearGradient } from "expo-linear-gradient";
+import { colors, glass, gradient, liquid, radius, shadow, spacing, typography } from "../theme";
 import { AmbulanceCard } from "../components/AmbulanceCard";
 import { PressScale } from "../components/PressScale";
 import { Glass } from "../components/Glass";
@@ -142,6 +143,13 @@ export function HomeScreen({ location, isLocating, locationDenied, onFindLocatio
               accessibilityRole="button"
               accessibilityLabel={`Call ${entry.label} on ${entry.number}`}
             >
+              <LinearGradient
+                colors={gradient.brand}
+                start={{ x: 0, y: 0 }}
+                end={{ x: 1, y: 0 }}
+                style={styles.quickAccent}
+                pointerEvents="none"
+              />
               <Text style={styles.quickNumber}>{entry.number}</Text>
               <Text style={styles.quickLabel} numberOfLines={2}>
                 {entry.label}
@@ -151,12 +159,14 @@ export function HomeScreen({ location, isLocating, locationDenied, onFindLocatio
         ))}
       </View>
 
-      <View style={styles.tipRow}>
-        <Icon name="alert" size={16} color={colors.primary} />
-        <Text style={styles.tipText}>
-          Say your location first — a call that drops after that still gets help moving.
-        </Text>
-      </View>
+      <Glass corner={radius.md} intensity={liquid.blur.chip} style={styles.tipCard}>
+        <View style={styles.tipRow}>
+          <Icon name="alert" size={16} color={colors.primary} />
+          <Text style={styles.tipText}>
+            Say your location first — a call that drops after that still gets help moving.
+          </Text>
+        </View>
+      </Glass>
 
       {recentItems.length > 0 ? (
         <>
@@ -377,14 +387,16 @@ const styles = StyleSheet.create({
     gap: spacing.xs,
   },
   quickNumber: { color: colors.primary, fontSize: typography.size.xl, fontWeight: typography.weight.black, letterSpacing: 0.5 },
+  quickAccent: { width: 26, height: 3, borderRadius: 2, marginBottom: spacing.xs },
   quickLabel: { color: colors.neutral, fontSize: typography.size.xs, fontWeight: typography.weight.semibold, textAlign: "center" },
 
+  tipCard: { marginBottom: spacing.lg },
   tipRow: {
     flexDirection: "row",
     gap: spacing.sm,
-    alignItems: "flex-start",
-    paddingHorizontal: spacing.xs,
-    marginBottom: spacing.lg,
+    alignItems: "center",
+    paddingHorizontal: spacing.md,
+    paddingVertical: spacing.sm + 2,
   },
   tipText: { flex: 1, color: colors.inkSoft, fontSize: typography.size.sm, lineHeight: typography.lineHeight.sm },
 
