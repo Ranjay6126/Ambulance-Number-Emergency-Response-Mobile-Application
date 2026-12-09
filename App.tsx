@@ -228,6 +228,15 @@ function Shell({
                   accessibilityState={{ selected: active }}
                 >
                   <View style={[styles.tabIconWrap, active && styles.tabIconWrapActive]}>
+                    {active ? (
+                      <LinearGradient
+                        colors={gradient.brand}
+                        start={{ x: 0, y: 0 }}
+                        end={{ x: 1, y: 1 }}
+                        style={[StyleSheet.absoluteFill, { borderRadius: radius.pill }]}
+                        pointerEvents="none"
+                      />
+                    ) : null}
                     <Icon name={item.icon} size={20} color={active ? colors.white : colors.faint} />
                     {item.key === "Directory" && savedCount > 0 ? (
                       <View style={styles.tabBadge}>
